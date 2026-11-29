@@ -63,7 +63,7 @@
     ];
     let docs = null, type = '';
     function build() {
-      return Promise.all([CarenLearn.catalog(), get('destroyed_communities.json'), get('history_sites.json'), get('residual_ordinances.json'), get('contested_deaths.json'), get('counties.json')]).then(([cat, des, his, res, cd, cty]) => {
+      return Promise.all([CarenLearn.catalog(), get('destroyed_communities.json'), get('history_sites.json'), get('residual_ordinances.json'), get('contested_deaths.json'), get('counties.json'), get('justice_sites.json')]).then(([cat, des, his, res, cd, cty, jus]) => {
         const D = [];
         const add = (t, title, text, url, extra) => D.push({ t, title, text, url, extra: extra || '', ft: fold(title), fx: fold(text + ' ' + (extra || '')) });
         cat.modules.forEach(m => {
@@ -76,6 +76,7 @@
         (cat.paths || []).forEach(p => add('lesson', 'Path: ' + p.title, p.desc, 'learn.html#path-' + p.id));
         if (des) des.entries.forEach(e => add('place', e.name + ' (' + e.year + ')', e.summary, 'index.html?layers=destroyed&at=' + e.lat + ',' + e.lon + ',11', e.place + ' ' + e.state));
         if (his) his.entries.forEach(e => add('place', e.name, e.summary, 'index.html?layers=history&at=' + e.lat + ',' + e.lon + ',10', e.place + ' ' + e.state + ' ' + e.year));
+        if (jus) jus.entries.forEach(e => add(e.type === 'court' || e.type === 'law' ? 'law' : 'place', e.name + (e.type === 'unpaid' || e.type === 'quota' ? ' (' + e.state + ')' : ''), e.summary, 'index.html?layers=justice&at=' + e.lat + ',' + e.lon + ',9', e.place + ' ' + e.state + ' ' + e.year));
         if (res) res.entries.forEach(e => add('law', e.place + ': ' + e.ordinances, e.summary, 'laws.html', e.status));
         if (cd) cd.cases.forEach(c => add('law', c.name + ', ' + c.place + ', ' + c.state, c.dispute, 'deaths.html#cases', c.date_text + ' ' + c.official_ruling));
         if (cty) cty.rows.forEach(r => add('county', r[1] + ', ' + r[2], '', 'county.html?f=' + r[0]));

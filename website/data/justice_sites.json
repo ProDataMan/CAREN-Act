@@ -1,0 +1,461 @@
+{
+  "updated": "2026-11-29",
+  "note": "Prison farms and convict-leasing sites, prison labor laws and lawsuits, and published findings of racial sentencing gaps. Courts and judges appear only where a study, a published investigation or a fact-check reported the finding, with the judge's or agency's response where one was published. State markers sit at the capital.",
+  "types": {
+    "labor": "Prison farm or convict labor",
+    "unpaid": "State pays nothing for most prison work",
+    "quota": "Private prison occupancy guarantee",
+    "law": "Law or lawsuit",
+    "court": "Published sentencing finding"
+  },
+  "entries": [
+    {
+      "name": "Louisiana State Penitentiary (Angola)",
+      "place": "Angola",
+      "state": "LA",
+      "lat": 30.956,
+      "lon": -91.595,
+      "type": "labor",
+      "year": 1901,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "Built on former slave plantations and worked with leased prisoners until the state took over in 1901. Men on the “farm line” pick crops by hand under armed guards, starting unpaid and later earning 2 to 4 cents an hour. In May 2026 a federal judge wrote that the state's heat measures were inadequate but ordered no permanent relief.",
+      "sources": [
+        {
+          "t": "AP / Verite News (May 28, 2026)",
+          "url": "https://wtop.com/national/2026/05/louisiana-wins-suit-over-angola-farm-line-working-conditions/"
+        },
+        {
+          "t": "Louisiana State Penitentiary",
+          "url": "https://en.wikipedia.org/wiki/Louisiana_State_Penitentiary"
+        }
+      ]
+    },
+    {
+      "name": "Parchman Farm (Mississippi State Penitentiary)",
+      "place": "Parchman",
+      "state": "MS",
+      "lat": 33.932,
+      "lon": -90.551,
+      "type": "labor",
+      "year": 1901,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "A 28-square-mile prison farm in the Delta, begun in 1901 and built largely by prisoners. Mississippi pays nothing for most prison jobs.",
+      "sources": [
+        {
+          "t": "Mississippi State Penitentiary",
+          "url": "https://en.wikipedia.org/wiki/Mississippi_State_Penitentiary"
+        },
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Cummins Unit (Cummins State Farm)",
+      "place": "Lincoln County",
+      "state": "AR",
+      "lat": 34.051,
+      "lon": -91.584,
+      "type": "labor",
+      "year": 1902,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "A 16,500-acre prison farm opened in 1902. In Holt v. Sarver (1970), a federal court found Arkansas's entire prison system unconstitutional, the first such ruling in the country.",
+      "sources": [
+        {
+          "t": "Cummins Unit",
+          "url": "https://en.wikipedia.org/wiki/Cummins_Unit"
+        },
+        {
+          "t": "Holt v. Sarver",
+          "url": "https://en.wikipedia.org/wiki/Holt_v._Sarver"
+        }
+      ]
+    },
+    {
+      "name": "Banner mine disaster",
+      "place": "Littleton",
+      "state": "AL",
+      "lat": 33.689,
+      "lon": -86.998,
+      "type": "labor",
+      "year": 1911,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "An explosion on April 8, 1911 killed 128 men; 72 were Black prisoners leased from the state and Jefferson County. Alabama ended convict leasing in 1928, the last state to do so.",
+      "sources": [
+        {
+          "t": "Banner mine disaster",
+          "url": "https://en.wikipedia.org/wiki/Banner_Mine_disaster"
+        }
+      ]
+    },
+    {
+      "name": "Sugar Land 95",
+      "place": "Sugar Land",
+      "state": "TX",
+      "lat": 29.594,
+      "lon": -95.637,
+      "type": "labor",
+      "year": 2018,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "In 2018 the remains of 95 Black victims of convict leasing were found during construction of a school career center.",
+      "sources": [
+        {
+          "t": "Sugar Land 95",
+          "url": "https://en.wikipedia.org/wiki/Sugar_Land_95"
+        }
+      ]
+    },
+    {
+      "name": "Alabama forced-labor lawsuit (Council v. Ivey)",
+      "place": "Montgomery",
+      "state": "AL",
+      "lat": 32.41,
+      "lon": -86.22,
+      "type": "law",
+      "year": 2023,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "Current and former prisoners and unions allege the state keeps 40% of work-release pay and denies parole to people safe enough to work outside, Black people more often. These are allegations; the case continues.",
+      "sources": [
+        {
+          "t": "NPR (Dec. 14, 2023)",
+          "url": "https://www.npr.org/2023/12/14/1219187249/prisoners-are-suing-alabama-over-forced-labor-calling-it-a-form-of-slavery"
+        }
+      ]
+    },
+    {
+      "name": "Georgia SB 62 (2023) and HB 295 (2026)",
+      "place": "Atlanta",
+      "state": "GA",
+      "lat": 33.8,
+      "lon": -84.3,
+      "type": "law",
+      "year": 2023,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "These laws push cities and counties to enforce camping bans: SB 62 forbids policies against enforcement, and HB 295 lets property owners file claims when bans aren't enforced. Neither makes homelessness a felony; advocates say they will lead to more arrests.",
+      "sources": [
+        {
+          "t": "Georgia SB 62 as passed",
+          "url": "https://gov.georgia.gov/document/2023-signed-legislation/sb-62/download"
+        },
+        {
+          "t": "AP via PBS (Apr. 3, 2026)",
+          "url": "https://www.pbs.org/newshour/politics/georgia-lawmakers-pass-bill-that-lets-property-owners-sue-over-homeless-encampments"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Montgomery",
+      "state": "AL",
+      "lat": 32.377,
+      "lon": -86.3,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Little Rock",
+      "state": "AR",
+      "lat": 34.746,
+      "lon": -92.289,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Tallahassee",
+      "state": "FL",
+      "lat": 30.438,
+      "lon": -84.281,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Atlanta",
+      "state": "GA",
+      "lat": 33.749,
+      "lon": -84.388,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Jackson",
+      "state": "MS",
+      "lat": 32.303,
+      "lon": -90.182,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Columbia",
+      "state": "SC",
+      "lat": 34.0,
+      "lon": -81.033,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Pays nothing for most prison jobs",
+      "place": "Austin",
+      "state": "TX",
+      "lat": 30.274,
+      "lon": -97.74,
+      "type": "unpaid",
+      "year": 2022,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "One of seven state prison systems that paid nothing for most prison work in 2022 (ACLU and University of Chicago Law School).",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "name": "Private prison bed guarantees of 95% to 100%",
+      "place": "Phoenix",
+      "state": "AZ",
+      "lat": 33.448,
+      "lon": -112.097,
+      "type": "quota",
+      "year": 2013,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "In a 2013 review of 62 private prison contracts, this state's contracts had the highest occupancy guarantees: the state pays as if 95% to 100% of beds are full. Contracts may have changed since.",
+      "sources": [
+        {
+          "t": "In the Public Interest, lockup quotas report (2013)",
+          "url": "https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Private prison bed guarantees of 95% to 100%",
+      "place": "Baton Rouge",
+      "state": "LA",
+      "lat": 30.457,
+      "lon": -91.187,
+      "type": "quota",
+      "year": 2013,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "In a 2013 review of 62 private prison contracts, this state's contracts had the highest occupancy guarantees: the state pays as if 95% to 100% of beds are full. Contracts may have changed since.",
+      "sources": [
+        {
+          "t": "In the Public Interest, lockup quotas report (2013)",
+          "url": "https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Private prison bed guarantees of 95% to 100%",
+      "place": "Oklahoma City",
+      "state": "OK",
+      "lat": 35.492,
+      "lon": -97.503,
+      "type": "quota",
+      "year": 2013,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "In a 2013 review of 62 private prison contracts, this state's contracts had the highest occupancy guarantees: the state pays as if 95% to 100% of beds are full. Contracts may have changed since.",
+      "sources": [
+        {
+          "t": "In the Public Interest, lockup quotas report (2013)",
+          "url": "https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Private prison bed guarantees of 95% to 100%",
+      "place": "Richmond",
+      "state": "VA",
+      "lat": 37.538,
+      "lon": -77.434,
+      "type": "quota",
+      "year": 2013,
+      "label": "documented",
+      "module": "prison-labor",
+      "summary": "In a 2013 review of 62 private prison contracts, this state's contracts had the highest occupancy guarantees: the state pays as if 95% to 100% of beds are full. Contracts may have changed since.",
+      "sources": [
+        {
+          "t": "In the Public Interest, lockup quotas report (2013)",
+          "url": "https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Lloyd: 26 years; Legleitner: about 2 years",
+      "place": "Martin County (Stuart)",
+      "state": "FL",
+      "lat": 27.197,
+      "lon": -80.252,
+      "type": "court",
+      "year": 2010,
+      "label": "documented",
+      "module": "courts",
+      "summary": "Lamar Lloyd (Black) and Chase Legleitner (white) each pleaded no contest to two armed robberies before Judge Sherwood Bauer Jr., with one prior misdemeanor and 138 points each. Bauer said race is of “complete insignificance”; prosecutors said Legleitner testified against armed co-defendants. PolitiFact: Mostly True.",
+      "sources": [
+        {
+          "t": "PolitiFact (June 17, 2020)",
+          "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
+        }
+      ]
+    },
+    {
+      "name": "“Bias on the Bench” (statewide investigation)",
+      "place": "Sarasota",
+      "state": "FL",
+      "lat": 27.336,
+      "lon": -82.531,
+      "type": "court",
+      "year": 2016,
+      "label": "debated",
+      "module": "courts",
+      "summary": "The Sarasota Herald-Tribune compared Florida defendants with the same points and reported longer prison terms for Black defendants in about 60% of felony cases, naming the judges with the largest gaps. Judges denied bias; critics disputed the method.",
+      "sources": [
+        {
+          "t": "WUSF (Dec. 15, 2016)",
+          "url": "https://www.wusf.org/2016-12-15/bias-on-the-bench-floridas-broken-sentencing-system"
+        }
+      ]
+    },
+    {
+      "name": "Cook County judges study",
+      "place": "Chicago",
+      "state": "IL",
+      "lat": 41.878,
+      "lon": -87.63,
+      "type": "court",
+      "year": 2012,
+      "label": "documented",
+      "module": "courts",
+      "summary": "With cases assigned at random (1995 to 2001), judges differed significantly in how much a defendant's race affected whether they were sent to prison (Abrams, Bertrand and Mullainathan).",
+      "sources": [
+        {
+          "t": "Abrams, Bertrand & Mullainathan, (2012)",
+          "url": "https://scholarship.law.upenn.edu/faculty_scholarship/355"
+        }
+      ]
+    },
+    {
+      "name": "Bail judges study",
+      "place": "Miami",
+      "state": "FL",
+      "lat": 25.774,
+      "lon": -80.194,
+      "type": "court",
+      "year": 2018,
+      "label": "documented",
+      "module": "courts",
+      "summary": "Bail judges were biased against Black defendants, most of all inexperienced and part-time judges (Arnold, Dobbie and Yang, 2018).",
+      "sources": [
+        {
+          "t": "Arnold, Dobbie & Yang, (2018)",
+          "url": "https://www.nber.org/papers/w23421"
+        }
+      ]
+    },
+    {
+      "name": "Bail judges study",
+      "place": "Philadelphia",
+      "state": "PA",
+      "lat": 39.953,
+      "lon": -75.164,
+      "type": "court",
+      "year": 2018,
+      "label": "documented",
+      "module": "courts",
+      "summary": "Bail judges were biased against Black defendants, most of all inexperienced and part-time judges (Arnold, Dobbie and Yang, 2018).",
+      "sources": [
+        {
+          "t": "Arnold, Dobbie & Yang, (2018)",
+          "url": "https://www.nber.org/papers/w23421"
+        }
+      ]
+    },
+    {
+      "name": "Massachusetts sentencing disparities",
+      "place": "Boston",
+      "state": "MA",
+      "lat": 42.358,
+      "lon": -71.064,
+      "type": "court",
+      "year": 2020,
+      "label": "documented",
+      "module": "courts",
+      "summary": "Among people incarcerated, Black defendants received sentences averaging 168 days longer and Latino defendants 148 days longer than white defendants; more than 70% of the gap traced to the initial charges (Harvard Law School).",
+      "sources": [
+        {
+          "t": "Harvard Law School Criminal Justice Policy Program (2020)",
+          "url": "https://hls.harvard.edu/content/uploads/2020/11/Massachusetts-Racial-Disparity-Report-FINAL.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -91,6 +91,7 @@
         <label><input type="checkbox" data-layer="minority"> <span class="sw" style="background:#3182bd"></span> Minority population share (Census)</label>
         <label><input type="checkbox" data-layer="destroyed"> <span class="sw" style="background:#b35806"></span> Communities burned, flooded or taken</label>
         <label><input type="checkbox" data-layer="history"> <span class="sw" style="background:#7f3b08"></span> Indian boarding schools &amp; incarceration camps</label>
+        <label><input type="checkbox" data-layer="justice"> <span class="sw" style="background:#4d4d4d"></span> Prison labor, private prisons &amp; sentencing gaps</label>
         <label><input type="checkbox" data-layer="redlining"> <span class="sw" style="background:#d9534f"></span> HOLC redlining maps</label>
         <label><input type="checkbox" data-layer="covenants"> <span class="sw" style="background:#54278f"></span> Racial covenants on deeds (Mapping Prejudice)</label>
         <label><input type="checkbox" data-layer="segregation"> <span class="sw" style="background:#8c6d31"></span> Segregated schools by law (pre-1954)</label>
@@ -143,6 +144,7 @@
       <li><a href="?layers=calls,minority&amp;at=37.76,-122.44,12"><b>911 “suspicious person” calls in San Francisco</b></a>: each blue circle is a ~500 m area, sized by number of calls in the past year. Click one to see how few calls citywide led to an arrest, citation or report.</li>
       <li><a href="?layers=destroyed,redlining&amp;at=36.16,-95.99,13"><b>Greenwood, Tulsa (“Black Wall Street”)</b></a>: the district burned in 1921, with the 1930s redlining map on top. Then <a href="?layers=destroyed">zoom out to see every community burned, flooded, seized or bulldozed</a>, colored by what happened. Click any dot for the story and the source.</li>
       <li><a href="?layers=mwt,destroyed,history&amp;year=1921"><b>America in 1921</b></a>: every lynching, destroyed community, boarding school and camp up to the year Greenwood burned. Drag the <b>Time</b> slider in the layers panel to move through history.</li>
+      <li><a href="?layers=justice&amp;at=32.5,-89.5,5"><b>Prison labor and sentencing in the South</b></a>: former convict-leasing sites and prison farms such as Angola and Parchman, the seven states that pay nothing for most prison work, private prison bed guarantees, and courts where studies or investigations found racial sentencing gaps, including the Florida case where one man got 26 years and another about 2 with the same score.</li>
       <li><a href="?layers=heat,allies,residual"><b>Where to organize</b></a>: hot spots, members of Congress on the Judiciary Committees (who would hear the bill), and old segregation laws still on the books.</li>
     </ul>
 
@@ -351,6 +353,14 @@
         d.entries.forEach(e => L.circleMarker([e.lat, e.lon], { year: e.year, radius: 7, color: '#fff', weight: 2, fillColor: e.type === 'camp' ? '#542788' : '#7f3b08', fillOpacity: 0.95 })
           .bindPopup('<b>' + esc(e.name) + '</b><br>' + esc(e.place) + ', ' + esc(e.state) + ' · ' + e.year + (e.end ? '–' + e.end : '–') + ' · <i>' + esc(d.types[e.type]) + '</i><br>' + esc(e.summary) +
             '<br><a href="' + esc(e.source.url) + '" target="_blank" rel="noopener">' + esc(e.source.t) + '</a> · <a href="module.html?m=' + (e.type === 'camp' ? 'borders' : 'conquest') + '">Learn module</a>').addTo(g));
+        return g;
+      }),
+      justice: () => getJSON('data/justice_sites.json').then(d => {
+        const g = L.layerGroup(), COL = { labor: '#4d4d4d', unpaid: '#878787', quota: '#2d004b', law: '#01665e', court: '#b2182b' };
+        const LBL = { documented: 'Documented', debated: 'Debated' };
+        d.entries.forEach(e => L.circleMarker([e.lat, e.lon], { year: e.year, radius: e.type === 'unpaid' || e.type === 'quota' ? 6 : 8, color: '#fff', weight: 2, fillColor: COL[e.type] || '#4d4d4d', fillOpacity: 0.95 })
+          .bindPopup('<b>' + esc(e.name) + '</b><br>' + esc(e.place) + ', ' + esc(e.state) + ' · ' + e.year + ' · <i>' + esc(d.types[e.type] || e.type) + '</i> · ' + esc(LBL[e.label] || e.label) + '<br>' + esc(e.summary) +
+            '<br>' + e.sources.map(x => '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>').join(' · ') + ' · <a href="module.html?m=' + esc(e.module) + '">Learn module</a>').addTo(g));
         return g;
       }),
       residual: () => getJSON('data/residual_ordinances.json').then(d => {

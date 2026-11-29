@@ -45,6 +45,7 @@ The site runs at **https://prodataman.github.io/CAREN-Act/website/** (GitHub Pag
   - **Lessons:** each has a `reviewed` field (`{"date", "by"}`, null until a historian reviews it). Lesson pages show the review status and a "Fact-checked <date>" link.
   - **`factChecks` in `learn.json`:** time-sensitive claims with a status (open, verified or corrected), date checked, note, sources and recheck date.
   - **CI** requires checked items to have a date and a source.
+  - **2026-11-29 (later):** a new lesson on prison labor and private prisons, the Lloyd/Legleitner case (26 years versus about 2) in the Courts lesson, and a correction of the claim that Georgia made homelessness a felony. 7 new fact checks.
   - **2026-11-29:** the Courts lesson was expanded with the sentencing-disparity research (equal criminal history comparisons, judge-level studies, Florida's "Bias on the Bench"), and 4 claims were verified.
   - **First pass (2026-11-23):** verified the Massey verdict, the Greenwood Trust, the Los Angeles stops ruling (Noem v. Vasquez Perdomo), the revocation of EO 14074 and the ProPublica citizen detentions. Corrected the tribe count to 575 (Lumbee, December 2025). 7 items are open.
 - **Offline lessons (installable app):**
@@ -76,6 +77,7 @@ The site runs at **https://prodataman.github.io/CAREN-Act/website/** (GitHub Pag
 - **New modules (Nov 10):** [What we built: Black towns](https://prodataman.github.io/CAREN-Act/website/module.html?m=black-towns), [Wealth: built, blocked and taken](https://prodataman.github.io/CAREN-Act/website/module.html?m=wealth), [The fight for the vote](https://prodataman.github.io/CAREN-Act/website/module.html?m=voting), [Mass incarceration](https://prodataman.github.io/CAREN-Act/website/module.html?m=incarceration), [Many targets: Latino, Asian, Native](https://prodataman.github.io/CAREN-Act/website/module.html?m=many-targets), [Equal or better: what the evidence shows](https://prodataman.github.io/CAREN-Act/website/module.html?m=performance)
 - **Earlier modules:** [Before race: where the fear came from](https://prodataman.github.io/CAREN-Act/website/module.html?m=before-race), [Science as a weapon](https://prodataman.github.io/CAREN-Act/website/module.html?m=science), [Burned, flooded and taken (Black Wall Street and more)](https://prodataman.github.io/CAREN-Act/website/module.html?m=destroyed), [Policing and the 911 call](https://prodataman.github.io/CAREN-Act/website/module.html?m=policing), [The path forward](https://prodataman.github.io/CAREN-Act/website/module.html?m=path-forward)
 - **Map through time:** the **Time** slider in the layers panel filters lynchings, destroyed communities, boarding schools and camps by year. For example, [America in 1921](https://prodataman.github.io/CAREN-Act/website/?layers=mwt,destroyed,history&year=1921) (`?year=` sets it).
+- **Map of prison labor, private prisons and sentencing gaps:** https://prodataman.github.io/CAREN-Act/website/?layers=justice&at=32.5,-89.5,5 (prison farms and convict-leasing sites, states that pay nothing for prison work, private prison bed guarantees, and courts where studies or investigations found racial sentencing gaps; judges are named only where a published source named them, with their response).
 - **Map of communities burned, flooded or taken:** https://prodataman.github.io/CAREN-Act/website/?layers=destroyed (Greenwood, Tulsa: [?layers=destroyed,redlining&at=36.16,-95.99,13](https://prodataman.github.io/CAREN-Act/website/?layers=destroyed,redlining&at=36.16,-95.99,13))
 
 **Organize locally**
@@ -128,7 +130,7 @@ The site uses a **hub and spoke** model: English is the hub, and each other lang
 | Google sign-in | ✅ Switched on (Nov 9). Test it on the admin page and the Learn page |
 | Facebook sign-in | ⬜ Not started (see [Step C](#c-facebook-sign-in-optional)) |
 | Weekly data refresh | ✅ Runs Mondays 09:17 UTC. Tested by hand on Nov 9. It now also redeploys the Azure copy |
-| Learn section | ✅ Live: 46 modules, all written and narrated (English, two voices), each with a teach-in kit. 8 learning paths. 42 quests in 6 categories, plus a reading list of 18 books. ⚠️ Not yet reviewed by a historian | Progress saves by device ID; sign-in adds a profile and badge card. ⚠️ No historian has reviewed the modules yet |
+| Learn section | ✅ Live: 47 modules, all written and narrated (English, two voices), each with a teach-in kit. 8 learning paths. 43 quests in 6 categories, plus a reading list of 18 books. ⚠️ Not yet reviewed by a historian | Progress saves by device ID; sign-in adds a profile and badge card. ⚠️ No historian has reviewed the modules yet |
 | GitHub issues | None yet: no comments, old-law reports, volunteers or cases filed |
 | Outreach to JULIAN and LDF | ⬜ Letters drafted, not yet sent |
 
@@ -333,7 +335,7 @@ The [volunteer page](https://prodataman.github.io/CAREN-Act/website/volunteer.ht
 - **Quests:** 42, in six categories: Learn and share, Advocate, Research and verify, Show up for your community, Give your professional skills (pro bono), and Build wealth back home (banking, mentoring, hiring, investing and board seats, beyond donating).
 - **Teach-in kits:** `teach.html` lists them, and `teach.html?m=<id>&view=guide|slides|handout` builds each one from `learn.json`. Slides use the arrow keys, F for full screen and A to reveal quiz answers. Discussion questions come from the module's optional `discuss` list plus generic prompts.
 - **Fourth label:** `plan` ("Our recommendation") marks campaign advice, as opposed to historical claims.
-- **Narration (all 46 English lessons; Spanish for the 10 fully translated lessons):** a **Listen** bar on every lesson page.
+- **Narration (all 47 English lessons; Spanish for the 10 fully translated lessons):** a **Listen** bar on every lesson page.
   - **Highlighting:** each word is highlighted as it is read, with its sentence shaded.
   - **Controls:** play, seek, speed, and a choice of a **female or male voice**, which is remembered.
   - **Clicking a sentence** during playback jumps there. Hearing a lesson to the end counts as reading it.
@@ -398,6 +400,7 @@ Repeal is a legislative act, so the tracker never files legal motions or sends a
 | Contested deaths (curated from reputable reporting) | `contested_deaths.json` |
 | Communities burned, flooded, seized, bulldozed or gentrified (curated, cited; 34 places) | `destroyed_communities.json` |
 | Learn content: modules, quizzes, quests, XP, badges (hand-edited) | `learn.json` |
+| Prison farms, convict-leasing sites, unpaid prison labor states, private prison occupancy guarantees, prison labor laws and lawsuits, and published sentencing findings (curated, 24) | `justice_sites.json` |
 | Japanese American incarceration camps (10) and major federal Indian boarding schools (16 of 408) (curated) | `history_sites.json` |
 | Residual ordinances (curated, cited; the only hand-edited data file besides contested deaths) | `residual_ordinances.json` |
 

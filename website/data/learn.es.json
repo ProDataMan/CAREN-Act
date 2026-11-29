@@ -228,6 +228,10 @@
   "narrate-lesson": {
    "title": "Presta tu voz",
    "desc": "Graba una de las lecciones con tu propia voz para que se escuche a una persona real en lugar de una computadora. Te damos el crédito por tu nombre."
+  },
+  "prison-wages": {
+   "title": "¿Cuánto paga tu estado?",
+   "desc": "Averigua cuánto paga tu estado a las personas que trabajan en prisión y si su constitución todavía permite el trabajo forzado “como castigo por un delito”. Luego cuéntale a un legislador estatal lo que encontraste."
   }
  },
  "badges": {
@@ -1336,6 +1340,10 @@
   "global-freedom": {
    "title": "La lucha negra mundial por la libertad",
    "short": "De la Revolución haitiana al panafricanismo, Garvey, la Negritud, la independencia africana, la petición que acusó a EE. UU. de genocidio, el movimiento contra el apartheid y las protestas mundiales de 2020."
+  },
+  "prison-labor": {
+   "title": "Trabajo en prisiones y cárceles privadas: quién gana con una condena",
+   "short": "Del arrendamiento de presos a la “línea del campo” de Angola, los siete estados del Sur que no pagan nada por la mayoría del trabajo en prisión, las garantías de ocupación de las cárceles privadas, lo que dice la investigación sobre las condenas, y una verificación de la afirmación de que Georgia convirtió la falta de vivienda en delito grave."
   }
  },
  "paths": {

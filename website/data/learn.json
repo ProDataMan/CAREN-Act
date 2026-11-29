@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-11-29",
   "review": "No module has been reviewed by a historian yet. We are recruiting reviewers: volunteer.html#reviewer",
   "labels": {
     "documented": {
@@ -403,6 +403,14 @@
       "title": "Lend your voice",
       "desc": "Record one of the lessons in your own voice so listeners hear a real person instead of a computer. We credit you by name.",
       "href": "record.html"
+    },
+    {
+      "id": "prison-wages",
+      "title": "What does your state pay?",
+      "xp": 50,
+      "cat": "verify",
+      "desc": "Find out what your state pays incarcerated workers and whether its constitution still allows forced labor “as a punishment for crime.” Then tell a state lawmaker what you found.",
+      "href": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
     }
   ],
   "badges": [
@@ -6270,8 +6278,292 @@
       "reviewed": null
     },
     {
+      "id": "prison-labor",
+      "title": "Prison labor and private prisons: who profits from a sentence",
+      "short": "From convict leasing to Angola's farm line, the seven Southern states that pay nothing for most prison work, private prison bed guarantees, what research says about sentences, and a check on the claim that Georgia made homelessness a felony.",
+      "status": "draft",
+      "minutes": 9,
+      "intro": "The 13th Amendment ended slavery “except as a punishment for crime.” This module follows that exception from the convict lease camps of the 1880s to the prison farms and work programs of today, and asks a hard question: when someone profits from a prison bed, does that change who goes to prison and for how long?",
+      "sections": [
+        {
+          "h": "From convict leasing to the prison farm",
+          "label": "documented",
+          "body": "<p>After the Civil War, Southern states passed Black Codes that made it a crime to be unemployed, to “loiter” or to change employers, then leased the people they convicted, nearly all of them Black, to planters, mines and railroads. Lessees paid the state and had little reason to keep workers alive. On April 8, 1911, an explosion at the Banner coal mine near Littleton, Alabama, killed 128 men; 72 of them were Black prisoners leased from the state and from Jefferson County. Alabama, the last state to end convict leasing, stopped in 1928.</p><p>States then ran plantations themselves. Louisiana's state penitentiary at Angola sits on former plantations owned by slave trader Isaac Franklin and was named for the African homeland of many people enslaved there; a former Confederate officer, Samuel James, worked it with leased prisoners until the state took it over in 1901. Mississippi built Parchman Farm the same year, and Arkansas opened Cummins State Farm in 1902. In 2018, the remains of 95 people, Black prisoners leased to sugar plantations, were found at a school construction site in Sugar Land, Texas.</p>",
+          "sources": [
+            "blackmon",
+            "convictlease",
+            "banner",
+            "angola",
+            "parchman",
+            "sugarland"
+          ]
+        },
+        {
+          "h": "Work for little or no pay",
+          "label": "documented",
+          "body": "<p>Most people in prison work, mostly cooking, cleaning and maintaining the prison itself. A 2022 report by the ACLU and the University of Chicago Law School found that seven state prison systems pay nothing for most jobs: Alabama, Arkansas, Florida, Georgia, Mississippi, South Carolina and Texas. Where work is paid, regular prison jobs averaged 13 to 52 cents an hour. The report found that people who refuse to work can be punished, including with solitary confinement, loss of family visits or a later release date.</p><p>Most of this labor happens in public prisons run by the states, not in private ones. The incentives are not only private: the state saves money every time an incarcerated person does a job it would otherwise pay for.</p>",
+          "sources": [
+            "captive"
+          ]
+        },
+        {
+          "h": "Angola's farm line",
+          "label": "documented",
+          "body": "<p>At Angola, many men are assigned to the “farm line,” picking crops by hand under armed guards on horseback, often as their first job. In 2023 the group Voice of the Experienced and four incarcerated men sued, saying field work in extreme heat was cruel and unusual punishment. They said workers start unpaid and later earn 2 to 4 cents an hour, and described picking okra and watermelons with bare hands. In 2024 and 2025, U.S. District Judge Brian Jackson ordered the state to provide shade, water and rest and to limit work in dangerous heat.</p><p>In May 2026 the judge wrote that, before a March 2026 appeals court decision (<em>Parker v. Hooper</em>), he would have found the state liable under the Eighth Amendment. Under that decision, the state's improvements cleared it of liability even though, he wrote, they were “inadequate to cure the constitutional violation,” so he ordered no permanent relief. The plaintiffs' lawyers called it “a victory without a remedy”; the Department of Corrections said it was pleased with the ruling.</p>",
+          "sources": [
+            "farmline2024",
+            "farmline2026"
+          ]
+        },
+        {
+          "h": "Alabama: work release and parole",
+          "label": "documented",
+          "body": "<p>In December 2023, ten current and former prisoners, joined by labor unions, sued Alabama and businesses that use its prison labor (<em>Council v. Ivey</em>). The lawsuit alleges that hundreds of private and public employers, including fast-food franchises, have used incarcerated workers since 2018, that the state keeps 40% of the gross pay of people on work release, and that the parole board denies parole at high rates to people the state considers safe enough to work in the community, Black people more often than white people. The state disputes the claims; a federal judge declined to order an immediate change to parole standards while the case continues. These are allegations, not findings.</p>",
+          "sources": [
+            "council"
+          ]
+        },
+        {
+          "h": "Do private prisons lead to longer sentences?",
+          "label": "debated",
+          "body": "<p>Private companies hold about 8% of people in state and federal prisons. Some contracts guarantee them a full house: in 2013 the group In the Public Interest reviewed 62 contracts and found that 41 (65%) promised the company 80% to 100% occupancy or payment for empty beds, with the highest guarantees, 95% to 100%, in Arizona, Louisiana, Oklahoma and Virginia. Louisiana also pays sheriffs a daily rate (about $26 in 2026) for each state prisoner held in a parish jail, and holds about 15,800 state prisoners that way; a 2012 Times-Picayune series argued this gave local officials a financial stake in full beds.</p><p>Whether these incentives lengthen sentences is debated. Economists Christian Dippel and Michael Poyker compared courts on either side of state lines and found that when private prison capacity opened in a state, sentences grew by about 1.3% (about 18 days), mostly right after opening, with no similar effect when public prisons opened. They found no evidence that companies influenced judges directly, and suggested judges may simply sentence a little longer when they know there is room. Private prison companies say they do not lobby on sentencing or on how long people are held.</p>",
+          "sources": [
+            "sp_private",
+            "itpi",
+            "lajails",
+            "dippel"
+          ]
+        },
+        {
+          "h": "Did Georgia make homelessness a felony?",
+          "label": "belief",
+          "body": "<p>A claim circulating online says Georgia recently made being homeless a felony and sends people to pick cotton for free. We found no Georgia law that makes homelessness a felony. Senate Bill 62, signed in 2023, bars cities and counties from adopting policies against enforcing bans on public camping and sleeping, lets the Attorney General sue them, and orders a state audit of spending on homelessness; it does not create a crime. House Bill 295, signed in May 2026, lets property owners file claims against local governments that don't enforce camping bans. Camping bans are local ordinances, not felonies.</p><p>The concerns behind the claim are real. Advocates, including the Southern Poverty Law Center, say these laws push police to arrest and fine unhoused people, which can lead to jail and a record. After the Supreme Court's 2024 decision in <em>Grants Pass v. Johnson</em>, cities may punish sleeping outside even when there is no shelter bed. And Georgia is one of the seven states that pay nothing for most prison work. We found no evidence of a Georgia program that sends people jailed for camping to pick cotton.</p>",
+          "sources": [
+            "gasb62",
+            "gahb295",
+            "splc",
+            "grantspass",
+            "captive"
+          ]
+        },
+        {
+          "h": "What helps",
+          "label": "documented",
+          "body": "<p>Colorado removed the slavery exception from its constitution in 2018. Nebraska and Utah followed in 2020, Alabama, Oregon, Tennessee and Vermont in 2022, and Nevada in 2024. Louisiana voters rejected a confusingly worded change in 2022, and California voters rejected one in 2024. In Congress, the proposed Abolition Amendment would remove the exception from the U.S. Constitution. Other changes include paying prison workers at least the minimum wage, heat-safety rules for field and kitchen work, ending occupancy guarantees in contracts, and parole decisions that don't depend on someone's value as a worker. In 2021 the Justice Department was ordered to stop renewing private prison contracts; that order was rescinded in January 2025.</p>",
+          "sources": [
+            "abolition",
+            "eo14006"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1865,
+          "t": "13th Amendment ratified, with its “punishment for crime” exception",
+          "label": "documented"
+        },
+        {
+          "y": 1880,
+          "t": "Samuel James buys the Angola plantations and works them with leased prisoners",
+          "label": "documented"
+        },
+        {
+          "y": 1901,
+          "t": "Louisiana takes over Angola; Mississippi opens Parchman Farm",
+          "label": "documented"
+        },
+        {
+          "y": 1911,
+          "t": "Banner mine explosion kills 128, including 72 leased Black prisoners",
+          "label": "documented"
+        },
+        {
+          "y": 1928,
+          "t": "Alabama, the last state, ends convict leasing",
+          "label": "documented"
+        },
+        {
+          "y": 1970,
+          "t": "Holt v. Sarver: Arkansas's prison system ruled unconstitutional",
+          "label": "documented"
+        },
+        {
+          "y": 2013,
+          "t": "Report: 65% of reviewed private prison contracts had occupancy guarantees",
+          "label": "documented"
+        },
+        {
+          "y": 2018,
+          "t": "Sugar Land 95 found; Colorado removes its slavery exception",
+          "label": "documented"
+        },
+        {
+          "y": 2019,
+          "t": "Study links private prison openings to slightly longer sentences",
+          "label": "debated"
+        },
+        {
+          "y": 2022,
+          "t": "ACLU report: seven states pay nothing for most prison work",
+          "label": "documented"
+        },
+        {
+          "y": 2023,
+          "t": "Angola farm line and Alabama forced-labor lawsuits filed; Georgia SB 62",
+          "label": "documented"
+        },
+        {
+          "y": 2024,
+          "t": "Judge orders heat protections on Angola's farm line; Grants Pass v. Johnson",
+          "label": "documented"
+        },
+        {
+          "y": 2026,
+          "t": "Angola ruling: “a victory without a remedy”; Georgia HB 295",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which of these states pays nothing for most prison jobs, according to the 2022 ACLU report?",
+          "options": [
+            "California",
+            "Georgia",
+            "New York",
+            "Colorado"
+          ],
+          "a": 1,
+          "why": "Alabama, Arkansas, Florida, Georgia, Mississippi, South Carolina and Texas."
+        },
+        {
+          "q": "What is Louisiana State Penitentiary at Angola built on?",
+          "options": [
+            "A former military base",
+            "Former slave plantations",
+            "A national park",
+            "An old factory"
+          ],
+          "a": 1,
+          "why": "Plantations owned by slave trader Isaac Franklin, later worked with leased prisoners."
+        },
+        {
+          "q": "What did the Dippel and Poyker study find?",
+          "options": [
+            "Private prisons double sentences",
+            "Sentences grew about 1.3% when private prison capacity opened, with no evidence judges were bribed",
+            "No effect at all",
+            "Judges were paid by prison companies"
+          ],
+          "a": 1,
+          "why": "A small but measurable effect, mostly right after a prison opened."
+        },
+        {
+          "q": "Did Georgia make homelessness a felony?",
+          "options": [
+            "Yes, in 2025",
+            "No; its laws push cities to enforce camping bans, which are local ordinances",
+            "Yes, for anyone sleeping outside",
+            "Only in Atlanta"
+          ],
+          "a": 1,
+          "why": "SB 62 (2023) and HB 295 (2026) target local governments' enforcement; neither creates a felony."
+        }
+      ],
+      "quest": "prison-wages",
+      "map": [
+        {
+          "t": "Prison farms, labor and sentencing sites",
+          "href": "index.html?layers=justice&at=32.5,-89.5,5"
+        }
+      ],
+      "sourcesList": {
+        "blackmon": {
+          "t": "Douglas Blackmon, Slavery by Another Name (2008)",
+          "url": "https://en.wikipedia.org/wiki/Slavery_by_Another_Name"
+        },
+        "convictlease": {
+          "t": "Convict leasing",
+          "url": "https://en.wikipedia.org/wiki/Convict_leasing"
+        },
+        "banner": {
+          "t": "Banner mine disaster (1911)",
+          "url": "https://en.wikipedia.org/wiki/Banner_Mine_disaster"
+        },
+        "angola": {
+          "t": "Louisiana State Penitentiary: history",
+          "url": "https://en.wikipedia.org/wiki/Louisiana_State_Penitentiary"
+        },
+        "parchman": {
+          "t": "Mississippi State Penitentiary (Parchman Farm)",
+          "url": "https://en.wikipedia.org/wiki/Mississippi_State_Penitentiary"
+        },
+        "sugarland": {
+          "t": "Sugar Land 95",
+          "url": "https://en.wikipedia.org/wiki/Sugar_Land_95"
+        },
+        "captive": {
+          "t": "ACLU and University of Chicago Law School Global Human Rights Clinic, Captive Labor: Exploitation of Incarcerated Workers (June 15, 2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        },
+        "farmline2024": {
+          "t": "The Appeal, Judge Orders Changes to Louisiana Prison Labor Program (July 3, 2024)",
+          "url": "https://theappeal.org/angola-prison-farm-line-ruling-louisiana/"
+        },
+        "farmline2026": {
+          "t": "Associated Press / Verite News, Louisiana wins suit over Angola farm line working conditions (May 28, 2026)",
+          "url": "https://wtop.com/national/2026/05/louisiana-wins-suit-over-angola-farm-line-working-conditions/"
+        },
+        "council": {
+          "t": "NPR, Prisoners are suing Alabama over forced labor, calling it a ‘form of slavery’ (Dec. 14, 2023); Council v. Ivey",
+          "url": "https://www.npr.org/2023/12/14/1219187249/prisoners-are-suing-alabama-over-forced-labor-calling-it-a-form-of-slavery"
+        },
+        "sp_private": {
+          "t": "The Sentencing Project, Private Prisons in the United States",
+          "url": "https://www.sentencingproject.org/reports/private-prisons-in-the-united-states/"
+        },
+        "itpi": {
+          "t": "In the Public Interest, Criminal: How Lockup Quotas and “Low-Crime Taxes” Guarantee Profits for Private Prison Corporations (2013)",
+          "url": "https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf"
+        },
+        "lajails": {
+          "t": "Louisiana Legislature fiscal note on the sheriffs' per diem for state inmates in local facilities (2026)",
+          "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1453840"
+        },
+        "dippel": {
+          "t": "Dippel & Poyker, “Do Private Prisons Affect Criminal Sentencing?” Journal of Law and Economics 66(3) (2023)",
+          "url": "https://chicagounbound.uchicago.edu/jle/vol66/iss3/3"
+        },
+        "gasb62": {
+          "t": "Georgia Senate Bill 62 (2023), as passed",
+          "url": "https://gov.georgia.gov/document/2023-signed-legislation/sb-62/download"
+        },
+        "gahb295": {
+          "t": "Associated Press, Georgia lawmakers pass bill that lets property owners sue over homeless encampments (Apr. 3, 2026)",
+          "url": "https://www.pbs.org/newshour/politics/georgia-lawmakers-pass-bill-that-lets-property-owners-sue-over-homeless-encampments"
+        },
+        "splc": {
+          "t": "Southern Poverty Law Center, Sheltering Injustice: A Call for Georgia to Stop Criminalizing People Experiencing Homelessness",
+          "url": "https://www.splcenter.org/resources/reports/sheltering-injustice-report/"
+        },
+        "grantspass": {
+          "t": "City of Grants Pass v. Johnson (2024)",
+          "url": "https://en.wikipedia.org/wiki/City_of_Grants_Pass_v._Johnson"
+        },
+        "abolition": {
+          "t": "Abolition Amendment and state ballot measures on the slavery exception",
+          "url": "https://en.wikipedia.org/wiki/Abolition_Amendment"
+        },
+        "eo14006": {
+          "t": "Executive Order 14006 (2021), rescinded January 20, 2025",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_14006"
+        }
+      },
+      "reviewed": null,
+      "num": 27
+    },
+    {
       "id": "policing",
-      "num": 27,
+      "num": 28,
       "title": "Policing and the 911 call",
       "short": "From slave patrols and vagrancy laws to the weaponized 911 call, and what the data shows about who gets stopped and hurt.",
       "status": "draft",
@@ -6623,13 +6915,13 @@
           "url": "history.html"
         }
       },
-      "num": 28,
+      "num": 29,
       "reviewed": null
     },
     {
       "id": "courts",
       "title": "Courts: juries, sentences and the death penalty",
-      "short": "Who sits on juries, how race shapes charges and sentences for people with similar records, judge-by-judge differences, the death penalty case where statistics weren't enough, and the cost of not affording bail or a lawyer.",
+      "short": "Who sits on juries, how race shapes charges and sentences for people with similar records, judge-by-judge differences, a 26-years-versus-2 case, the death penalty case where statistics weren't enough, and the cost of not affording bail or a lawyer.",
       "status": "draft",
       "minutes": 7,
       "intro": "After a 911 call and an arrest comes the courtroom. Each step, from the charge to the jury to the sentence, is a place where discretion can carry bias.",
@@ -6668,11 +6960,12 @@
         {
           "h": "Same points, different sentence: Florida's “Bias on the Bench”",
           "label": "debated",
-          "body": "<p>Florida scores every felony defendant on a points sheet that adds up the offense and the person's criminal history. In 2016 the Sarasota Herald-Tribune analyzed millions of Florida court records and compared defendants with the same points. It reported that in about 60% of felony cases, Black defendants received longer prison terms than white defendants with the same score, that in nearly half of Florida's counties Black defendants convicted of felony drug possession spent about twice as long locked up, and it named the judges with the largest gaps.</p><p>Judges denied discriminating, and some blamed police and prosecutors. Prosecutors argued that points leave out facts judges may lawfully weigh, such as the details of prior offenses; a New College of Florida review called the method deeply flawed, and one judicial circuit published a rebuttal. State lawmakers then proposed annual reports on sentencing disparities. The gaps are documented; how much of them reflects bias rather than factors the points don't capture is debated, which is why the controlled studies above matter.</p>",
+          "body": "<p>Florida scores every felony defendant on a points sheet that adds up the offense and the person's criminal history. In 2016 the Sarasota Herald-Tribune analyzed millions of Florida court records and compared defendants with the same points. It reported that in about 60% of felony cases, Black defendants received longer prison terms than white defendants with the same score, that in nearly half of Florida's counties Black defendants convicted of felony drug possession spent about twice as long locked up, and it named the judges with the largest gaps.</p><p>The series' best-known example came from Martin County. Chase Legleitner, who is white, and Lamar Lloyd, who is Black, each pleaded no contest to two counts of armed robbery before Judge Sherwood Bauer Jr. Each had one prior misdemeanor and the same score, 138 points. In 2010 Lloyd was sentenced to 26 years in prison; in 2011 Legleitner got about two years in jail. Bauer said race is of “complete insignificance” in how he treats defendants. Legleitner's prosecutor said the points didn't tell the whole story: Legleitner had testified against armed co-defendants, and without that testimony there would have been no conviction. PolitiFact rated the side-by-side comparison “mostly true” but noted that it left out the cooperation. Sentencing Project director Marc Mauer said the case showed the pattern: the Black defendant was sentenced by the guidelines, while the white defendant got the benefit of the judge's discretion.</p><p>Judges denied discriminating, and some blamed police and prosecutors. Prosecutors argued that points leave out facts judges may lawfully weigh, such as the details of prior offenses; a New College of Florida review called the method deeply flawed, and one judicial circuit published a rebuttal. State lawmakers then proposed annual reports on sentencing disparities. The gaps are documented; how much of them reflects bias rather than factors the points don't capture is debated, which is why the controlled studies above matter.</p>",
           "sources": [
             "herald",
             "heraldcritique",
-            "flbill"
+            "flbill",
+            "politifact"
           ]
         },
         {
@@ -6727,6 +7020,11 @@
         {
           "y": 1987,
           "t": "McCleskey v. Kemp",
+          "label": "documented"
+        },
+        {
+          "y": 2010,
+          "t": "Lamar Lloyd gets 26 years; Chase Legleitner, with the same points, about 2 (Martin County, Florida)",
           "label": "documented"
         },
         {
@@ -6837,7 +7135,12 @@
         }
       ],
       "quest": "court-watch",
-      "map": [],
+      "map": [
+        {
+          "t": "Courts with documented sentencing gaps",
+          "href": "index.html?layers=justice&at=33.5,-84,5"
+        }
+      ],
       "sourcesList": {
         "batson": {
           "t": "Batson v. Kentucky (1986)",
@@ -6909,9 +7212,13 @@
         "flbill": {
           "t": "WFSU, Lawmakers propose annual reports to fight sentencing disparities",
           "url": "https://news.wfsu.org/post/lawmakers-propose-annual-reports-fight-sentencing-disparties"
+        },
+        "politifact": {
+          "t": "PolitiFact, Was race the only difference in sentencing of two defendants in Florida? (June 17, 2020)",
+          "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
         }
       },
-      "num": 29,
+      "num": 30,
       "reviewed": null
     },
     {
@@ -7079,7 +7386,7 @@
           "t": "Nextdoor's 2016 changes to reduce racial profiling (news coverage, e.g. NPR)"
         }
       },
-      "num": 30,
+      "num": 31,
       "reviewed": null
     },
     {
@@ -7248,7 +7555,7 @@
           "t": "Bloomberg, “Humans Are Biased. Generative AI Is Even Worse” (2023)"
         }
       },
-      "num": 31,
+      "num": 32,
       "reviewed": null
     },
     {
@@ -7425,7 +7732,7 @@
           "url": "https://en.wikipedia.org/wiki/Darnella_Frazier"
         }
       },
-      "num": 32,
+      "num": 33,
       "reviewed": null
     },
     {
@@ -7686,7 +7993,7 @@
           "url": "https://en.wikipedia.org/wiki/Yuri_Kochiyama"
         }
       },
-      "num": 33,
+      "num": 34,
       "reviewed": null
     },
     {
@@ -7868,7 +8175,7 @@
           "url": "https://www.aapf.org/sayhername"
         }
       },
-      "num": 34,
+      "num": 35,
       "reviewed": null
     },
     {
@@ -8056,7 +8363,7 @@
           "url": "https://en.wikipedia.org/wiki/Hound_Dog_(song)"
         }
       },
-      "num": 35,
+      "num": 36,
       "reviewed": null
     },
     {
@@ -8209,7 +8516,7 @@
           "url": "https://www.hrc.org/"
         }
       },
-      "num": 36,
+      "num": 37,
       "reviewed": null
     },
     {
@@ -8386,7 +8693,7 @@
           "t": "Glenn C. Loury, The Anatomy of Racial Inequality (2002)"
         }
       },
-      "num": 37,
+      "num": 38,
       "reviewed": null
     },
     {
@@ -8583,7 +8890,7 @@
           "url": "data.html#calls"
         }
       },
-      "num": 38,
+      "num": 39,
       "reviewed": null
     },
     {
@@ -8788,7 +9095,7 @@
           "url": "https://en.wikipedia.org/wiki/CROWN_Act"
         }
       },
-      "num": 39,
+      "num": 40,
       "reviewed": null
     },
     {
@@ -8989,7 +9296,7 @@
           "t": "National Assessment of Educational Progress, Long-Term Trend results"
         }
       },
-      "num": 40,
+      "num": 41,
       "reviewed": null
     },
     {
@@ -9202,7 +9509,7 @@
           "t": "CARICOM Reparations Commission, Ten Point Plan (2013)"
         }
       },
-      "num": 41,
+      "num": 42,
       "reviewed": null
     },
     {
@@ -9389,7 +9696,7 @@
           "url": "https://www.un.org/en/observances/decade-people-african-descent"
         }
       },
-      "num": 42,
+      "num": 43,
       "reviewed": null
     },
     {
@@ -9644,7 +9951,7 @@
           "url": "https://en.wikipedia.org/wiki/2018_Florida_Amendment_4"
         }
       },
-      "num": 43,
+      "num": 44,
       "reviewed": null
     },
     {
@@ -9769,7 +10076,7 @@
           "url": "history.html"
         }
       },
-      "num": 44,
+      "num": 45,
       "reviewed": null
     },
     {
@@ -9953,12 +10260,12 @@
           "t": "Ta-Nehisi Coates, “The Case for Reparations,” The Atlantic (2014)"
         }
       },
-      "num": 45,
+      "num": 46,
       "reviewed": null
     },
     {
       "id": "path-forward",
-      "num": 46,
+      "num": 47,
       "title": "The path forward",
       "short": "What has actually worked, and where you fit in.",
       "status": "draft",
@@ -10224,6 +10531,7 @@
         "systemic",
         "wealth",
         "courts",
+        "prison-labor",
         "twenty-twenties"
       ],
       "icon": "🔬"
@@ -10236,6 +10544,7 @@
         "before-race",
         "slavery-law",
         "reconstruction",
+        "prison-labor",
         "black-towns",
         "destroyed",
         "wealth",
@@ -10582,6 +10891,127 @@
         {
           "t": "PolitiFact (2020)",
           "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
+        }
+      ]
+    },
+    {
+      "id": "legleitner-lloyd",
+      "module": "courts",
+      "claim": "Lloyd (Black) got 26 years and Legleitner (white) about 2 years from the same judge with the same 138 points.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": null,
+      "note": "Verified from PolitiFact's full article (Mostly True). The white defendant cooperated against co-defendants, which the lesson states.",
+      "sources": [
+        {
+          "t": "PolitiFact (June 17, 2020)",
+          "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
+        }
+      ]
+    },
+    {
+      "id": "captive-labor",
+      "module": "prison-labor",
+      "claim": "Seven states pay nothing for most prison work; paid regular jobs average 13 to 52 cents an hour.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": "2027-06-01",
+      "note": "From the ACLU/UChicago report (2022) and its press release; recheck for state wage changes.",
+      "sources": [
+        {
+          "t": "ACLU, Captive Labor (2022)",
+          "url": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+        }
+      ]
+    },
+    {
+      "id": "angola-2026",
+      "module": "prison-labor",
+      "claim": "In May 2026 Judge Jackson ordered no permanent relief on Angola's farm line because of Parker v. Hooper, while writing that the state's measures were inadequate.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": "2027-03-01",
+      "note": "From the AP/Verite story; the 60-page opinion (on CourtListener) was not read directly. Watch for an appeal.",
+      "sources": [
+        {
+          "t": "AP / Verite News via WTOP (May 28, 2026)",
+          "url": "https://wtop.com/national/2026/05/louisiana-wins-suit-over-angola-farm-line-working-conditions/"
+        }
+      ]
+    },
+    {
+      "id": "ga-homeless-felony",
+      "module": "prison-labor",
+      "claim": "Georgia made homelessness a felony (claim circulating online).",
+      "status": "corrected",
+      "checked": "2026-11-29",
+      "recheck": "2027-03-01",
+      "note": "SB 62 (2023) text read: it creates no criminal offense. HB 295 (2026) lets property owners file claims against local governments; Gov. Kemp signed it (Goldwater Institute, May 14, 2026). Confirm the act number and effective date on legis.ga.gov.",
+      "sources": [
+        {
+          "t": "Georgia SB 62 as passed",
+          "url": "https://gov.georgia.gov/document/2023-signed-legislation/sb-62/download"
+        },
+        {
+          "t": "AP via PBS (Apr. 3, 2026)",
+          "url": "https://www.pbs.org/newshour/politics/georgia-lawmakers-pass-bill-that-lets-property-owners-sue-over-homeless-encampments"
+        },
+        {
+          "t": "Goldwater Institute (May 14, 2026)",
+          "url": "https://www.goldwaterinstitute.org/georgia-gov-kemp-signs-goldwaters-model-safe-neighborhoods-act/"
+        }
+      ]
+    },
+    {
+      "id": "dippel-poyker",
+      "module": "prison-labor",
+      "claim": "Private prison openings raise sentence length about 1.3% (about 18 days), with no evidence of judicial capture.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": null,
+      "note": "Working-paper figure; UCLA Anderson and NPR cite 1.5% (23 days) for a doubling of capacity. The published JLE version was not read in full.",
+      "sources": [
+        {
+          "t": "NBER w25715",
+          "url": "https://www.nber.org/papers/w25715"
+        },
+        {
+          "t": "Journal of Law and Economics (2023)",
+          "url": "https://chicagounbound.uchicago.edu/jle/vol66/iss3/3"
+        }
+      ]
+    },
+    {
+      "id": "itpi-quotas",
+      "module": "prison-labor",
+      "claim": "41 of 62 private prison contracts reviewed (65%) had occupancy guarantees of 80 to 100%.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": null,
+      "note": "From the 2013 report; contracts may have changed since.",
+      "sources": [
+        {
+          "t": "In the Public Interest (2013)",
+          "url": "https://static.prisonpolicy.org/scans/in_the_public_interest/Criminal-Lockup-Quota-Report-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "private-share",
+      "module": "prison-labor",
+      "claim": "Private companies hold about 8% of people in state and federal prisons; Louisiana holds about 15,800 state prisoners in local facilities at about $26 a day.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Confirm the latest Sentencing Project / BJS share and the enacted 2026 Louisiana per diem.",
+      "sources": [
+        {
+          "t": "The Sentencing Project",
+          "url": "https://www.sentencingproject.org/reports/private-prisons-in-the-united-states/"
+        },
+        {
+          "t": "Louisiana fiscal note (2026)",
+          "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1453840"
         }
       ]
     }

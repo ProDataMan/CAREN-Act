@@ -172,8 +172,8 @@
     const get = f => fetch('data/' + f).then(x => x.json()).catch(() => null);
     function town(r) {
       $('townBody').innerHTML = '<p class="note">Loading local history…</p>';
-      townData = townData || Promise.all(['lynchings_all_races.json', 'destroyed_communities.json', 'history_sites.json', 'residual_ordinances.json', 'contested_deaths.json', 'redlining_cities.json', 'covenants.json', 'city_calls.json'].map(get));
-      townData.then(([mwt, des, his, res, cd, red, cov, calls]) => {
+      townData = townData || Promise.all(['lynchings_all_races.json', 'destroyed_communities.json', 'history_sites.json', 'residual_ordinances.json', 'contested_deaths.json', 'redlining_cities.json', 'covenants.json', 'city_calls.json', 'justice_sites.json'].map(get));
+      townData.then(([mwt, des, his, res, cd, red, cov, calls, jus]) => {
         const lat = r[3], lon = r[4], cname = r[1] + ', ' + r[2], near = (a, b, lim) => km(lat, lon, a, b) <= lim;
         const at = '&at=' + lat.toFixed(3) + ',' + lon.toFixed(3) + ',9';
         const cards = [];
@@ -197,6 +197,10 @@
         if (his) {
           const H = his.entries.filter(x => near(x.lat, x.lon, 80));
           if (H.length) cards.push('<div class="tcard"><h3>Boarding schools and incarceration camps nearby</h3><ul>' + H.map(x => '<li><b>' + esc(x.name) + '</b> (' + x.year + (x.end ? '–' + x.end : '') + '): ' + esc(x.summary) + '</li>').join('') + '</ul></div>');
+        }
+        if (jus) {
+          const J = jus.entries.filter(x => x.type === 'unpaid' || x.type === 'quota' ? x.state === r[2] : near(x.lat, x.lon, 80));
+          if (J.length) cards.push('<div class="tcard"><h3>Prisons, prison labor and courts</h3><ul>' + J.map(x => '<li><b>' + esc(x.name) + '</b> (' + x.year + (x.label === 'debated' ? ', debated' : '') + '): ' + esc(x.summary) + '</li>').join('') + '</ul><p class="more"><a href="index.html?layers=justice' + at + '">On the map</a> · <a href="module.html?m=prison-labor">Learn module</a></p></div>');
         }
         if (red) {
           const R = red.rows.filter(x => near(x[2], x[3], 40));

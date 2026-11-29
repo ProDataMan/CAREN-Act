@@ -2,9 +2,9 @@
  "storage": "https://carenactmedia.blob.core.windows.net/audio/",
  "account": "carenactmedia",
  "container": "audio",
- "updated": "2026-11-29T18:33:55Z",
- "count": 112,
- "total_bytes": 117598985,
+ "updated": "2026-11-29T19:06:30Z",
+ "count": 114,
+ "total_bytes": 126225818,
  "narrations": [
   {
    "lang": "en",
@@ -248,10 +248,10 @@
    "label": "Female voice",
    "kind": "tts",
    "source": "en_US-kristin-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.female.41c6dadb57.mp3",
-   "bytes": 1511027,
-   "duration": 377.7,
-   "sha256": "41c6dadb57eb364bfdc5f407eb78235e8404644c4492c65ef11fee426f567da0"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.female.d1bcb62296.mp3",
+   "bytes": 2623425,
+   "duration": 437.2,
+   "sha256": "d1bcb6229669f6d28d073b50fca2c81d1feedf8a115f55a4a1708aeff499002d"
   },
   {
    "lang": "en",
@@ -261,10 +261,10 @@
    "label": "Male voice",
    "kind": "tts",
    "source": "en_US-john-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.male.d353b0a69a.mp3",
-   "bytes": 1535269,
-   "duration": 383.7,
-   "sha256": "d353b0a69a611aef1e532e8ea7d7b624e386d3dd5dc0febce9fb165c94398947"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.male.404dc54879.mp3",
+   "bytes": 2679223,
+   "duration": 446.5,
+   "sha256": "404dc548791f09c9dc6c30bf2819ebf01afdfd0a95ae6f96868e20730f9e9c22"
   },
   {
    "lang": "en",
@@ -785,6 +785,32 @@
    "bytes": 900389,
    "duration": 225.0,
    "sha256": "a1d834a42b31b40790c588c89c772b135b6c7ce00adcdd518910476fd0717914"
+  },
+  {
+   "lang": "en",
+   "module": "prison-labor",
+   "title": "Prison labor and private prisons: who profits from a sentence",
+   "voice": "female",
+   "label": "Female voice",
+   "kind": "tts",
+   "source": "en_US-kristin-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/prison-labor.female.bee4eae29a.mp3",
+   "bytes": 3139552,
+   "duration": 523.2,
+   "sha256": "bee4eae29a58c69bca257d777ad878f86fbd9b327b55092dbf56d6aedc5361e5"
+  },
+  {
+   "lang": "en",
+   "module": "prison-labor",
+   "title": "Prison labor and private prisons: who profits from a sentence",
+   "voice": "male",
+   "label": "Male voice",
+   "kind": "tts",
+   "source": "en_US-john-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/prison-labor.male.dda256a1c2.mp3",
+   "bytes": 3230929,
+   "duration": 538.4,
+   "sha256": "dda256a1c281746ec3c98ee684e7411d9183ca5b9ee187dfb058573fe747e3d4"
   },
   {
    "lang": "en",
