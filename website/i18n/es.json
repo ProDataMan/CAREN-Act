@@ -816,7 +816,7 @@
   "Download CSV": "Descargar CSV",
   "Date": "Fecha",
   "Name": "Nombre",
-  "Email": "Correo",
+  "Email": "Correo electrónico",
   "Phone": "Teléfono",
   "Area": "Zona",
   "Roles": "Roles",
@@ -1097,7 +1097,7 @@
   "📞 Call": "📞 Llamar",
   "See & share your county’s numbers": "Mira y comparte los datos de tu condado",
   "Volunteer in your state": "Hazte voluntario en tu estado",
-  "suggest a source": "sugiere una fuente",
+  "suggest a source": "sugerir una fuente",
   "Point to the label and the source. Documented claims cite records; invite them to check.": "Señala la etiqueta y la fuente. Las afirmaciones documentadas citan registros; invítalos a comprobarlo.",
   "County page & share card →": "Página del condado e imagen para compartir →",
   "not": "no",
@@ -1386,7 +1386,38 @@
   "Nothing saved yet. Use “Save for offline” on a lesson or “Save this path” above.": "Aún no hay nada guardado. Usa “Guardar sin conexión” en una lección o “Guardar esta ruta” arriba.",
   "You’re offline. Saved lessons still work, and your progress will sync when you reconnect.": "Estás sin conexión. Las lecciones guardadas siguen funcionando y tu progreso se sincronizará al reconectarte.",
   "Saved lessons": "Lecciones guardadas",
-  "You're offline": "Estás sin conexión"
+  "You're offline": "Estás sin conexión",
+  "Feedback": "Comentarios",
+  "Feedback and suggestions": "Comentarios y sugerencias",
+  "Spotted an error, have a source, or want a topic covered? Tell us, no account needed.": "¿Viste un error, tienes una fuente o quieres que tratemos un tema? Cuéntanos, sin necesidad de cuenta.",
+  "We read every message. Corrections with a source help most. No account needed.": "Leemos cada mensaje. Las correcciones con una fuente son las que más ayudan. No necesitas cuenta.",
+  "What is it about?": "¿Sobre qué es?",
+  "Something is wrong or needs a source": "Algo está mal o necesita una fuente",
+  "Suggest a new topic or lesson": "Sugerir un tema o una lección nueva",
+  "Add to or update a lesson": "Ampliar o actualizar una lección",
+  "Map data or a place we missed": "Datos del mapa o un lugar que nos faltó",
+  "Something on the site isn’t working": "Algo del sitio no funciona",
+  "Press, partnership or speaking request": "Prensa, alianzas o invitaciones a hablar",
+  "Privacy or data deletion request": "Privacidad o solicitud de borrar datos",
+  "Your message": "Tu mensaje",
+  "A source or link": "Una fuente o enlace",
+  "(optional, for a reply)": "(opcional, para responderte)",
+  "Your email is never published or shared. See": "Tu correo nunca se publica ni se comparte. Consulta",
+  "privacy": "privacidad",
+  "Cancel": "Cancelar",
+  "Sending…": "Enviando…",
+  "Please write a few words.": "Escribe unas palabras, por favor.",
+  "That email address doesn’t look right.": "Ese correo electrónico no parece correcto.",
+  "Thank you. Your message was sent.": "Gracias. Tu mensaje fue enviado.",
+  "Thank you. Your message was sent. We’ll reply by email if we have questions.": "Gracias. Tu mensaje fue enviado. Te responderemos por correo si tenemos preguntas.",
+  "Suggest an edit to this section": "Sugerir un cambio en esta sección",
+  "See something wrong, missing or out of date in this lesson?": "¿Ves algo incorrecto, faltante o desactualizado en esta lección?",
+  "Report an error or suggest an update": "Reportar un error o sugerir una actualización",
+  "Is there a topic we haven’t covered, or a lesson that needs updating?": "¿Hay un tema que no hemos tratado o una lección que necesita actualizarse?",
+  "Suggest a topic": "Sugerir un tema",
+  "Suggest an update": "Sugerir una actualización",
+  "Tell us": "Cuéntanos",
+  "Or tell us privately": "O cuéntanos en privado"
  },
  "patterns": [
   [
@@ -1516,6 +1547,10 @@
   [
    "^Total: ([\\d.]+) MB of narration\\.$",
    "Total: $1 MB de narración."
+  ],
+  [
+   "^About: (.+)$",
+   "Sobre: $1"
   ]
  ]
 }

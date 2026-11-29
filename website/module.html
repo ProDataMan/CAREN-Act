@@ -58,13 +58,14 @@
         Object.keys(cat.labels).map(k => ui.chip(cat, k)).join(' ') + '</div>';
       if (m.status === 'outline') {
         h += '<p class="lede">' + esc(m.short) + '</p><h2>What this module will cover</h2><ul>' + m.topics.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' +
-          '<div class="callout info">This module is being written. Know this history well, or have sources to add? <a href="volunteer.html#reviewer">Join as a researcher or history reviewer</a>, or <a href="https://github.com/ProDataMan/CAREN-Act/issues/new?title=' + encodeURIComponent('[Learn] Module ' + m.num + ': ') + '" target="_blank" rel="noopener">suggest a source</a>.</div>';
+          '<div class="callout info">This module is being written. Know this history well, or have sources to add? <a href="volunteer.html#reviewer">Join as a researcher or history reviewer</a>, or <button type="button" class="suggest-edit" data-feedback data-kind="update">suggest a source</button>.</div>';
       } else {
         if (window.CarenI18n && CarenI18n.lang !== 'en' && !m.translated) h += '<div class="callout" translate="no">Este módulo aún no está traducido al español; se muestra en inglés. <a href="volunteer.html">¿Puedes ayudar a traducirlo?</a></div>';
         h += '<div id="narr" class="narr" hidden></div>';
         h += '<p class="lede" data-narr="intro">' + esc(m.intro) + '</p>';
         h += m.sections.map((s, n) => '<section class="s" id="s' + (n + 1) + '"><h2><span data-narr="h' + n + '">' + esc(s.h) + '</span> ' + ui.chip(cat, s.label) + '</h2><div data-narr="s' + n + '">' + s.body + '</div>' +
-          ((s.sources || []).length ? '<div class="refs">Sources: ' + s.sources.map(k => '<a href="#src-' + k + '">[' + refNum(k) + ']</a>').join('') + '</div>' : '') + '</section>').join('');
+          '<div class="refs">' + ((s.sources || []).length ? 'Sources: ' + s.sources.map(k => '<a href="#src-' + k + '">[' + refNum(k) + ']</a>').join('') + ' · ' : '') +
+          '<button type="button" class="suggest-edit" data-feedback data-kind="update" data-section="' + esc(s.h) + '">Suggest an edit to this section</button></div></section>').join('');
         if ((m.timeline || []).length) h += '<h2>Timeline</h2>' + ui.timeline(cat, m.timeline, false);
       }
       if ((m.map || []).length) h += '<h2>See it on the map</h2><p class="maplinks">' + m.map.map(x => '<a class="btn secondary" href="' + x.href + '">🗺 ' + esc(x.t) + '</a>').join('') + '</p>';
@@ -79,9 +80,11 @@
       if (srcIds.length) h += '<h2 id="sources">Sources</h2><ol class="sources">' + srcIds.map(k => {
         const s = m.sourcesList[k];
         return '<li id="src-' + k + '">' + (s.url ? '<a href="' + esc(s.url) + '"' + (/^https?:/.test(s.url) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(s.t) + '</a>' : esc(s.t)) + '</li>';
-      }).join('') + '</ol><p class="note">Some links go to encyclopedia overviews that cite the primary documents; reviewers are replacing them with the originals.</p>';
+      }).join('') + '</ol><p class="note">Some links go to encyclopedia overviews that cite the primary documents; reviewers are replacing them with the originals.</p>' +
+        '<div class="callout info">See something wrong, missing or out of date in this lesson? <button type="button" class="btn secondary" data-feedback data-kind="correction">Report an error or suggest an update</button></div>';
       h += '<div class="pager">' + (prev ? '<a href="module.html?m=' + prev.id + pq + '">← Module ' + prev.num + ': ' + esc(prev.title.split(':')[0]) + '</a>' : '<span></span>') +
         (next ? '<a href="module.html?m=' + next.id + pq + '">Module ' + next.num + ': ' + esc(next.title.split(':')[0]) + ' →</a>' : (path ? '<a href="learn.html#path-' + path.id + '">✓ Back to the path</a>' : '<a href="learn.html#quests">Quest board →</a>')) + '</div>';
+      window.CarenFeedbackContext = { module: m.id, title: 'Lesson ' + m.num + ': ' + m.title };
       main.innerHTML = h;
 
       const finish = document.getElementById('finish');

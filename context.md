@@ -21,7 +21,8 @@ A public repository and advocacy site supporting a federal version of San Franci
 | GitHub Pages | Live |
 | Azure | Live, deployed for commit c359e78 (Learn). `/api/health`: `comments true`, `google true`, `facebook false`. Migration 002 applied, and `/api/learn/sync` tested live |
 | Workflows | All four pushed. Deploy succeeds. Refresh run tested by hand on 2026-11-09 |
-| Comments | `GITHUB_TOKEN` is connected (2026-11-09). Posting from the website is on; no live test comment yet |
+| Comments | Since 2026-11-29 bill comments are saved in SQL (`bill_comments`, migration 007) and published to GitHub by an editor from `admin.html#billComments` (uses `GITHUB_TOKEN`, connected 2026-11-09). `/api/health`: `comments` = database configured, `publish` = token present |
+| Feedback | Since 2026-11-29: `feedback` table (migration 007), `POST /api/feedback`, admin review at `admin.html#feedback`. Widget in `site.js` on every page with `#siteHeader` |
 | Google sign-in | Connected (2026-11-09). Not tested end to end yet |
 | Facebook sign-in | Not started |
 | Content | 0 GitHub issues: no comments, old-law reports, volunteers or cases yet. 0 volunteer sign-ups in SQL |
@@ -36,7 +37,7 @@ A public repository and advocacy site supporting a federal version of San Franci
   - `assets/learn.js`: `window.CarenLearn`. Handles the device ID (`localStorage` `caren-device`), local progress (`caren-learn`), syncing through `/api/learn/sync`, XP, levels and badges, plus shared UI (`ui.quiz`, `ui.timeline`, `ui.chip`, `ui.award`).
   - **Learn content:** all in `data/learn.json`. The server reads the same file to set XP, so the browser can't award itself XP.
 - **Server** in `server/`: Node 22, Express, `mssql` with managed-identity auth, migrations in `src/migrations`.
-  - **Endpoints:** health, volunteers (sign-up, coverage, admin), comments (creates a GitHub issue), Learn (`/api/learn/sync`, `/api/learn/teams`), Google/Facebook OAuth.
+  - **Endpoints:** health, volunteers (sign-up, coverage, admin), comments (saved for review; admin publish creates a GitHub issue), feedback, Learn (`/api/learn/sync`, `/api/learn/teams`), Google/Facebook OAuth.
   - **Migrations:** `001_initial` (users, sessions, volunteers) and `002_learn` (`learn_events`: `device_id` or `user_id`, `event_key`, `xp`, `state`). Signing in claims the device's rows and removes duplicates.
   - **Sessions:** a cookie on Azure; on GitHub Pages, a bearer token handed back as `#caren_token=` only to `CORS_ORIGINS`.
 - **Azure:**
@@ -177,6 +178,12 @@ A public repository and advocacy site supporting a federal version of San Franci
     - Monroe Work Today matched by "County, ST"; covenants by jurisdiction; contested deaths by county.
     - Destroyed communities, sites, old laws and redlining cities by distance from the county center.
     - New `redlining_cities.json` (city grade counts plus centers), written by `write_redlining_cities` in `build_redlining`.
+  - **2026-11-29, feedback everywhere:** the owner asked whether there was an easy, visible way to give feedback and suggest topics. There wasn't: no feedback link in the header or footer, none on written lessons (the only one showed on outline lessons), and every route was a public GitHub issue.
+    - **Built:** a Feedback button (fixed bottom left) and footer button on every page, opening a `<dialog>` form (kinds: correction, topic, update, map, site, press, privacy, other; message, source, name, email, honeypot). Context comes from `window.CarenFeedbackContext` (set by `module.html`) and `data-feedback`, `data-kind`, `data-module` and `data-section` attributes.
+    - **Entry points:** "Suggest an edit to this section" on every lesson section, a "Report an error" callout at the end of each lesson, "Suggest a topic" and "Suggest an update" on Learn, and private alternatives on the review, press, privacy (deletion requests are no longer public), county, teach, deaths and laws pages. The deaths and laws GitHub forms remain for structured reports.
+    - **Server:** migration 007 (`feedback`, `bill_comments`). `/api/comments` now saves to SQL instead of creating an issue; the admin publish (`PATCH /api/admin/bill-comments/:id` with status published) creates the issue, so `bill-comments.yml` still handles labels, accepted edits and stars. The bill page shows the poster's own comment as "Awaiting review" (local storage, 60 days).
+    - **Admin:** renamed Campaign Admin; Feedback and Bill comments sections. Fixed a duplicate `id="usage"` that made the usage report overwrite its heading.
+    - **Also:** Spanish strings, privacy page updated, axe target-size fix (inline buttons 24px), and tests: form opened from a lesson section, empty-message error, and the GitHub fallback with the server down.
   - **2026-11-29, prison labor, private prisons and the 26-versus-2 case:** the owner asked about a case where a Black defendant got 26 years and a white defendant 2, about mapping judges with the worst bias, Southern prison labor and private prisons, and a claim that Georgia made homelessness a felony with prisoners picking cotton.
     - **The case:** Lamar Lloyd (26 years, 2010) and Chase Legleitner (about 2 years, 2011), Martin County, Florida, Judge Sherwood Bauer Jr., both 138 points. Added to the Courts lesson's "Bias on the Bench" section with the prosecutor's cooperation explanation and PolitiFact's "Mostly True" rating; re-narrated.
     - **Judges:** not ranked by us (fairness and defamation risk, and the Herald-Tribune's method is disputed). The `justice` map layer shows published findings by place, naming a judge only where a published source did, with the judge's response. To add more judges, first read the original Herald-Tribune pages (not retrieved; paywalled).

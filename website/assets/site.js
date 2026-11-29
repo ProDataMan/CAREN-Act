@@ -88,6 +88,7 @@
   if (footer) {
     footer.className = 'site-footer';
     footer.innerHTML =
+      '<div class="foot-feedback"><button type="button" class="btn secondary" data-feedback>Feedback and suggestions</button> <span>Spotted an error, have a source, or want a topic covered? Tell us, no account needed.</span></div>' +
       '<div><a href="https://github.com/ProDataMan/CAREN-Act">GitHub</a>·<a href="../docs/SF-CAREN-Act.pdf" download>Original SF ordinance (PDF)</a>·<a href="data.html">Data &amp; methodology</a>·<a href="brief.html">Brief for lawmakers</a>·<a href="press.html">Press</a>·<a href="privacy.html">Privacy</a></div>' +
       '<div style="margin-top:6px">Public data from EJI, Mapping Police Violence, FBI, CDC, U.S. Census Bureau and Mapping Inequality. Verify with primary sources.</div>';
   }
@@ -228,4 +229,113 @@
   }
   window.addEventListener('online', status); window.addEventListener('offline', status);
   if (!navigator.onLine) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', status); else status(); }
+})();
+
+// ---------------------------------------------------------------- Feedback and suggestions (every page)
+// A "Feedback" button (corner of every page, and in the footer) opens one short form. Submissions go to the
+// campaign server (POST /api/feedback, stored in the database, reviewed on admin.html). If the server can't be
+// reached, the visitor can post the same text on GitHub instead (public).
+// Other scripts can open it with context: CarenFeedback.open({ kind: 'update', module: 'courts', section: 'Bail' }).
+(function () {
+  'use strict';
+  if (!document.getElementById('siteHeader')) return; // embeds and bare pages
+  var AZURE = 'https://caren-act-server.calmpebble-c668572f.centralus.azurecontainerapps.io';
+  var base = /azurecontainerapps\.io$|^localhost$|^127\./.test(location.hostname) ? '' : AZURE;
+  var KINDS = [
+    ['correction', 'Something is wrong or needs a source'],
+    ['topic', 'Suggest a new topic or lesson'],
+    ['update', 'Add to or update a lesson'],
+    ['map', 'Map data or a place we missed'],
+    ['site', 'Something on the site isn’t working'],
+    ['press', 'Press, partnership or speaking request'],
+    ['privacy', 'Privacy or data deletion request'],
+    ['other', 'Something else']
+  ];
+  var ctx = {}, dlg = null, opener = null;
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function build() {
+    dlg = document.createElement('dialog');
+    dlg.className = 'fb-dialog'; dlg.setAttribute('aria-labelledby', 'fbTitle');
+    dlg.innerHTML =
+      '<form id="fbForm" novalidate>' +
+      '<div class="fb-head"><h2 id="fbTitle">Feedback and suggestions</h2><button type="button" class="fb-x" id="fbClose" aria-label="Close">×</button></div>' +
+      '<p class="note">We read every message. Corrections with a source help most. No account needed.</p>' +
+      '<label for="fbKind">What is it about?</label><select id="fbKind">' + KINDS.map(function (k) { return '<option value="' + k[0] + '">' + k[1] + '</option>'; }).join('') + '</select>' +
+      '<p class="fb-about" id="fbAbout" hidden></p>' +
+      '<label for="fbMsg">Your message</label><textarea id="fbMsg" rows="6" required></textarea>' +
+      '<label for="fbSrc">A source or link <span class="note">(optional)</span></label><input id="fbSrc" type="url" inputmode="url" placeholder="https://">' +
+      '<div class="fb-row"><div><label for="fbName">Name <span class="note">(optional)</span></label><input id="fbName" maxlength="80" autocomplete="name"></div>' +
+      '<div><label for="fbEmail">Email <span class="note">(optional, for a reply)</span></label><input id="fbEmail" type="email" maxlength="320" autocomplete="email"></div></div>' +
+      '<p class="note">Your email is never published or shared. See <a href="privacy.html">privacy</a>.</p>' +
+      '<input id="fbWebsite" tabindex="-1" autocomplete="off" aria-hidden="true" class="fb-hp">' +
+      '<p class="fb-msg" id="fbStatus" role="status" aria-live="polite"></p>' +
+      '<div class="fb-actions"><button class="btn" type="submit" id="fbSend">Send</button><button class="btn secondary" type="button" id="fbCancel">Cancel</button></div>' +
+      '</form>';
+    document.body.appendChild(dlg);
+    var $ = function (id) { return document.getElementById(id); };
+    function close() { dlg.close(); }
+    $('fbClose').addEventListener('click', close);
+    $('fbCancel').addEventListener('click', close);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+    dlg.addEventListener('close', function () { if (opener && opener.focus) opener.focus(); });
+    $('fbForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = $('fbMsg').value.trim(), st = $('fbStatus'), email = $('fbEmail').value.trim(), src = $('fbSrc').value.trim();
+      st.className = 'fb-msg';
+      if (msg.length < 5) { st.textContent = 'Please write a few words.'; st.className = 'fb-msg err'; $('fbMsg').focus(); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { st.textContent = 'That email address doesn’t look right.'; st.className = 'fb-msg err'; $('fbEmail').focus(); return; }
+      if (src && !/^https?:\/\//.test(src)) src = 'https://' + src;
+      var body = { kind: $('fbKind').value, page: location.pathname.split('/').pop() + location.search, module: ctx.module || '', section: ctx.section || '',
+        message: msg, source_url: src, name: $('fbName').value.trim(), contact_email: email, website: $('fbWebsite').value,
+        lang: (window.CarenI18n && window.CarenI18n.lang) || 'en' };
+      var btn = $('fbSend'); btn.disabled = true; st.textContent = 'Sending…';
+      var headers = { 'Content-Type': 'application/json' };
+      try { var t = localStorage.getItem('caren_token'); if (base && t) headers.Authorization = 'Bearer ' + t; } catch (err) { /* ignore */ }
+      fetch(base + '/api/feedback', { method: 'POST', headers: headers, body: JSON.stringify(body), credentials: base ? 'omit' : 'same-origin' })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) { var x = new Error(j.error || ''); x.status = r.status; throw x; } return j; }); })
+        .then(function () {
+          $('fbForm').reset(); ctx = {};
+          $('fbAbout').hidden = true;
+          st.textContent = 'Thank you. Your message was sent.' + (email ? ' We’ll reply by email if we have questions.' : '');
+          st.className = 'fb-msg ok';
+          if (window.CarenStats) CarenStats.event('feedback:' + body.kind);
+        })
+        .catch(function (err) {
+          if (err.status === 400) { st.textContent = err.message; st.className = 'fb-msg err'; return; }
+          var title = '[Feedback] ' + (KINDS.filter(function (k) { return k[0] === body.kind; })[0] || ['', ''])[1];
+          var text = msg + (src ? '\n\nSource: ' + src : '') + '\n\nPage: ' + body.page + (body.section ? ' (' + body.section + ')' : '');
+          st.innerHTML = 'The campaign server couldn’t be reached. Please try again in a minute, or <a target="_blank" rel="noopener" href="https://github.com/ProDataMan/CAREN-Act/issues/new?title=' +
+            encodeURIComponent(title) + '&body=' + encodeURIComponent(text.slice(0, 6000)) + '">post it on GitHub instead</a> (public; needs a free account).';
+          st.className = 'fb-msg err';
+        })
+        .then(function () { btn.disabled = false; });
+    });
+  }
+  function open(o) {
+    o = o || {};
+    if (!dlg) build();
+    opener = document.activeElement;
+    var page = window.CarenFeedbackContext || {};
+    ctx = { module: o.module || page.module || '', section: o.section || '' };
+    var about = o.about || [page.title, o.section].filter(Boolean).join(' › ');
+    var ab = document.getElementById('fbAbout');
+    ab.hidden = !about; ab.textContent = about ? 'About: ' + about : '';
+    document.getElementById('fbKind').value = o.kind || (ctx.module ? 'update' : 'correction');
+    if (o.message) document.getElementById('fbMsg').value = o.message;
+    var st = document.getElementById('fbStatus'); st.textContent = ''; st.className = 'fb-msg';
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    document.getElementById(o.kind ? 'fbMsg' : 'fbKind').focus();
+  }
+  window.CarenFeedback = { open: open };
+  var tab = document.createElement('button');
+  tab.type = 'button'; tab.className = 'fb-tab'; tab.setAttribute('data-feedback', '');
+  tab.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Feedback</span>';
+  document.body.appendChild(tab);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-feedback]');
+    if (!b) return;
+    e.preventDefault();
+    open({ kind: b.getAttribute('data-kind') || undefined, module: b.getAttribute('data-module') || undefined, section: b.getAttribute('data-section') || undefined });
+  });
+  if (/[?&#]feedback\b/.test(location.search + location.hash)) open({ kind: (/[?&]kind=([a-z]+)/.exec(location.search) || [])[1] });
 })();

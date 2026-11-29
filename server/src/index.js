@@ -185,7 +185,7 @@ app.post('/auth/logout', cors, async (req, res, next) => {
 app.use('/api', cors);
 
 app.get('/api/health', async (req, res) => {
-  const out = { ok: true, db: configured() ? 'unknown' : 'not-configured', comments: Boolean(process.env.GITHUB_TOKEN), auth: { google: PROVIDERS.google.enabled(), facebook: PROVIDERS.facebook.enabled() } };
+  const out = { ok: true, db: configured() ? 'unknown' : 'not-configured', comments: configured(), publish: Boolean(process.env.GITHUB_TOKEN), auth: { google: PROVIDERS.google.enabled(), facebook: PROVIDERS.facebook.enabled() } };
   if (configured()) {
     try {
       const pool = await Promise.race([getPool(), new Promise((_, rej) => setTimeout(() => rej(new Error('waking')), 4000))]);
@@ -248,42 +248,134 @@ app.post('/api/volunteers', rateLimit(5, 3600e3), async (req, res, next) => {
 });
 
 // ---------- Bill comments posted from the website (no GitHub account needed) ----------
-// The server creates a labeled GitHub issue in the same format the bill page builds, so the
-// existing pipeline (display, editor approval, gold stars) works unchanged.
-// Needs GITHUB_TOKEN: a fine-grained token with Issues read/write on this repository only.
+// Saved in the database first. An editor publishes each one from admin.html, which creates a labeled GitHub
+// issue in the same format the bill page builds, so the existing pipeline (display, accepted edits, gold
+// stars) works unchanged. Publishing needs GITHUB_TOKEN: a fine-grained token with Issues read/write on this
+// repository only.
 const GH_REPO = process.env.GITHUB_REPO || 'ProDataMan/CAREN-Act';
 const COMMENT_MARKER = '<!-- caren-bill-comment -->';
+function readBillComment(b) {
+  const title = String(b.title || '').trim();
+  const body = String(b.body || '');
+  const m = body.match(/```json\n(\{.*\})\n```/);
+  let data = null;
+  try { data = m && JSON.parse(m[1]); } catch (e) { data = null; }
+  if (!/^\[Bill (comment|edit)\] .{1,180}$/.test(title) || !body.startsWith(COMMENT_MARKER) || body.length > 12000 ||
+      !data || !/^[\w.-]{1,40}$/.test(String(data.para || '')) || !/^[a-z0-9]{6,40}$/i.test(String(data.token || ''))) return null;
+  return { title, body, para: String(data.para), token: String(data.token) };
+}
+async function createIssue(title, body, labels) {
+  const r = await fetch('https://api.github.com/repos/' + GH_REPO + '/issues', {
+    method: 'POST',
+    headers: { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'caren-act-server', 'Content-Type': 'application/json' },
+    body: JSON.stringify({ title, body, labels })
+  });
+  if (!r.ok) { console.error('GitHub issue create failed', r.status, (await r.text()).slice(0, 300)); return null; }
+  return r.json();
+}
 app.post('/api/comments', rateLimit(10, 3600e3), async (req, res, next) => {
   try {
-    if (!process.env.GITHUB_TOKEN) return res.status(503).json({ error: 'Posting from the website is not set up yet.' });
+    if (!configured()) return res.status(503).json({ error: 'Posting from the website is not set up yet.' });
     const b = req.body || {};
-    if (b.website) return res.json({ ok: true }); // honeypot
-    const title = String(b.title || '').trim();
-    let body = String(b.body || '');
+    if (b.website) return res.json({ ok: true, status: 'new' }); // honeypot
+    const c = readBillComment(b);
+    if (!c) return res.status(400).json({ error: 'That comment could not be read. Please reload the page and try again.' });
     const name = String(b.name || '').replace(/[<>@\[\]`*_#]/g, '').trim().slice(0, 60);
-    const m = body.match(/```json\n(\{.*\})\n```/);
-    let data = null;
-    try { data = m && JSON.parse(m[1]); } catch (e) { data = null; }
-    if (!/^\[Bill (comment|edit)\] .{1,180}$/.test(title) || !body.startsWith(COMMENT_MARKER) || body.length > 12000 ||
-        !data || !/^[\w.-]{1,40}$/.test(String(data.para || '')) || !/^[a-z0-9]{6,40}$/i.test(String(data.token || ''))) {
-      return res.status(400).json({ error: 'That comment could not be read. Please reload the page and try again.' });
-    }
     const user = await currentUser(req).catch(() => null);
     const by = (user && user.name) || name || 'Anonymous';
-    // Break @mentions so a comment can't notify arbitrary GitHub users.
-    body = body.replace(/@(?=[\w-])/g, '@​');
-    body = body.replace(COMMENT_MARKER + '\n', COMMENT_MARKER + '\n**Posted from the website by:** ' + by + (user ? ' (signed in)' : '') + '\n');
-    const r = await fetch('https://api.github.com/repos/' + GH_REPO + '/issues', {
-      method: 'POST',
-      headers: { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'caren-act-server', 'Content-Type': 'application/json' },
-      body: JSON.stringify({ title, body, labels: ['bill-comment'] })
-    });
-    if (!r.ok) {
-      console.error('GitHub issue create failed', r.status, (await r.text()).slice(0, 300));
-      return res.status(502).json({ error: 'GitHub did not accept the comment. Please try again later.' });
+    // Break @mentions so a comment can't notify arbitrary GitHub users once published.
+    const body = c.body.replace(/@(?=[\w-])/g, '@​')
+      .replace(COMMENT_MARKER + '\n', COMMENT_MARKER + '\n**Posted from the website by:** ' + by + (user ? ' (signed in)' : '') + '\n');
+    const pool = await getPool();
+    const r = await pool.request().input('uid', sql.Int, user ? user.id : null).input('para', sql.NVarChar(40), c.para).input('tok', sql.NVarChar(40), c.token)
+      .input('ti', sql.NVarChar(200), c.title).input('bd', sql.NVarChar(sql.MAX), body).input('au', sql.NVarChar(80), by)
+      .query('INSERT INTO dbo.bill_comments (user_id, para, token, title, body, author) OUTPUT inserted.id VALUES (@uid, @para, @tok, @ti, @bd, @au)');
+    res.status(201).json({ ok: true, id: r.recordset[0].id, status: 'new', author: by });
+  } catch (e) { next(e); }
+});
+
+app.get('/api/admin/bill-comments', requireAdmin, async (req, res, next) => {
+  try {
+    const pool = await getPool();
+    const r = await pool.request().query('SELECT TOP 1000 id, created_at, para, title, body, author, status, issue_number, issue_url, reviewed_at FROM dbo.bill_comments ORDER BY created_at DESC');
+    res.json(r.recordset);
+  } catch (e) { next(e); }
+});
+
+// status "published" creates the public GitHub issue; "declined" keeps it private.
+app.patch('/api/admin/bill-comments/:id', requireAdmin, async (req, res, next) => {
+  try {
+    const status = str((req.body || {}).status, 20);
+    if (!['new', 'published', 'declined'].includes(status)) return res.status(400).json({ error: 'Invalid status' });
+    const id = parseInt(req.params.id, 10);
+    const pool = await getPool();
+    const row = (await pool.request().input('id', sql.Int, id).query('SELECT * FROM dbo.bill_comments WHERE id = @id')).recordset[0];
+    if (!row) return res.status(404).json({ error: 'Not found' });
+    let num = row.issue_number, url = row.issue_url;
+    if (status === 'published' && !num) {
+      if (!process.env.GITHUB_TOKEN) return res.status(503).json({ error: 'Publishing needs GITHUB_TOKEN on the server.' });
+      const j = await createIssue(row.title, row.body, ['bill-comment']);
+      if (!j) return res.status(502).json({ error: 'GitHub did not accept the comment. Please try again later.' });
+      num = j.number; url = j.html_url;
     }
-    const j = await r.json();
-    res.json({ ok: true, number: j.number, url: j.html_url, author: by });
+    await pool.request().input('id', sql.Int, id).input('s', sql.NVarChar(20), status).input('n', sql.Int, num).input('u', sql.NVarChar(300), url)
+      .query('UPDATE dbo.bill_comments SET status = @s, issue_number = @n, issue_url = @u, reviewed_at = SYSUTCDATETIME() WHERE id = @id');
+    res.json({ ok: true, issue_number: num, issue_url: url });
+  } catch (e) { next(e); }
+});
+
+// ---------- Feedback and suggestions from any page ----------
+const FEEDBACK_KINDS = new Set(['correction', 'topic', 'update', 'map', 'site', 'press', 'privacy', 'other']);
+const FEEDBACK_STATUS = ['new', 'reviewing', 'done', 'declined'];
+app.post('/api/feedback', rateLimit(10, 3600e3), async (req, res, next) => {
+  try {
+    const b = req.body || {};
+    if (b.website) return res.json({ ok: true }); // honeypot
+    const user = await currentUser(req).catch(() => null);
+    const v = {
+      kind: FEEDBACK_KINDS.has(b.kind) ? b.kind : 'other',
+      page: str(b.page, 300) || null,
+      module: /^[a-z0-9-]{1,60}$/.test(String(b.module || '')) ? b.module : null,
+      section: str(b.section, 200) || null,
+      message: typeof b.message === 'string' ? b.message.trim().slice(0, 8000) : '',
+      source: /^https?:\/\/[^\s<>"]{4,490}$/.test(str(b.source_url, 500)) ? str(b.source_url, 500) : null,
+      name: str(b.name, 80).replace(/[<>]/g, '') || null,
+      email: str(b.contact_email, 320).toLowerCase() || null,
+      lang: b.lang === 'es' ? 'es' : 'en'
+    };
+    const errors = [];
+    if (v.message.length < 5) errors.push('Please write a few words.');
+    if (v.email && !isEmail(v.email)) errors.push('That email address doesn’t look right.');
+    if (errors.length) return res.status(400).json({ error: errors.join(' ') });
+    const pool = await getPool();
+    await pool.request().input('uid', sql.Int, user ? user.id : null).input('k', sql.NVarChar(20), v.kind).input('pg', sql.NVarChar(300), v.page)
+      .input('m', sql.NVarChar(60), v.module).input('sec', sql.NVarChar(200), v.section).input('msg', sql.NVarChar(sql.MAX), v.message)
+      .input('src', sql.NVarChar(500), v.source).input('n', sql.NVarChar(80), v.name).input('em', sql.NVarChar(320), v.email || (user && user.email) || null)
+      .input('lg', sql.Char(2), v.lang)
+      .query(`INSERT INTO dbo.feedback (user_id, kind, page, module_id, section, message, source_url, name, contact_email, lang)
+              VALUES (@uid, @k, @pg, @m, @sec, @msg, @src, @n, @em, @lg)`);
+    res.status(201).json({ ok: true });
+  } catch (e) { next(e); }
+});
+
+app.get('/api/admin/feedback', requireAdmin, async (req, res, next) => {
+  try {
+    const pool = await getPool();
+    const r = await pool.request().query('SELECT TOP 2000 * FROM dbo.feedback ORDER BY created_at DESC');
+    res.json(r.recordset);
+  } catch (e) { next(e); }
+});
+
+app.patch('/api/admin/feedback/:id', requireAdmin, async (req, res, next) => {
+  try {
+    const b = req.body || {};
+    const status = str(b.status, 20);
+    if (status && !FEEDBACK_STATUS.includes(status)) return res.status(400).json({ error: 'Invalid status' });
+    const pool = await getPool();
+    await pool.request().input('id', sql.Int, parseInt(req.params.id, 10)).input('s', sql.NVarChar(20), status || null)
+      .input('note', sql.NVarChar(1000), typeof b.admin_note === 'string' ? b.admin_note.slice(0, 1000) : null).input('hasNote', sql.Bit, typeof b.admin_note === 'string' ? 1 : 0)
+      .query('UPDATE dbo.feedback SET status = COALESCE(@s, status), admin_note = CASE WHEN @hasNote = 1 THEN @note ELSE admin_note END, updated_at = SYSUTCDATETIME() WHERE id = @id');
+    res.json({ ok: true });
   } catch (e) { next(e); }
 });
 

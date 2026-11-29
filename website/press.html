@@ -98,7 +98,7 @@ About the Federal CAREN Act campaign
     const $ = id => document.getElementById(id);
     $('contactBox').innerHTML = PRESS.email
       ? '<b>' + PRESS.name + '</b><br><a href="mailto:' + PRESS.email + '">' + PRESS.email + '</a>' + (PRESS.phone ? '<br>' + PRESS.phone : '')
-      : 'Reporters can reach the campaign by <a href="https://github.com/ProDataMan/CAREN-Act/issues/new?title=%5BPress%5D%20" target="_blank" rel="noopener">opening a request on GitHub</a> (it is public; include only how to reach you). A press email will be listed here soon.';
+      : 'Reporters can reach the campaign through the <button type="button" class="suggest-edit" data-feedback data-kind="press">press and partnership form</button> (private; include how to reach you). A press email will be listed here soon.';
     fetch('data/city_calls.json').then(r => r.json()).then(c => {
       const sf = c.cities.find(x => /San Francisco/.test(x.city)); if (!sf) return;
       const p = (100 * sf.enforcement / sf.calls).toFixed(1); $('fSf').textContent = p + '%';

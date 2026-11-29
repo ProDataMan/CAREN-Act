@@ -79,8 +79,8 @@
 
     <div class="banner" id="statusBanner">Loading bill and public comments…</div>
     <details class="admin"><summary>How comments work / for editors</summary>
-      <p>Comments are public and stored as <a href="https://github.com/ProDataMan/CAREN-Act/issues?q=label%3Abill-comment" target="_blank" rel="noopener">GitHub issues</a>. You can post directly from this page, no account needed. If the campaign server is unavailable, GitHub opens with your comment pre-filled instead, and you click <em>Create</em> there (free GitHub account).</p>
-      <p><strong>Editors:</strong> open a comment's “View on GitHub” link. Add the <code>accepted</code> label to approve it: an automated workflow merges the proposed text into the bill, records the previous version, and the commenter receives a gold star. Add the <code>hidden</code> label to remove spam or abuse from this page.</p>
+      <p>Post directly from this page, no account needed. Your comment is saved privately first, and an editor reviews it, usually within a few days. Approved comments become public as <a href="https://github.com/ProDataMan/CAREN-Act/issues?q=label%3Abill-comment" target="_blank" rel="noopener">GitHub issues</a> and appear here. If the campaign server is unavailable, GitHub opens with your comment pre-filled instead, and you click <em>Create</em> there (free GitHub account; that posts publicly right away).</p>
+      <p><strong>Editors:</strong> review new comments on the <a href="admin.html#billComments">admin page</a> and publish or decline them. On a published comment's “View on GitHub” page, add the <code>accepted</code> label to approve the edit: an automated workflow merges the proposed text into the bill, records the previous version, and the commenter receives a gold star. Add the <code>hidden</code> label to remove spam or abuse from this page.</p>
     </details>
     <div id="bill"></div>
   </main>
@@ -182,7 +182,7 @@
       };
     }
 
-    // Post through the campaign server when it has a GitHub token configured; otherwise fall back to GitHub.
+    // Post through the campaign server (saved for editor review); if it's unavailable, fall back to GitHub.
     let apiComments = false;
     if (window.CarenAPI) window.CarenAPI.get('/api/health').then(h => { apiComments = Boolean(h.comments); }).catch(() => {});
 
@@ -267,7 +267,7 @@
         if (c.token) seenTokens.add(c.token);
       });
       // Pending: drafted here, not yet seen on GitHub
-      const pending = store.get(PENDING_KEY, []).filter(c => !seenTokens.has(c.token) && Date.now() - Date.parse(c.time) < 7 * 864e5);
+      const pending = store.get(PENDING_KEY, []).filter(c => !seenTokens.has(c.token) && Date.now() - Date.parse(c.time) < (c.review ? 60 : 7) * 864e5);
       store.set(PENDING_KEY, pending);
       pending.forEach(c => (comments[c.para] = comments[c.para] || []).push(Object.assign({ pending: true }, c)));
     }
@@ -301,7 +301,7 @@
       if (!list.length) html += '<p class="empty">No comments on this paragraph yet.</p>';
       list.forEach((c, i) => {
         const base = textAtRev(p, c.rev);
-        const tag = c.accepted ? '<span class="tag gold">Accepted</span>' : c.pending ? '<span class="tag">Pending</span>' : c.proposed ? '<span class="tag edit">Suggested edit</span>' : '<span class="tag">Comment</span>';
+        const tag = c.accepted ? '<span class="tag gold">Accepted</span>' : c.pending ? '<span class="tag">' + (c.review ? 'Awaiting review' : 'Pending') + '</span>' : c.proposed ? '<span class="tag edit">Suggested edit</span>' : '<span class="tag">Comment</span>';
         html += '<div class="comment' + (c.accepted ? ' accepted' : '') + (c.pending ? ' pending' : '') + '" data-i="' + i + '" tabindex="0">' +
           '<div class="meta"><span class="who">' + (c.avatar ? '<img alt="" src="' + esc(c.avatar) + '&s=40">' : '') +
           (c.accepted ? '<span class="star" title="Accepted into the bill">★</span>' : '') +
@@ -309,7 +309,8 @@
           (c.text ? '<div>' + esc(c.text).replace(/\n/g, '<br>') + '</div>' : '') +
           (c.proposed ? '<div class="hint">▸ Click to see proposed changes</div><div class="diff">' + diffWords(base, c.proposed) + '</div>' : '') +
           '<div class="actions">' + (c.url ? '<a target="_blank" rel="noopener" href="' + esc(c.url) + '">View on GitHub</a>' : '') +
-          (c.pending ? '<span class="note">Not saved yet. Click Create on GitHub to publish it.</span> <a target="_blank" rel="noopener" href="' + esc(c.postUrl) + '">Finish posting on GitHub</a><button class="linkish" type="button" data-discard="' + esc(c.token) + '">Discard</button>' : '') +
+          (c.pending && c.review ? '<span class="note">Saved. Only you can see it here until an editor publishes it.</span>' : '') +
+          (c.pending && !c.review ? '<span class="note">Not saved yet. Click Create on GitHub to publish it.</span> <a target="_blank" rel="noopener" href="' + esc(c.postUrl) + '">Finish posting on GitHub</a><button class="linkish" type="button" data-discard="' + esc(c.token) + '">Discard</button>' : '') +
           '</div></div>';
       });
       body.innerHTML = html;
@@ -337,7 +338,7 @@
         '<label for="cText">Comment / rationale</label><textarea id="cText" placeholder="Why should this change?"></textarea>' +
         (apiComments ? '<label for="cName">Your name <span class="note">(optional, shown publicly)</span></label><input id="cName" maxlength="60" autocomplete="name" style="width:100%;padding:8px;font:inherit;border:1px solid #bbb;border-radius:4px">' +
           '<input id="cWebsite" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">' +
-          '<p class="note">Comments are public and appear here within a minute.</p>'
+          '<p class="note">An editor reviews comments before they become public. You’ll see yours here, marked “Awaiting review,” in the meantime.</p>'
           : '<p class="note">Comments are public. Next, GitHub opens with your comment pre-filled. Sign in (free) and click <em>Create</em>. <b>Your comment is not saved until you click Create on GitHub.</b></p>') +
         '<div class="btn-row"><button class="btn" type="submit" id="cSubmit">' + (apiComments ? 'Post comment' : 'Continue to post on GitHub ↗') + '</button>' +
         '<button class="btn secondary" type="button" id="viewAll">View comments (' + (comments[pid] || []).length + ')</button></div>' +
@@ -359,8 +360,9 @@
           btn.disabled = true; btn.textContent = 'Posting…';
           window.CarenAPI.post('/api/comments', { title: issue.title, body: issue.body, name: c.name, website: (document.getElementById('cWebsite') || {}).value })
             .then(r => {
-              (comments[pid] = comments[pid] || []).push(Object.assign({}, c, { author: r.author || c.name || 'Anonymous', url: r.url, id: 'gh' + r.number, number: r.number }));
-              try { sessionStorage.removeItem(CACHE_KEY); } catch (err) {}
+              const mine = Object.assign({}, c, { author: r.author || c.name || 'Anonymous', review: true });
+              store.set(PENDING_KEY, store.get(PENDING_KEY, []).concat([mine]));
+              (comments[pid] = comments[pid] || []).push(Object.assign({ pending: true }, mine));
               refreshHighlights();
               renderList(pid);
               if (window.CarenLearn) CarenLearn.ui.award('quest:suggest-bill-edit', 'Improved the bill');

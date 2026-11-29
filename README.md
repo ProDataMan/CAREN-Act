@@ -41,6 +41,7 @@ The site runs at **https://prodataman.github.io/CAREN-Act/website/** (GitHub Pag
     - Tested with real Tab, Enter and Escape key presses.
   - **Known limits:** audio is computer-narrated, and the full text is always on the page.
   - **Re-test:** `.tools/axe.js URL WIDTH` (headless Chrome plus axe-core).
+- **Feedback and suggestions (2026-11-29):** a **Feedback** button on every page (bottom left, and in the footer) opens one short form with no account needed: corrections, new topics, lesson updates, map data, site problems, press and privacy requests. On lessons it records the lesson and section, and every section has **Suggest an edit to this section**. The Learn page has **Suggest a topic**. Submissions are saved in the database and reviewed at `admin.html#feedback`. If the server is down, the form offers to post on GitHub instead. Spanish included. (`CarenFeedback.open({kind, module, section})` in `assets/site.js`; `?feedback&kind=topic` opens it from a link.)
 - **Review and fact-check queue:** https://prodataman.github.io/CAREN-Act/website/review.html
   - **Lessons:** each has a `reviewed` field (`{"date", "by"}`, null until a historian reviews it). Lesson pages show the review status and a "Fact-checked <date>" link.
   - **`factChecks` in `learn.json`:** time-sensitive claims with a status (open, verified or corrected), date checked, note, sources and recheck date.
@@ -126,7 +127,8 @@ The site uses a **hub and spoke** model: English is the hub, and each other lang
 | GitHub Pages site | ✅ Live, redeploys on every push to `main` |
 | Azure server + database | ✅ Live. Deploys on every push. `/api/health` reports `"db":"ok"` |
 | Volunteer sign-up (private, Azure SQL) | ✅ Works on both copies of the site. No sign-ups yet |
-| Bill comments | ✅ Switched on (Nov 9): the website posts comments directly. A first live test comment is still to come |
+| Bill comments | ✅ Saved in the database first (since 2026-11-29); an editor publishes each one to GitHub from `admin.html#billComments` |
+| Feedback | ✅ A Feedback button on every page (bottom left and in the footer), plus “Suggest an edit” on every lesson section and “Suggest a topic” on Learn. Saved in the database, reviewed at `admin.html#feedback` |
 | Google sign-in | ✅ Switched on (Nov 9). Test it on the admin page and the Learn page |
 | Facebook sign-in | ⬜ Not started (see [Step C](#c-facebook-sign-in-optional)) |
 | Weekly data refresh | ✅ Runs Mondays 09:17 UTC. Tested by hand on Nov 9. It now also redeploys the Azure copy |
@@ -156,7 +158,7 @@ az containerapp update -n caren-act-server -g CARENAct --set-env-vars \
   GOOGLE_OAUTH_CLIENT_SECRET=secretref:google-client-secret
 ```
 
-Then `/api/health` should show `"comments":true`, and the bill page's button changes from **Continue to post on GitHub** to **Post comment**. Website comments are posted as GitHub issues labeled `bill-comment`, with "Posted from the website by: <name>" (or *Anonymous*). Each IP address can post 10 an hour, and @mentions are disabled so a comment can't notify GitHub users.
+Then `/api/health` should show `"publish":true`. Website comments are saved in the database (`"comments":true` once the database is connected) and the bill page shows **Post comment**. When an editor clicks **Publish** on `admin.html#billComments`, the comment is posted as a GitHub issue labeled `bill-comment`, with "Posted from the website by: <name>" (or *Anonymous*). Each IP address can post 10 an hour, and @mentions are disabled so a comment can't notify GitHub users.
 
 The token should be a fine-grained token limited to this repository with only **Issues: Read and write**, and it expires after the period you chose. To replace it, create a new one at https://github.com/settings/personal-access-tokens/new and run `az containerapp secret set -n caren-act-server -g CARENAct --secrets github-token=NEW_TOKEN`, then restart the app (`az containerapp revision restart`, or push any change).
 
@@ -213,7 +215,9 @@ The 120th Congress takes office January 3, 2027, and several states redrew their
 
 | Task | Where | How |
 |---|---|---|
-| Approve a bill comment | [Issues labeled `bill-comment`](https://github.com/ProDataMan/CAREN-Act/issues?q=label%3Abill-comment) | Add the `accepted` label. The edit is merged into the bill on both copies of the site and the commenter gets a ⭐. Add `hidden` for spam. |
+| Read feedback and topic suggestions | `/website/admin.html#feedback` | Set each to reviewing, done or declined, and add a note. Reply from your own email. Put accepted corrections in the fact-check queue. |
+| Publish or decline a bill comment | `/website/admin.html#billComments` | **Publish** makes it a public GitHub issue; **Decline** keeps it private. |
+| Approve a bill comment's edit | [Issues labeled `bill-comment`](https://github.com/ProDataMan/CAREN-Act/issues?q=label%3Abill-comment) | Add the `accepted` label. The edit is merged into the bill on both copies of the site and the commenter gets a ⭐. Add `hidden` for spam. |
 | Verify an old-law report | [Issues labeled `residual-law`](https://github.com/ProDataMan/CAREN-Act/issues?q=label%3Aresidual-law) | Confirm the citation in the current official code, then swap `needs-verification` for `verified`. Move it along `repeal-requested` → `repeal-introduced` → `repealed`, or label it `not-residual`. |
 | Review stories | `/website/admin.html#stories` | Approve first-person accounts that don't name private people or make unverifiable accusations. Contact emails are never shown publicly. |
 | Welcome a volunteer | `/website/admin.html` (private sign-ups) or [issues labeled `volunteer`](https://github.com/ProDataMan/CAREN-Act/issues?q=label%3Avolunteer) | Set status **active** on the admin page, or add `volunteer-active`, then assign them to reports in their state. |
@@ -236,7 +240,8 @@ The 120th Congress takes office January 3, 2027, and several states redrew their
 | Hosting | Free static hosting, deployed on every push to `main` (branch `main`, repo root) | Container App `caren-act-server`, deployed by `deploy-server.yml` |
 | Volunteer sign-up, coverage counts | Calls the Azure API (CORS) | Same origin |
 | Sign-in and admin page | Signs in on Azure, then returns with a session token kept in the browser and sent as `Authorization: Bearer` | Regular sign-in cookie |
-| Bill comments | Read from GitHub issues; posted through the Azure API when it's switched on, otherwise through GitHub | Same |
+| Bill comments | Published comments read from GitHub issues; new ones saved through the Azure API for review (GitHub fallback if it's down) | Same |
+| Feedback form | Saved through the Azure API (GitHub fallback if it's down) | Same |
 | Map, data, trackers, lookup | Static | Static |
 
 Browsers never connect to the database directly. Every read and write goes through the API on Azure. If the API is down, GitHub Pages keeps working and falls back to GitHub-based sign-up and commenting.
@@ -270,7 +275,10 @@ Node.js 22 + Express + `mssql`. It serves `website/` and `docs/`, and creates it
 | `GET /api/health` | Database, comments and sign-in status |
 | `POST /api/volunteers` | Private volunteer sign-up (rate-limited, honeypot) |
 | `GET /api/volunteers/coverage` | Public counts by state only |
-| `POST /api/comments` | Posts a bill comment as a labeled GitHub issue (needs `GITHUB_TOKEN`). Validates the comment format, allows 10 per hour per IP, and disables @mentions |
+| `POST /api/comments` | Saves a bill comment for review (table `bill_comments`). Validates the comment format, allows 10 per hour per IP, and disables @mentions |
+| `GET /api/admin/bill-comments`, `PATCH /api/admin/bill-comments/:id` | Admin review; status `published` creates the labeled GitHub issue (needs `GITHUB_TOKEN`), `declined` keeps it private |
+| `POST /api/feedback` | Feedback from any page (table `feedback`): kind, page, lesson and section, message, optional source, name and email. 10 per hour per IP, honeypot |
+| `GET /api/admin/feedback`, `PATCH /api/admin/feedback/:id` | Admin review: new, reviewing, done or declined, with a note |
 | `GET /api/me` | Current sign-in |
 | `POST /api/learn/sync` | Learn progress. Takes the browser's random device ID and its event keys (`read:<module>`, `quiz:<module>`, `quest:<id>`). Returns the saved events. XP comes from `learn.json` on the server, never from the browser. When signed in, it moves the device's progress onto the profile. 120 calls per hour per IP |
 | `POST /api/stories`, `GET /api/stories` | Story submission (rate-limited, honeypot, consent required) and the public list of approved stories |
@@ -316,7 +324,7 @@ Race breakdowns ("63% people of color (Asian 35%)") list groups largest first. T
 
 ### Commenting on the draft bill
 
-- **Commenting:** click a paragraph to propose new wording and/or comment. Comments are public GitHub issues labeled `bill-comment`, and the page lists them live.
+- **Commenting:** click a paragraph to propose new wording and/or comment. Comments are saved privately and reviewed by an editor; published ones become public GitHub issues labeled `bill-comment`, and the page lists them live. Your own comment shows as “Awaiting review” on your device until then.
 - **Highlights:** paragraphs with comments are highlighted in yellow. Click a comment to see its changes, with removed words in red and added words in green. The bill always shows the approved text.
 - **Not posted yet:** if a comment goes through GitHub and the person never clicks **Create**, it exists only in their own browser as *Pending*. **Discard** deletes it.
 - **For editors:** adding `accepted` merges the text into `website/bill.json`, keeps the old wording in the paragraph's `history`, stars the commenter and closes the issue. `hidden` removes spam.

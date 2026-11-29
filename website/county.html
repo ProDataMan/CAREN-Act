@@ -223,7 +223,7 @@
             if (near(cl, co, 40)) cards.push('<div class="tcard"><h3>“Suspicious person” 911 calls</h3><p>' + esc(c.city) + ': ' + c.calls.toLocaleString() + ' resident-initiated calls since ' + esc(c.since) + '. Only ' + (100 * c.enforcement / c.calls).toFixed(1) + '% led to an arrest, citation or report.</p><p class="more"><a href="data.html#calls">How these are counted</a> · <a href="index.html?layers=calls' + at.replace(',9', ',11') + '">Map</a></p></div>');
           });
         }
-        cards.push('<div class="tcard"><h3>What’s missing?</h3><p>Every county has history that isn’t in these datasets yet: a neighborhood that was cleared, a church that was burned, a family that was driven out. Help us find it.</p><ul><li><a href="stories.html">Share a story from here, or record an elder’s</a></li><li><a href="https://github.com/ProDataMan/CAREN-Act/issues/new?title=%5BLocal%20history%5D%20' + encodeURIComponent(cname) + '">Report local history with a source</a></li><li><a href="laws.html">Report an old law still on the books</a></li></ul></div>');
+        cards.push('<div class="tcard"><h3>What’s missing?</h3><p>Every county has history that isn’t in these datasets yet: a neighborhood that was cleared, a church that was burned, a family that was driven out. Help us find it.</p><ul><li><a href="stories.html">Share a story from here, or record an elder’s</a></li><li><button type="button" class="suggest-edit" data-feedback data-kind="map" data-section="' + esc(cname) + '">Report local history with a source</button></li><li><a href="laws.html">Report an old law still on the books</a></li></ul></div>');
         $('townBody').innerHTML = '<div class="tcards">' + cards.join('') + '</div>';
       });
     }
