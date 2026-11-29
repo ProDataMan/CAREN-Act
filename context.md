@@ -176,6 +176,11 @@ A public repository and advocacy site supporting a federal version of San Franci
     - Monroe Work Today matched by "County, ST"; covenants by jurisdiction; contested deaths by county.
     - Destroyed communities, sites, old laws and redlining cities by distance from the county center.
     - New `redlining_cities.json` (city grade counts plus centers), written by `write_redlining_cities` in `build_redlining`.
+  - **2026-11-29, sentencing research:** the owner asked about sentencing gaps for defendants with equal criminal history.
+    - **Courts lesson updated:** charges and sentences (USSC 2017 and 2023, Rehavi and Starr, Massachusetts 2020), a new "Same case, different judge" section (Abrams et al. 2012, Cohen and Yang 2019, Arnold et al. 2018), and a new debated section on Florida's "Bias on the Bench" (2016, same scoresheet points), plus timeline, quiz and sources.
+    - **"Is racism over?":** the USSC figure updated in English and Spanish.
+    - **Narration:** re-narrated (en: courts and evidence; es: evidence) and synced.
+    - **Fact checks:** 4 new verified items.
   - **2026-11-23, offline and PWA:**
     - `sw.js` with caches `caren-shell-v1`, `caren-runtime-v1` and `caren-saved` (the last survives version bumps).
     - Saving: `CarenLearn.offline` (`saveLesson`, `removeLesson`, `savePath`, `list` in localStorage `caren-offline`).

@@ -45,6 +45,7 @@ The site runs at **https://prodataman.github.io/CAREN-Act/website/** (GitHub Pag
   - **Lessons:** each has a `reviewed` field (`{"date", "by"}`, null until a historian reviews it). Lesson pages show the review status and a "Fact-checked <date>" link.
   - **`factChecks` in `learn.json`:** time-sensitive claims with a status (open, verified or corrected), date checked, note, sources and recheck date.
   - **CI** requires checked items to have a date and a source.
+  - **2026-11-29:** the Courts lesson was expanded with the sentencing-disparity research (equal criminal history comparisons, judge-level studies, Florida's "Bias on the Bench"), and 4 claims were verified.
   - **First pass (2026-11-23):** verified the Massey verdict, the Greenwood Trust, the Los Angeles stops ruling (Noem v. Vasquez Perdomo), the revocation of EO 14074 and the ProPublica citizen detentions. Corrected the tribe count to 575 (Lumbee, December 2025). 7 items are open.
 - **Offline lessons (installable app):**
   - **Saving:** "⬇ Save for offline" on any lesson, and "Save this path for offline" on each learning path card. Each saves the lesson page, data and narration in the visitor's chosen voice.

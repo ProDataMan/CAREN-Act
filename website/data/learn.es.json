@@ -812,7 +812,7 @@
   },
   "courts": {
    "title": "Tribunales: jurados, condenas y pena de muerte",
-   "short": "Quién integra los jurados, cómo la raza influye en los cargos y las condenas, el caso de pena de muerte donde las estadísticas no bastaron, y el costo de no poder pagar fianza ni abogado."
+   "short": "Quién integra los jurados, cómo la raza influye en los cargos y las condenas de personas con antecedentes similares, las diferencias entre jueces, el caso de pena de muerte donde las estadísticas no bastaron, y el costo de no poder pagar fianza ni abogado."
   },
   "surveillance": {
    "title": "Vigilados: la vigilancia de comunidades negras y morenas",
@@ -944,7 +944,7 @@
     },
     {
      "h": "Policía y tribunales",
-     "body": "<p>El Stanford Open Policing Project analizó casi 100 millones de paradas de tráfico (2020): a los conductores negros los detenían con más frecuencia, la proporción de conductores negros detenidos bajaba de noche, cuando es más difícil ver la raza, y a los conductores negros e hispanos los registraban con menos evidencia. La Comisión de Sentencias de EE. UU. halló en 2017 que los hombres negros recibían condenas federales un 19% más largas que hombres blancos en situación similar. En <em>Flowers v. Mississippi</em> (2019), la Corte Suprema anuló una condena después de que un fiscal excluyera a 41 de 42 posibles jurados negros a lo largo de seis juicios.</p>"
+     "body": "<p>El Stanford Open Policing Project analizó casi 100 millones de paradas de tráfico (2020): a los conductores negros los detenían con más frecuencia, la proporción de conductores negros detenidos bajaba de noche, cuando es más difícil ver la raza, y a los conductores negros e hispanos los registraban con menos evidencia. Al comparar a personas con delitos y antecedentes penales similares, la Comisión de Sentencias de EE. UU. encontró que los hombres negros recibían condenas federales un 19.1% más largas que los hombres blancos en 2012–2016; para 2017–2021 la brecha se redujo al 4.7%, pero los hombres negros seguían teniendo un 23.4% menos de probabilidad de recibir libertad condicional. En <em>Flowers v. Mississippi</em> (2019), la Corte Suprema anuló una condena después de que un fiscal excluyera a 41 de 42 posibles jurados negros a lo largo de seis juicios.</p>"
     },
     {
      "h": "Medicina y algoritmos",

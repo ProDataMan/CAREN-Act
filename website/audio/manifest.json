@@ -2,9 +2,9 @@
  "storage": "https://carenactmedia.blob.core.windows.net/audio/",
  "account": "carenactmedia",
  "container": "audio",
- "updated": "2026-11-23T06:24:56Z",
+ "updated": "2026-11-29T18:33:55Z",
  "count": 112,
- "total_bytes": 115836660,
+ "total_bytes": 117598985,
  "narrations": [
   {
    "lang": "en",
@@ -248,10 +248,10 @@
    "label": "Female voice",
    "kind": "tts",
    "source": "en_US-kristin-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.female.2585cf5682.mp3",
-   "bytes": 771866,
-   "duration": 192.9,
-   "sha256": "2585cf56823a0e6b0f692f57151d4a5a488a3e7c1c5f0b754b44221dc5e360b7"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.female.41c6dadb57.mp3",
+   "bytes": 1511027,
+   "duration": 377.7,
+   "sha256": "41c6dadb57eb364bfdc5f407eb78235e8404644c4492c65ef11fee426f567da0"
   },
   {
    "lang": "en",
@@ -261,10 +261,10 @@
    "label": "Male voice",
    "kind": "tts",
    "source": "en_US-john-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.male.fdc38e891c.mp3",
-   "bytes": 776568,
-   "duration": 194.1,
-   "sha256": "fdc38e891cff675c3cc3946ffb0df60c658d738b9316e4ccec2f9eda88790e15"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/courts.male.d353b0a69a.mp3",
+   "bytes": 1535269,
+   "duration": 383.7,
+   "sha256": "d353b0a69a611aef1e532e8ea7d7b624e386d3dd5dc0febce9fb165c94398947"
   },
   {
    "lang": "en",
@@ -378,10 +378,10 @@
    "label": "Female voice",
    "kind": "tts",
    "source": "en_US-kristin-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/evidence.female.76b6b85b72.mp3",
-   "bytes": 1037375,
-   "duration": 259.3,
-   "sha256": "76b6b85b722eee5b2dd3617fbea8b2443fd9a8f4c8a480b01e84f78933ea34c3"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/evidence.female.712ac0a170.mp3",
+   "bytes": 1095053,
+   "duration": 273.7,
+   "sha256": "712ac0a1703023d1e320a5f2336bc14caa3d97e4497d0ed423ac1d8c63cea740"
   },
   {
    "lang": "en",
@@ -391,10 +391,10 @@
    "label": "Male voice",
    "kind": "tts",
    "source": "en_US-john-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/evidence.male.5d9f6c9578.mp3",
-   "bytes": 1088784,
-   "duration": 272.1,
-   "sha256": "5d9f6c95785776974c2aab09669a98bc5a863e0d93753b0d051dde36a31a71ad"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/evidence.male.7695a890aa.mp3",
+   "bytes": 1145940,
+   "duration": 286.4,
+   "sha256": "7695a890aa8189a6ad3519b4f46762dd05f4cee5732bd3e0bbbcc8324b7cad65"
   },
   {
    "lang": "en",
@@ -1340,10 +1340,10 @@
    "label": "Voz femenina",
    "kind": "tts",
    "source": "es_MX-claude-high",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/es/evidence.female.9deb1d8439.mp3",
-   "bytes": 1206230,
-   "duration": 301.5,
-   "sha256": "9deb1d8439612e459e2e723eb13e3fc51c35471dd4e098b3409d2606b7748d19"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/es/evidence.female.1441c54d7b.mp3",
+   "bytes": 1285642,
+   "duration": 321.3,
+   "sha256": "1441c54d7b8183868d089252298ee220417baeed384ce95e1082a9306d62b359"
   },
   {
    "lang": "es",
@@ -1353,10 +1353,10 @@
    "label": "Voz masculina",
    "kind": "tts",
    "source": "es_MX-ald-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/es/evidence.male.05e56e2d55.mp3",
-   "bytes": 1249698,
-   "duration": 312.4,
-   "sha256": "05e56e2d55906bda7401533fab8221dee1ae438c671806a16e796c612c43bc31"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/es/evidence.male.835ae1d144.mp3",
+   "bytes": 1319915,
+   "duration": 329.9,
+   "sha256": "835ae1d144b8c2ee03e7ce3c4f0e85e7664b208fa68c40cef200f5ba8cd2d4dd"
   },
   {
    "lang": "es",

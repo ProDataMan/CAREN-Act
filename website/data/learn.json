@@ -6629,7 +6629,7 @@
     {
       "id": "courts",
       "title": "Courts: juries, sentences and the death penalty",
-      "short": "Who sits on juries, how race shapes charges and sentences, the death penalty case where statistics weren't enough, and the cost of not affording bail or a lawyer.",
+      "short": "Who sits on juries, how race shapes charges and sentences for people with similar records, judge-by-judge differences, the death penalty case where statistics weren't enough, and the cost of not affording bail or a lawyer.",
       "status": "draft",
       "minutes": 7,
       "intro": "After a 911 call and an arrest comes the courtroom. Each step, from the charge to the jury to the sentence, is a place where discretion can carry bias.",
@@ -6647,10 +6647,32 @@
         {
           "h": "Charges and sentences",
           "label": "documented",
-          "body": "<p>Prosecutors decide what to charge, and that choice often sets the sentence. A 2014 study of federal cases found that Black men were more likely than similar white men to be charged with offenses carrying mandatory minimums, which explained much of the sentence gap. The U.S. Sentencing Commission found Black men received sentences about 19% longer than similar white men (2017).</p>",
+          "body": "<p>Prosecutors decide what to charge, and that choice often sets the sentence. In federal cases, Black men were about 1.75 times as likely as comparable white men to face charges carrying mandatory minimum sentences, and that one decision explains more than half of the sentencing gap (Rehavi and Starr, 2014). In Massachusetts, a 2020 Harvard Law School study found that among people sentenced to incarceration, Black defendants received sentences averaging 168 days longer than white defendants, and Latino defendants 148 days longer; more than 70% of the gap traced back to differences in the initial charges.</p><p>Comparing people convicted of similar offenses with similar criminal histories, the U.S. Sentencing Commission found that Black men received federal sentences 19.1% longer than white men in fiscal years 2012 to 2016. Its 2023 update found the gap had narrowed to 4.7% for fiscal years 2017 to 2021, but Black men remained 23.4% less likely than white men to receive probation.</p>",
           "sources": [
             "rehavi",
-            "ussc"
+            "mass",
+            "ussc",
+            "ussc2023"
+          ]
+        },
+        {
+          "h": "Same case, different judge",
+          "label": "documented",
+          "body": "<p>Many courts assign cases to judges at random, which lets researchers compare how different judges treat similar defendants. In Cook County, Illinois (1995 to 2001), judges differed significantly in how much a defendant's race affected whether they were sent to prison (Abrams, Bertrand and Mullainathan, 2012). Among more than 500,000 federal defendants, judges appointed by Republican presidents gave Black defendants about three months more than similar non-Black defendants, compared with judges appointed by Democrats, mostly in serious drug cases (Cohen and Yang, 2019). In Miami and Philadelphia, bail judges were biased against Black defendants, most of all inexperienced and part-time judges, apparently because they overestimated the risk of releasing them (Arnold, Dobbie and Yang, 2018).</p>",
+          "sources": [
+            "abrams",
+            "cohenyang",
+            "arnold"
+          ]
+        },
+        {
+          "h": "Same points, different sentence: Florida's “Bias on the Bench”",
+          "label": "debated",
+          "body": "<p>Florida scores every felony defendant on a points sheet that adds up the offense and the person's criminal history. In 2016 the Sarasota Herald-Tribune analyzed millions of Florida court records and compared defendants with the same points. It reported that in about 60% of felony cases, Black defendants received longer prison terms than white defendants with the same score, that in nearly half of Florida's counties Black defendants convicted of felony drug possession spent about twice as long locked up, and it named the judges with the largest gaps.</p><p>Judges denied discriminating, and some blamed police and prosecutors. Prosecutors argued that points leave out facts judges may lawfully weigh, such as the details of prior offenses; a New College of Florida review called the method deeply flawed, and one judicial circuit published a rebuttal. State lawmakers then proposed annual reports on sentencing disparities. The gaps are documented; how much of them reflects bias rather than factors the points don't capture is debated, which is why the controlled studies above matter.</p>",
+          "sources": [
+            "herald",
+            "heraldcritique",
+            "flbill"
           ]
         },
         {
@@ -6708,8 +6730,28 @@
           "label": "documented"
         },
         {
+          "y": 2012,
+          "t": "Cook County study: judges vary in how race affects incarceration",
+          "label": "documented"
+        },
+        {
+          "y": 2014,
+          "t": "Mandatory-minimum charging explains much of the federal gap (Rehavi and Starr)",
+          "label": "documented"
+        },
+        {
           "y": 2015,
           "t": "Kalief Browder dies",
+          "label": "documented"
+        },
+        {
+          "y": 2016,
+          "t": "Herald-Tribune “Bias on the Bench” investigation",
+          "label": "debated"
+        },
+        {
+          "y": 2017,
+          "t": "Sentencing Commission: 19.1% gap for Black men",
           "label": "documented"
         },
         {
@@ -6718,13 +6760,33 @@
           "label": "documented"
         },
         {
+          "y": 2018,
+          "t": "Racial bias found in Miami and Philadelphia bail decisions",
+          "label": "documented"
+        },
+        {
           "y": 2019,
           "t": "Flowers v. Mississippi",
           "label": "documented"
         },
         {
+          "y": 2019,
+          "t": "Federal judges' party linked to racial sentencing gap",
+          "label": "documented"
+        },
+        {
+          "y": 2020,
+          "t": "Massachusetts racial disparity report",
+          "label": "documented"
+        },
+        {
           "y": 2023,
           "t": "National Public Defense Workload Study",
+          "label": "documented"
+        },
+        {
+          "y": 2023,
+          "t": "Sentencing Commission: gap narrows to 4.7%; probation gap persists",
           "label": "documented"
         }
       ],
@@ -6761,6 +6823,17 @@
           ],
           "a": 1,
           "why": "Held about three years without trial."
+        },
+        {
+          "q": "In the Sentencing Commission's 2023 report, what happened to the gap for Black men?",
+          "options": [
+            "It disappeared",
+            "Sentences were 4.7% longer, and Black men were 23.4% less likely to get probation",
+            "It doubled",
+            "Black men got shorter sentences in every case"
+          ],
+          "a": 1,
+          "why": "The gap narrowed from 19.1% but did not close."
         }
       ],
       "quest": "court-watch",
@@ -6804,6 +6877,38 @@
         },
         "wa": {
           "t": "Washington Supreme Court General Rule 37 (2018)"
+        },
+        "ussc2023": {
+          "t": "U.S. Sentencing Commission, 2023 Demographic Differences in Federal Sentencing",
+          "url": "https://www.ussc.gov/research/research-reports/2023-demographic-differences-federal-sentencing"
+        },
+        "mass": {
+          "t": "Harvard Law School Criminal Justice Policy Program, Racial Disparities in the Massachusetts Criminal System (2020)",
+          "url": "https://hls.harvard.edu/content/uploads/2020/11/Massachusetts-Racial-Disparity-Report-FINAL.pdf"
+        },
+        "abrams": {
+          "t": "Abrams, Bertrand & Mullainathan, “Do Judges Vary in Their Treatment of Race?” Journal of Legal Studies (2012)",
+          "url": "https://scholarship.law.upenn.edu/faculty_scholarship/355"
+        },
+        "cohenyang": {
+          "t": "Cohen & Yang, “Judicial Politics and Sentencing Decisions,” American Economic Journal: Economic Policy (2019)",
+          "url": "https://www.aeaweb.org/doi/10.1257/pol.20170329"
+        },
+        "arnold": {
+          "t": "Arnold, Dobbie & Yang, “Racial Bias in Bail Decisions,” Quarterly Journal of Economics (2018)",
+          "url": "https://www.nber.org/papers/w23421"
+        },
+        "herald": {
+          "t": "Sarasota Herald-Tribune, “Bias on the Bench” (2016), as summarized by WUSF",
+          "url": "https://www.wusf.org/2016-12-15/bias-on-the-bench-floridas-broken-sentencing-system"
+        },
+        "heraldcritique": {
+          "t": "PolitiFact, “Was race the only difference in sentencing two defendants?” (2020)",
+          "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
+        },
+        "flbill": {
+          "t": "WFSU, Lawmakers propose annual reports to fight sentencing disparities",
+          "url": "https://news.wfsu.org/post/lawmakers-propose-annual-reports-fight-sentencing-disparties"
         }
       },
       "num": 29,
@@ -8319,7 +8424,7 @@
         {
           "h": "Policing and courts",
           "label": "documented",
-          "body": "<p>The Stanford Open Policing Project analyzed nearly 100 million traffic stops (2020): Black drivers were stopped more often, the share of Black drivers stopped fell after dark when race is harder to see, and Black and Hispanic drivers were searched on less evidence. The U.S. Sentencing Commission found in 2017 that Black men received federal sentences about 19% longer than similar white men. In <em>Flowers v. Mississippi</em> (2019) the Supreme Court overturned a conviction after a prosecutor struck 41 of 42 Black prospective jurors over six trials.</p>",
+          "body": "<p>The Stanford Open Policing Project analyzed nearly 100 million traffic stops (2020): Black drivers were stopped more often, the share of Black drivers stopped fell after dark when race is harder to see, and Black and Hispanic drivers were searched on less evidence. Comparing people with similar offenses and criminal histories, the U.S. Sentencing Commission found that Black men received federal sentences 19.1% longer than white men in 2012 to 2016; by 2017 to 2021 the gap had narrowed to 4.7%, but Black men were still 23.4% less likely to get probation. In <em>Flowers v. Mississippi</em> (2019) the Supreme Court overturned a conviction after a prosecutor struck 41 of 42 Black prospective jurors over six trials.</p>",
           "sources": [
             "pierson",
             "ussc",
@@ -8450,7 +8555,8 @@
           "url": "https://openpolicing.stanford.edu/"
         },
         "ussc": {
-          "t": "U.S. Sentencing Commission, Demographic Differences in Sentencing (2017)"
+          "t": "U.S. Sentencing Commission, Demographic Differences in Sentencing (2017 and 2023 reports)",
+          "url": "https://www.ussc.gov/research/research-reports/2023-demographic-differences-federal-sentencing"
         },
         "flowers": {
           "t": "Flowers v. Mississippi (2019)",
@@ -10406,6 +10512,78 @@
       "recheck": "2027-01-05",
       "note": "After the switch, spot-check the lawmaker lookup in states that redrew districts (README Step E).",
       "sources": []
+    },
+    {
+      "id": "ussc-2023",
+      "module": "courts",
+      "claim": "Black men's federal sentences were 4.7% longer than white men's in FY2017–2021 (down from 19.1%), and they were 23.4% less likely to get probation.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": "2027-12-01",
+      "note": "Watch for the Commission's next demographic report.",
+      "sources": [
+        {
+          "t": "U.S. Sentencing Commission (2023)",
+          "url": "https://www.ussc.gov/research/research-reports/2023-demographic-differences-federal-sentencing"
+        },
+        {
+          "t": "USSC news release, Nov. 14, 2023",
+          "url": "https://www.ussc.gov/about/news/press-releases/november-14-2023"
+        }
+      ]
+    },
+    {
+      "id": "mass-2020",
+      "module": "courts",
+      "claim": "Massachusetts: Black defendants' sentences averaged 168 days longer and Latino defendants' 148 days longer; over 70% of the gap traced to initial charges.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": null,
+      "note": "Harvard Law School Criminal Justice Policy Program report requested by the late Chief Justice Ralph Gants.",
+      "sources": [
+        {
+          "t": "Harvard Law School report (2020)",
+          "url": "https://hls.harvard.edu/content/uploads/2020/11/Massachusetts-Racial-Disparity-Report-FINAL.pdf"
+        },
+        {
+          "t": "Harvard Gazette (Sept. 2020)",
+          "url": "https://news.harvard.edu/gazette/story/2020/09/black-latinx-people-overrepresented-in-massachusetts-prisons-study-says"
+        }
+      ]
+    },
+    {
+      "id": "cohen-yang",
+      "module": "courts",
+      "claim": "Republican-appointed federal judges gave Black defendants about 3 months more than similar non-Black defendants, compared with Democratic appointees.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": null,
+      "note": "AEJ: Economic Policy 11(1), 2019; random case assignment; mostly serious drug offenses.",
+      "sources": [
+        {
+          "t": "American Economic Journal: Economic Policy",
+          "url": "https://www.aeaweb.org/doi/10.1257/pol.20170329"
+        }
+      ]
+    },
+    {
+      "id": "herald-tribune",
+      "module": "courts",
+      "claim": "Florida's “Bias on the Bench” (2016): Black defendants with the same scoresheet points got longer prison terms in about 60% of felony cases.",
+      "status": "verified",
+      "checked": "2026-11-29",
+      "recheck": null,
+      "note": "Reported finding verified from coverage; the method was disputed (New College of Florida review; 12th Circuit rebuttal), so the lesson labels this section debated. The original series pages weren't retrieved.",
+      "sources": [
+        {
+          "t": "WUSF (Dec. 15, 2016)",
+          "url": "https://www.wusf.org/2016-12-15/bias-on-the-bench-floridas-broken-sentencing-system"
+        },
+        {
+          "t": "PolitiFact (2020)",
+          "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
+        }
+      ]
     }
   ]
 }
