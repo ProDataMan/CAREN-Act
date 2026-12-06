@@ -464,6 +464,86 @@
    "m": "performance",
    "s": "The myth of innate inferiority",
    "label": "belief"
+  },
+  {
+   "cat": "history",
+   "front": "In 1957 Alabama redrew Tuskegee's city limits into a 28-sided shape. What did it remove?",
+   "back": "Almost every Black voter, and no white ones. The Supreme Court struck it down in Gomillion v. Lightfoot (1960).",
+   "m": "redistricting",
+   "s": "One person, one vote",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "What did the Supreme Court decide in Louisiana v. Callais (April 2026)?",
+   "back": "6 to 3, that Louisiana's second majority-Black district was unconstitutional, making Voting Rights Act claims much harder. Louisiana then eliminated one of its two majority-Black districts.",
+   "m": "redistricting",
+   "s": "From Allen v. Milligan to Louisiana v. Callais",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "How much more in property taxes do Black and Hispanic homeowners pay at the same tax rate?",
+   "back": "About 10–13% more, because assessors overvalue cheaper homes and homes in their neighborhoods (Avenancio-León and Howard, 2022).",
+   "m": "taxes",
+   "s": "The assessment gap",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "The IRS doesn't know taxpayers' race. How much more often were Black taxpayers audited?",
+   "back": "2.9 to 4.7 times as often (2023 study), mostly because of how the audit algorithm targeted Earned Income Tax Credit claims.",
+   "m": "taxes",
+   "s": "Who gets audited",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "For each Black arrival in a Northern city after World War II, about how many white residents left?",
+   "back": "About 2.7, economist Leah Boustan estimated. White flight explains about a fifth of postwar suburban growth.",
+   "m": "white-flight",
+   "s": "White flight",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "How many U.S. presidents enslaved people while in office?",
+   "back": "Eight: Washington, Jefferson, Madison, Monroe, Jackson, Tyler, Polk and Taylor. Twelve did at some point in their lives.",
+   "m": "presidents-early",
+   "s": "Enslavers in the White House",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Woodrow Wilson called The Birth of a Nation “like writing history with lightning.”",
+   "back": "Probably invented: the quote first appeared decades later. Documented: Wilson screened the film at the White House and segregated federal departments.",
+   "m": "presidents-early",
+   "s": "A famous quote that probably wasn't said",
+   "label": "belief"
+  },
+  {
+   "cat": "history",
+   "front": "Which president dismissed 167 Black soldiers without trial in 1906?",
+   "back": "Theodore Roosevelt, after a shooting in Brownsville, Texas. The Army reversed the discharges in 1972.",
+   "m": "presidents-early",
+   "s": "The long retreat, 1877–1933",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Lyndon Johnson said civil rights laws would keep Black voters Democratic “for 200 years.”",
+   "back": "Unverified. It comes from one former steward's account in a 1995 book, decades later. Johnson's private use of slurs is better documented.",
+   "m": "presidents-modern",
+   "s": "Claims about presidents that go too far",
+   "label": "belief"
+  },
+  {
+   "cat": "fact",
+   "front": "Which law cut the crack-powder cocaine sentencing gap from 100 to 1 to 18 to 1?",
+   "back": "The Fair Sentencing Act of 2010, signed by Barack Obama. Donald Trump's First Step Act (2018) made it retroactive.",
+   "m": "presidents-modern",
+   "s": "Barack Obama",
+   "label": "documented"
   }
  ]
 }

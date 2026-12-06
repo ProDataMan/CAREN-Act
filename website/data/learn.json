@@ -419,6 +419,38 @@
       "cat": "verify",
       "desc": "Find a list of Black inventors shared online. Check three entries against a patent record or a reliable biography, and if one overstates the record, share the accurate version.",
       "href": "https://patents.google.com/"
+    },
+    {
+      "id": "draw-the-lines",
+      "title": "Find out who draws your maps",
+      "xp": 50,
+      "cat": "advocate",
+      "desc": "Look up who draws your state's congressional and legislative districts, and your city council's, and when the next public hearing is. Sign up to comment, or send a written comment on the current maps.",
+      "href": "https://redistricting.lls.edu/"
+    },
+    {
+      "id": "check-assessment",
+      "title": "Check a property assessment",
+      "xp": 50,
+      "cat": "community",
+      "desc": "Look up the assessed value of your home or a relative's on the county assessor's website, compare it with recent sale prices of similar homes nearby, and file an appeal if it's too high. Help one neighbor do the same.",
+      "href": "https://academic.oup.com/qje/article/137/3/1383/6528279"
+    },
+    {
+      "id": "your-city-change",
+      "title": "How has your city changed?",
+      "xp": 30,
+      "cat": "learn",
+      "desc": "Look up your city or county on Census QuickFacts and compare its Black and white population today with 1970 or 2000 (your library or county page can help). Share one thing that surprised you.",
+      "href": "https://www.census.gov/quickfacts/"
+    },
+    {
+      "id": "presidents-record",
+      "title": "Read it in their words",
+      "xp": 40,
+      "cat": "learn",
+      "desc": "Read or watch one president's speech on race in full, such as Kennedy's June 11, 1963 address or Johnson's “We Shall Overcome” speech, then compare it with what that president did in office.",
+      "href": "https://millercenter.org/the-presidency/presidential-speeches"
     }
   ],
   "badges": [
@@ -4438,6 +4470,186 @@
       "reviewed": null
     },
     {
+      "id": "white-flight",
+      "title": "White flight and the return to the city",
+      "short": "The Great Migration, the white move to the suburbs (2.7 white departures for each Black arrival), the school and city lines that followed, and the return of whiter, wealthier residents to the cities, with Black families moving to the suburbs and the South.",
+      "status": "draft",
+      "minutes": 9,
+      "intro": "In the 20th century millions of Black Southerners moved to Northern and Western cities, and millions of white residents moved out to the suburbs, taking money, jobs and political power with them. In the 21st century the direction began to reverse. This lesson follows both moves and the government decisions that shaped them.",
+      "sections": [
+        {
+          "h": "The Great Migration",
+          "label": "documented",
+          "body": "<p>From about 1910 to 1970, roughly six million Black Southerners moved to cities in the North, Midwest and West, escaping lynching, Jim Crow and sharecropping for factory jobs and the vote. Chicago, Detroit, Cleveland, New York, Philadelphia, Los Angeles and Oakland were transformed. The newcomers met their own barriers: racial covenants, redlining and violence when they moved into white blocks (see the lesson on place).</p>",
+          "sources": [
+            "greatmig"
+          ]
+        },
+        {
+          "h": "White flight",
+          "label": "documented",
+          "body": "<p>After World War II, white families left the cities in huge numbers. Economist Leah Boustan estimated that each Black arrival in a Northern or Western city led to about 2.7 white departures, and that this response explains roughly a fifth of postwar suburban growth. The rest came from rising incomes, cars and new highways, and federal mortgage insurance that went almost entirely to new white suburbs, where most developers refused to sell to Black families. Real estate agents used “blockbusting,” warning white owners that Black neighbors would crash their home values, buying low and reselling to Black families at a markup.</p>",
+          "sources": [
+            "boustan",
+            "blockbusting"
+          ]
+        },
+        {
+          "h": "Lines that held",
+          "label": "documented",
+          "body": "<p>As white families left, the boundaries between cities and suburbs became walls. In <em>Milliken v. Bradley</em> (1974), the Supreme Court ruled 5 to 4 that Detroit's mostly white suburbs could not be included in a plan to desegregate its schools unless they had caused the segregation themselves. Suburbs kept their tax base, and city schools were left with the poorest students and the least money. The pattern continues: dozens of whiter, wealthier communities have tried to break away from larger school districts since 2000. Detroit, which peaked at 1.85 million people in 1950, had about 640,000 in 2020.</p>",
+          "sources": [
+            "milliken",
+            "edbuild",
+            "detroitpop"
+          ]
+        },
+        {
+          "h": "The return",
+          "label": "documented",
+          "body": "<p>From the 1990s on, many cities began to grow again, led by younger, college-educated and often white newcomers. Washington, D.C., was about 71% Black in 1970 and about 41% Black in 2020. At the same time Black families moved out: by 2020, about 54% of Black residents of the largest metro areas lived in suburbs, up from 43% two decades earlier, and Chicago lost about 85,000 Black residents from 2010 to 2020. Demographer William Frey calls the movement of Black Americans back to the South, especially to metros like Atlanta, Houston and Dallas, a “New Great Migration.”</p>",
+          "sources": [
+            "frey",
+            "dcpop",
+            "newgreat"
+          ]
+        },
+        {
+          "h": "Who benefits from the return?",
+          "label": "debated",
+          "body": "<p>Rising home values have brought new money and tax revenue to cities, and Black homeowners who held on have gained wealth. Whether the newcomers push out longtime residents is debated (see the section on gentrification in “Burned, flooded and taken”). Some studies find longtime renters in gentrifying areas move about as often as renters elsewhere; others estimate that more than 135,000 Black and Hispanic residents were displaced from 2000 to 2013. What is documented is the friction: as neighborhoods change, new residents call the police on longtime neighbors for barbecues, music and gatherings, the very calls the CAREN Act addresses.</p>",
+          "sources": [
+            "ncrc"
+          ]
+        },
+        {
+          "h": "What helps",
+          "label": "plan",
+          "body": "<p>Sharing the tax base across a region keeps the city-suburb line from deciding which children get good schools; the Twin Cities in Minnesota have pooled part of their commercial property tax growth since 1971. Community land trusts, protections for longtime owners and renters, and zoning that allows more homes in high-opportunity suburbs all help. And when your neighborhood changes, get to know the people who were there first before you pick up the phone.</p>",
+          "sources": [
+            "fiscaldisp"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1910,
+          "t": "The Great Migration begins",
+          "label": "documented"
+        },
+        {
+          "y": 1950,
+          "t": "Detroit reaches its peak population of 1.85 million",
+          "label": "documented"
+        },
+        {
+          "y": 1970,
+          "t": "Washington, D.C., is about 71% Black",
+          "label": "documented"
+        },
+        {
+          "y": 1971,
+          "t": "Twin Cities begin sharing commercial tax growth across the region",
+          "label": "documented"
+        },
+        {
+          "y": 1974,
+          "t": "Milliken v. Bradley shields Detroit's suburbs from school desegregation",
+          "label": "documented"
+        },
+        {
+          "y": 2020,
+          "t": "Census: a majority of Black residents of big metros live in suburbs; D.C. is about 41% Black",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "About how many white residents left Northern and Western cities for each Black arrival, according to Leah Boustan?",
+          "options": [
+            "None",
+            "About 2.7",
+            "About 10",
+            "Exactly 1"
+          ],
+          "a": 1,
+          "why": "White flight explains about a fifth of postwar suburban growth."
+        },
+        {
+          "q": "What did Milliken v. Bradley (1974) decide?",
+          "options": [
+            "Suburbs had to join Detroit's desegregation plan",
+            "Suburbs could not be included unless they caused the segregation",
+            "Busing was banned",
+            "Redlining was illegal"
+          ],
+          "a": 1,
+          "why": "Decided 5 to 4."
+        },
+        {
+          "q": "Where did a majority of Black residents of the largest metro areas live by 2020?",
+          "options": [
+            "Central cities",
+            "Suburbs",
+            "Rural areas",
+            "Abroad"
+          ],
+          "a": 1,
+          "why": "About 54%, up from 43% two decades earlier."
+        }
+      ],
+      "quest": "your-city-change",
+      "map": [],
+      "sourcesList": {
+        "greatmig": {
+          "t": "Great Migration (African American)",
+          "url": "https://en.wikipedia.org/wiki/Great_Migration_(African_American)"
+        },
+        "boustan": {
+          "t": "Leah Platt Boustan, “Was Postwar Suburbanization ‘White Flight’? Evidence from the Black Migration,” Quarterly Journal of Economics (2010)",
+          "url": "https://www.nber.org/papers/w13543"
+        },
+        "blockbusting": {
+          "t": "Blockbusting",
+          "url": "https://en.wikipedia.org/wiki/Blockbusting"
+        },
+        "milliken": {
+          "t": "Milliken v. Bradley, 418 U.S. 717 (1974)",
+          "url": "https://supreme.justia.com/cases/federal/us/418/717/"
+        },
+        "edbuild": {
+          "t": "EdBuild, Fractured: The Accelerating Secession of Wealthy and White Communities from Our Nation's School Districts (2019)",
+          "url": "https://web.archive.org/web/2020/https://edbuild.org/content/fractured"
+        },
+        "detroitpop": {
+          "t": "Detroit: demographics",
+          "url": "https://en.wikipedia.org/wiki/Demographics_of_Detroit"
+        },
+        "frey": {
+          "t": "Brookings (William Frey), Today's suburbs are symbolic of America's rising diversity: a 2020 census portrait",
+          "url": "https://www.brookings.edu/articles/todays-suburbs-are-symbolic-of-americas-rising-diversity-a-2020-census-portrait/"
+        },
+        "dcpop": {
+          "t": "Demographics of Washington, D.C.",
+          "url": "https://en.wikipedia.org/wiki/Demographics_of_Washington,_D.C."
+        },
+        "newgreat": {
+          "t": "New Great Migration",
+          "url": "https://en.wikipedia.org/wiki/New_Great_Migration"
+        },
+        "ncrc": {
+          "t": "National Community Reinvestment Coalition, Shifting Neighborhoods (2019)",
+          "url": "https://ncrc.org/gentrification/"
+        },
+        "fiscaldisp": {
+          "t": "Metropolitan Council (Minnesota) and the Twin Cities fiscal disparities program",
+          "url": "https://en.wikipedia.org/wiki/Metropolitan_Council_(Minnesota)"
+        }
+      },
+      "num": 18,
+      "reviewed": null
+    },
+    {
       "id": "housing-today",
       "title": "Housing today: evictions, screening and keeping homes",
       "short": "Who gets evicted, tenant-screening algorithms, laws that punish tenants for calling 911, the homeownership gap, and tools that keep families housed.",
@@ -4581,12 +4793,12 @@
           "t": "Interagency Task Force on Property Appraisal and Valuation Equity (PAVE), Action Plan (2022)"
         }
       },
-      "num": 18,
+      "num": 19,
       "reviewed": null
     },
     {
       "id": "destroyed",
-      "num": 19,
+      "num": 20,
       "title": "Burned, flooded and taken: the communities America destroyed",
       "short": "Black Wall Street in Tulsa and dozens of other Black, Brown and immigrant communities that were burned, driven out, flooded, seized or bulldozed, plus how gentrification continues the pattern.",
       "status": "draft",
@@ -5138,7 +5350,7 @@
           "t": "EdBuild, $23 Billion (2019)"
         }
       },
-      "num": 20,
+      "num": 21,
       "reviewed": null
     },
     {
@@ -5349,7 +5561,7 @@
           "t": "City of Evanston, Local Reparations program"
         }
       },
-      "num": 21,
+      "num": 22,
       "reviewed": null
     },
     {
@@ -5543,7 +5755,7 @@
           "url": "https://ciw-online.org/"
         }
       },
-      "num": 22,
+      "num": 23,
       "reviewed": null
     },
     {
@@ -5687,7 +5899,217 @@
           "t": "Avenancio-León & Howard, “The Assessment Gap: Racial Inequalities in Property Taxation,” Quarterly Journal of Economics (2022)"
         }
       },
-      "num": 23,
+      "num": 24,
+      "reviewed": null
+    },
+    {
+      "id": "taxes",
+      "title": "Taxes and race: who pays, and who gets the breaks",
+      "short": "Black taxpayers funding white schools, property assessments that overcharge Black homeowners, tax sales and heirs' property, who benefits from deductions, who gets audited, and what Opportunity Zones did.",
+      "status": "draft",
+      "minutes": 10,
+      "intro": "Tax laws rarely mention race, and most of them haven't needed to since the 1960s. But who pays, who gets audited and who gets the breaks still falls along racial lines, often because of how property is valued and how wealth is held. This lesson follows the money.",
+      "sections": [
+        {
+          "h": "Paying twice under Jim Crow",
+          "label": "documented",
+          "body": "<p>Black Southerners paid taxes that mostly funded white schools: Southern states spent several times as much per white pupil as per Black pupil. To build schools of their own, Black communities taxed themselves a second time. For the nearly 5,000 Rosenwald schools built across the South from 1912 to 1932, Black families gave more money than the Rosenwald Fund itself, along with land and labor, on top of the taxes they already paid.</p>",
+          "sources": [
+            "anderson",
+            "rosenwald"
+          ]
+        },
+        {
+          "h": "The assessment gap",
+          "label": "documented",
+          "body": "<p>Property taxes depend on what an assessor says a home is worth. A 2022 study by economists Carlos Avenancio-León and Troup Howard found that Black and Hispanic homeowners pay about 10–13% more in property taxes than white homeowners facing the same tax rates, because assessors overvalue cheaper homes, and homes in Black neighborhoods, relative to what they sell for. In Cook County, Illinois, a 2017 Chicago Tribune investigation found the same pattern. In Detroit, a 2020 Detroit News investigation estimated that homeowners had been overtaxed by about $600 million from 2010 to 2016 while tax foreclosures took tens of thousands of homes.</p>",
+          "sources": [
+            "assessgap",
+            "taxdivide",
+            "detroit"
+          ]
+        },
+        {
+          "h": "Tax sales and heirs' property",
+          "label": "documented",
+          "body": "<p>When land passes down without a will, the heirs own it together as “heirs' property.” Any one heir, or an investor who buys a share, can force a sale of the whole property. The U.S. Department of Agriculture calls heirs' property the leading cause of Black involuntary land loss; Black Americans lost more than 11 million acres from 1910 to 1997. More than 20 states have adopted the Uniform Partition of Heirs Property Act, which gives family members the right to buy out a share before a forced sale.</p><p>Small tax debts can cost a whole home. In 2013 the Washington Post found that Washington, D.C., had sold the tax debts on hundreds of homes to private investors, who added fees and foreclosed; a Marine veteran lost his house over an unpaid bill of $134.</p>",
+          "sources": [
+            "heirs",
+            "uphpa",
+            "taxlien"
+          ]
+        },
+        {
+          "h": "Who gets the deductions?",
+          "label": "debated",
+          "body": "<p><b>Documented:</b> the biggest housing tax break, the mortgage interest deduction, goes mostly to higher-income households, and only to those who itemize; since the 2017 tax law, about one in ten filers does. Because Black families are less likely to own homes, and their homes are worth less on average, they receive less: the Tax Policy Center estimated that in 2019 Black families received about half the average benefit of all families. Profits on a home sale, and on assets passed down at death, are largely untaxed, which favors families who already hold property.</p><p><b>Debated:</b> law professor Dorothy Brown argues in <em>The Whiteness of Wealth</em> (2021) that many such provisions, from the joint-filing “marriage bonus” to tax-free home appreciation, systematically favor patterns more common among white families. Others say these effects come from income and wealth gaps, not from the tax code itself, and that refundable credits like the Earned Income Tax Credit send a large share of their benefits to Black families.</p>",
+          "sources": [
+            "mid",
+            "brown"
+          ]
+        },
+        {
+          "h": "Who gets audited",
+          "label": "documented",
+          "body": "<p>The IRS doesn't know taxpayers' race. Yet a 2023 study by researchers at Stanford, the University of Michigan and the Treasury found that Black taxpayers were audited at 2.9 to 4.7 times the rate of non-Black taxpayers. Most of the gap came from how the IRS's selection algorithm targeted people claiming the Earned Income Tax Credit, a benefit for low-income workers. The researchers found that an algorithm aimed at the most unpaid tax would audit Black taxpayers less, not more. The IRS said in 2023 that it would change its methods.</p>",
+          "sources": [
+            "audits"
+          ]
+        },
+        {
+          "h": "Opportunity Zones",
+          "label": "debated",
+          "body": "<p>The 2017 tax law created Opportunity Zones: investors who put capital gains into businesses or buildings in designated low-income census tracts can cut or avoid tax on them. Supporters, led by Sen. Tim Scott, said it would bring investment to neighborhoods that banks had abandoned. Research so far finds increased construction in some zones, mostly urban ones that were already attracting investment, and little evidence of more jobs or higher earnings for the people who already lived there; most new jobs went to people from outside. In 2025 Congress made the program permanent, with new zones starting in 2027.</p>",
+          "sources": [
+            "ozbrookings",
+            "ozgao"
+          ]
+        },
+        {
+          "h": "What helps",
+          "label": "plan",
+          "body": "<p>Check your own assessment: compare it with recent sale prices of similar homes nearby, and appeal if it's too high (the quest for this lesson walks you through it). Ask your county to audit its assessments for regressivity. Write a will, and help older relatives write theirs, to keep family land from becoming heirs' property. Support state adoption of the heirs' property act, protections for longtime owners in gentrifying areas such as tax relief and deferrals, and an end to selling homeowners' small tax debts to private investors.</p>",
+          "sources": [
+            "uphpa",
+            "assessgap"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1912,
+          "t": "Rosenwald schools begin, funded in large part by Black communities themselves",
+          "label": "documented"
+        },
+        {
+          "y": 2013,
+          "t": "Washington Post reveals D.C. homes lost over small tax debts",
+          "label": "documented"
+        },
+        {
+          "y": 2017,
+          "t": "Tax law creates Opportunity Zones",
+          "label": "documented"
+        },
+        {
+          "y": 2022,
+          "t": "Study: Black and Hispanic homeowners pay 10–13% more in property taxes",
+          "label": "documented"
+        },
+        {
+          "y": 2023,
+          "t": "Study: Black taxpayers audited at 2.9 to 4.7 times the rate of others",
+          "label": "documented"
+        },
+        {
+          "y": 2025,
+          "t": "Congress makes Opportunity Zones permanent",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why do Black and Hispanic homeowners pay more property tax for the same tax rate, according to the 2022 study?",
+          "options": [
+            "They own bigger homes",
+            "Assessors overvalue cheaper homes, and homes in their neighborhoods, relative to sale prices",
+            "They pay a different rate by law",
+            "They don't apply for exemptions"
+          ],
+          "a": 1,
+          "why": "About 10–13% more, Avenancio-León and Howard found."
+        },
+        {
+          "q": "What is the USDA's description of heirs' property?",
+          "options": [
+            "A tax break",
+            "The leading cause of Black involuntary land loss",
+            "A kind of mortgage",
+            "A farm subsidy"
+          ],
+          "a": 1,
+          "why": "Any co-owner can force a sale of the whole property."
+        },
+        {
+          "q": "What drove most of the racial gap in IRS audits?",
+          "options": [
+            "Taxpayers' race on the form",
+            "How the selection algorithm targeted Earned Income Tax Credit claims",
+            "Random chance",
+            "Higher incomes"
+          ],
+          "a": 1,
+          "why": "The IRS does not see race; the algorithm's choices produced the gap."
+        },
+        {
+          "q": "What has research found about Opportunity Zones so far?",
+          "options": [
+            "Large gains for residents",
+            "More construction in some zones but little evidence of more jobs or earnings for existing residents",
+            "No investment at all",
+            "They were repealed"
+          ],
+          "a": 1,
+          "why": "Congress made them permanent in 2025 anyway."
+        }
+      ],
+      "quest": "check-assessment",
+      "map": [],
+      "sourcesList": {
+        "anderson": {
+          "t": "James D. Anderson, The Education of Blacks in the South, 1860–1935 (1988)",
+          "url": "https://uncpress.org/book/9780807842218/the-education-of-blacks-in-the-south-1860-1935/"
+        },
+        "rosenwald": {
+          "t": "Rosenwald School",
+          "url": "https://en.wikipedia.org/wiki/Rosenwald_School"
+        },
+        "assessgap": {
+          "t": "Carlos Avenancio-León and Troup Howard, “The Assessment Gap: Racial Inequalities in Property Taxation,” Quarterly Journal of Economics (2022)",
+          "url": "https://academic.oup.com/qje/article/137/3/1383/6528279"
+        },
+        "taxdivide": {
+          "t": "Joseph Berrios (Cook County assessor; the Chicago Tribune's 2017 “Tax Divide” investigation)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Berrios"
+        },
+        "detroit": {
+          "t": "NPR, Investigation reveals Detroit overcharged homeowners on property tax after recession (January 16, 2020; Detroit News and Reveal)",
+          "url": "https://www.npr.org/transcripts/797098432"
+        },
+        "heirs": {
+          "t": "Lincoln Institute of Land Policy, Understanding heirs' property",
+          "url": "https://www.lincolninst.edu/publications/land-lines-magazine/articles/understanding-heirs-property/"
+        },
+        "uphpa": {
+          "t": "Land Trust Alliance, Uniform Partition of Heirs Property Act",
+          "url": "https://landtrustalliance.org/resources/heirs-property-toolkit/uniform-partition-of-heirs-property-act"
+        },
+        "taxlien": {
+          "t": "Washington Post, Homes for the taking (2013)",
+          "url": "https://www.washingtonpost.com/sf/investigative/collection/homes-for-the-taking/"
+        },
+        "mid": {
+          "t": "Tax Policy Center, The Home Mortgage Interest Deduction Reinforces Racial Disparities",
+          "url": "https://taxpolicycenter.org/taxvox/home-mortgage-interest-deduction-reinforces-racial-disparities"
+        },
+        "brown": {
+          "t": "Dorothy A. Brown, The Whiteness of Wealth (2021)",
+          "url": "https://en.wikipedia.org/wiki/Dorothy_A._Brown"
+        },
+        "audits": {
+          "t": "Elzayn et al., Measuring and Mitigating Racial Disparities in Tax Audits (Stanford SIEPR, 2023)",
+          "url": "https://siepr.stanford.edu/publications/working-paper/measuring-and-mitigating-racial-disparities-tax-audits"
+        },
+        "ozbrookings": {
+          "t": "Brookings, How did the One Big Beautiful Bill Act change Opportunity Zones?",
+          "url": "https://www.brookings.edu/articles/how-did-the-one-big-beautiful-bill-act-change-opportunity-zones"
+        },
+        "ozgao": {
+          "t": "U.S. Government Accountability Office, Opportunity Zones (GAO-26-108132)",
+          "url": "https://www.gao.gov/products/gao-26-108132"
+        }
+      },
+      "num": 25,
       "reviewed": null
     },
     {
@@ -5850,7 +6272,7 @@
           "t": "Vicki Been, “Locally Undesirable Land Uses in Minority Neighborhoods: Disproportionate Siting or Market Dynamics?” Yale Law Journal (1994)"
         }
       },
-      "num": 24,
+      "num": 26,
       "reviewed": null
     },
     {
@@ -6089,7 +6511,251 @@
           "url": "https://en.wikipedia.org/wiki/Rucho_v._Common_Cause"
         }
       },
-      "num": 25,
+      "num": 27,
+      "reviewed": null
+    },
+    {
+      "id": "redistricting",
+      "title": "Redistricting: who draws the lines, and who gets represented",
+      "short": "How district lines have been used to dilute Black votes, from Tuskegee's 28-sided city limits to Louisiana v. Callais (2026), the 2025–2026 map war, prison gerrymandering, and what makes maps fairer.",
+      "status": "draft",
+      "minutes": 10,
+      "intro": "Winning the right to vote was only half the fight. Where the lines are drawn decides whose votes add up to a seat. This lesson follows the long fight over district maps, through the Supreme Court's 2026 decision that narrowed the Voting Rights Act and the race between states to redraw their maps before the 2026 election.",
+      "sections": [
+        {
+          "h": "One person, one vote",
+          "label": "documented",
+          "body": "<p>In 1957 Alabama redrew the city limits of Tuskegee from a square into a 28-sided shape that removed almost every Black voter and no white ones. In <em>Gomillion v. Lightfoot</em> (1960), the Supreme Court struck the new boundary down as racial discrimination in voting.</p><p>Until the 1960s many states had not redrawn their legislative districts in decades, so rural districts with few people had as much power as crowded cities. In <em>Baker v. Carr</em> (1962) and <em>Reynolds v. Sims</em> (1964), the Court ruled that districts must hold roughly equal numbers of people: one person, one vote. Every state now redraws its lines after each census.</p>",
+          "sources": [
+            "gomillion",
+            "reynolds"
+          ]
+        },
+        {
+          "h": "Packing and cracking",
+          "label": "documented",
+          "body": "<p>Map drawers can dilute a group's votes in two ways. <b>Packing</b> crowds as many of its voters as possible into a few districts they win by huge margins. <b>Cracking</b> splits them across many districts where they are always outvoted.</p><p>In 1982 Congress amended Section 2 of the Voting Rights Act so that maps could be challenged for their discriminatory <em>results</em>, not only for proven intent. In <em>Thornburg v. Gingles</em> (1986), the Court set the test: where a minority group is large and compact enough to form a district, votes together, and is usually defeated by a white majority voting as a bloc, the state may have to draw a district where it can elect its candidate. After the maps drawn under that rule took effect in 1992, the number of Black members of Congress rose sharply, many from the South for the first time since Reconstruction. In <em>Shaw v. Reno</em> (1993), the Court began limiting districts drawn mainly on the basis of race.</p>",
+          "sources": [
+            "vra",
+            "gingles",
+            "shaw"
+          ]
+        },
+        {
+          "h": "Race or party?",
+          "label": "debated",
+          "body": "<p>In <em>Rucho v. Common Cause</em> (2019), the Supreme Court ruled that federal courts cannot stop partisan gerrymanders, maps drawn to help one party. Racial gerrymanders are still unconstitutional. The difficulty is that in much of the South, race and party overlap: most Black voters vote for Democrats and most white voters for Republicans. A map that packs or cracks Democrats there also packs or cracks Black voters.</p><p>In <em>Alexander v. South Carolina NAACP</em> (2024), the Court reversed a finding that South Carolina had racially gerrymandered a congressional district, holding that courts must presume legislators acted in good faith and that the state's reason, party, explained the lines. Supporters of the decision say courts should not second-guess politics. Critics say it lets states dilute Black votes as long as they call it partisanship.</p>",
+          "sources": [
+            "rucho",
+            "alexander"
+          ]
+        },
+        {
+          "h": "From Allen v. Milligan to Louisiana v. Callais",
+          "label": "documented",
+          "body": "<p>In <em>Allen v. Milligan</em> (2023), the Supreme Court surprised many observers by upholding Section 2 and requiring Alabama, where about a quarter of residents are Black, to draw a second district where Black voters could elect their candidate. Louisiana, about a third Black, then drew a second majority-Black district of its own in 2024.</p><p>Voters who called that district a racial gerrymander sued. On April 29, 2026, in <em>Louisiana v. Callais</em>, the Court ruled 6 to 3 that the district was unconstitutional. Justice Samuel Alito's majority opinion kept the <em>Gingles</em> test but required much stronger evidence, and said Section 2 cannot be used to undo a lawful partisan gerrymander. Justice Elena Kagan wrote in dissent that the decision made “a nullity of Section 2.” On May 29, 2026, Louisiana enacted a new map that eliminated one of its two majority-Black districts.</p>",
+          "sources": [
+            "milligan",
+            "callais",
+            "crscallais",
+            "lamap"
+          ]
+        },
+        {
+          "h": "The 2025–2026 map war",
+          "label": "documented",
+          "body": "<p>States normally redraw once a decade. In 2025, at President Trump's urging, Texas redrew its congressional map in the middle of the decade to gain up to five Republican seats. Other states answered:</p><ul><li><b>California</b> voters approved Proposition 50 in November 2025, about 65% to 35%, adopting a map meant to offset Texas.</li><li><b>Missouri</b> passed a map that split Kansas City among three districts, targeting Rep. Emanuel Cleaver. Voters repealed it in a referendum on November 3, 2026.</li><li><b>North Carolina</b> redrew its eastern districts, and <b>Ohio</b>'s commission adopted a new map; a court ordered <b>Utah</b> to redraw.</li><li>After <em>Callais</em>, <b>Florida</b> passed a new map in May 2026, and <b>Georgia</b>'s governor called a special session, though lawmakers dropped redistricting in June.</li></ul><p>Whatever the party, the pattern is the same: the people in power pick their voters. Black voters, concentrated in the districts being redrawn, are often the ones moved.</p>",
+          "sources": [
+            "redist2526",
+            "prop50",
+            "moref",
+            "lamap"
+          ]
+        },
+        {
+          "h": "Prison gerrymandering",
+          "label": "documented",
+          "body": "<p>The Census Bureau counts incarcerated people where they are held, not where they lived. Because prisons are often in rural, mostly white areas and incarcerated people are disproportionately Black and Latino, districts with prisons gain population they don't represent (people in prison can't vote in most states), while the home neighborhoods lose it. More than a dozen states now count incarcerated people at their home addresses when they draw state legislative maps. The Census Bureau has not changed its rule for 2030.</p>",
+          "sources": [
+            "prisongerry",
+            "ppiprison"
+          ]
+        },
+        {
+          "h": "What helps",
+          "label": "plan",
+          "body": "<p>Independent or citizen redistricting commissions, like Michigan's (adopted by voters in 2018), take the pen away from the legislators who benefit. States including New York, Connecticut and Minnesota have passed their own voting rights acts that protect against vote dilution even as federal protection narrows. Ending prison gerrymandering in your state is a concrete reform. Most of all, show up: every redistricting body must take public comment, and maps for city councils, school boards and county commissions, the offices that decide how police calls are handled, are drawn too.</p>",
+          "sources": [
+            "commissions",
+            "statevra"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1960,
+          "t": "Gomillion v. Lightfoot strikes down Tuskegee's 28-sided city limits",
+          "label": "documented"
+        },
+        {
+          "y": 1964,
+          "t": "Reynolds v. Sims: one person, one vote",
+          "label": "documented"
+        },
+        {
+          "y": 1982,
+          "t": "Congress adds the results test to Section 2 of the Voting Rights Act",
+          "label": "documented"
+        },
+        {
+          "y": 1986,
+          "t": "Thornburg v. Gingles sets the test for vote dilution",
+          "label": "documented"
+        },
+        {
+          "y": 2019,
+          "t": "Rucho v. Common Cause: federal courts won't police partisan gerrymanders",
+          "label": "documented"
+        },
+        {
+          "y": 2023,
+          "t": "Allen v. Milligan: Alabama must draw a second Black-opportunity district",
+          "label": "documented"
+        },
+        {
+          "y": 2025,
+          "t": "Texas redraws mid-decade; California answers with Proposition 50",
+          "label": "documented"
+        },
+        {
+          "y": 2026,
+          "t": "Louisiana v. Callais narrows Section 2; Louisiana eliminates a majority-Black district",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is “cracking”?",
+          "options": [
+            "Packing a group into one district",
+            "Splitting a group's voters across many districts so they are always outvoted",
+            "Counting prisoners at home",
+            "Redrawing every 10 years"
+          ],
+          "a": 1,
+          "why": "Packing crowds voters into a few districts; cracking spreads them thin."
+        },
+        {
+          "q": "What did the Supreme Court decide in Louisiana v. Callais (2026)?",
+          "options": [
+            "It required more Black districts",
+            "It ruled Louisiana's second majority-Black district unconstitutional and made Section 2 claims much harder",
+            "It ended partisan gerrymandering",
+            "It struck down the whole Voting Rights Act"
+          ],
+          "a": 1,
+          "why": "6 to 3, on April 29, 2026."
+        },
+        {
+          "q": "Where does the Census count incarcerated people?",
+          "options": [
+            "At their home address",
+            "Where they are held",
+            "Not at all",
+            "In the state capital"
+          ],
+          "a": 1,
+          "why": "Which is why states that want to fix it must adjust the data themselves."
+        },
+        {
+          "q": "What did Missouri voters do on November 3, 2026?",
+          "options": [
+            "Approved a new map",
+            "Repealed the 2025 map that split Kansas City",
+            "Created a commission",
+            "Nothing"
+          ],
+          "a": 1,
+          "why": "By rejecting Proposition A."
+        }
+      ],
+      "quest": "draw-the-lines",
+      "map": [],
+      "sourcesList": {
+        "gomillion": {
+          "t": "Gomillion v. Lightfoot, 364 U.S. 339 (1960)",
+          "url": "https://supreme.justia.com/cases/federal/us/364/339/"
+        },
+        "reynolds": {
+          "t": "Reynolds v. Sims, 377 U.S. 533 (1964)",
+          "url": "https://supreme.justia.com/cases/federal/us/377/533/"
+        },
+        "vra": {
+          "t": "Voting Rights Act of 1965 (Section 2 and the 1982 amendments)",
+          "url": "https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965"
+        },
+        "gingles": {
+          "t": "Thornburg v. Gingles, 478 U.S. 30 (1986)",
+          "url": "https://supreme.justia.com/cases/federal/us/478/30/"
+        },
+        "shaw": {
+          "t": "Shaw v. Reno, 509 U.S. 630 (1993)",
+          "url": "https://supreme.justia.com/cases/federal/us/509/630/"
+        },
+        "rucho": {
+          "t": "Rucho v. Common Cause, 588 U.S. 684 (2019)",
+          "url": "https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf"
+        },
+        "alexander": {
+          "t": "Alexander v. South Carolina State Conference of the NAACP (2024)",
+          "url": "https://www.supremecourt.gov/opinions/23pdf/22-807_3e04.pdf"
+        },
+        "milligan": {
+          "t": "Allen v. Milligan (2023)",
+          "url": "https://en.wikipedia.org/wiki/Allen_v._Milligan"
+        },
+        "callais": {
+          "t": "Louisiana v. Callais, 608 U.S. ___ (April 29, 2026)",
+          "url": "https://supreme.justia.com/cases/federal/us/608/24-109/"
+        },
+        "crscallais": {
+          "t": "Congressional Research Service, High Court Narrows Voting Rights Act in Louisiana v. Callais",
+          "url": "https://www.congress.gov/crs-product/LSB11431"
+        },
+        "lamap": {
+          "t": "Roll Call, Louisiana legislators adopt new House map (May 29, 2026)",
+          "url": "https://rollcall.com/2026/05/29/louisiana-new-house-map-gop-pickup-opportunity/"
+        },
+        "redist2526": {
+          "t": "Ballotpedia, Redistricting ahead of the 2026 elections",
+          "url": "https://ballotpedia.org/Redistricting_ahead_of_the_2026_elections"
+        },
+        "prop50": {
+          "t": "2025–2026 United States redistricting (Texas, California Proposition 50 and others)",
+          "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_United_States_redistricting"
+        },
+        "moref": {
+          "t": "Missouri Independent, Missouri voters reject Trump-backed congressional map (November 3, 2026)",
+          "url": "https://missouriindependent.com/2026/11/03/missouri-voters-reject-trump-backed-congressional-map-dealing-gop-redistricting-defeat/"
+        },
+        "prisongerry": {
+          "t": "Brennan Center, Prison gerrymandering distorts representation",
+          "url": "https://www.brennancenter.org/our-work/research-reports/prison-gerrymandering-distorts-representation"
+        },
+        "ppiprison": {
+          "t": "Prison Policy Initiative, Prisoners of the Census",
+          "url": "https://www.prisonersofthecensus.org/"
+        },
+        "commissions": {
+          "t": "Redistricting commissions (including Michigan's, 2018)",
+          "url": "https://en.wikipedia.org/wiki/Redistricting_commission"
+        },
+        "statevra": {
+          "t": "State voting rights acts",
+          "url": "https://en.wikipedia.org/wiki/State_Voting_Rights_Act"
+        }
+      },
+      "num": 28,
       "reviewed": null
     },
     {
@@ -6282,7 +6948,7 @@
           "url": "https://www.cleanslateinitiative.org/"
         }
       },
-      "num": 26,
+      "num": 29,
       "reviewed": null
     },
     {
@@ -6567,11 +7233,11 @@
         }
       },
       "reviewed": null,
-      "num": 27
+      "num": 30
     },
     {
       "id": "policing",
-      "num": 28,
+      "num": 31,
       "title": "Policing and the 911 call",
       "short": "From slave patrols and vagrancy laws to the weaponized 911 call, and what the data shows about who gets stopped and hurt.",
       "status": "draft",
@@ -6923,7 +7589,7 @@
           "url": "history.html"
         }
       },
-      "num": 29,
+      "num": 32,
       "reviewed": null
     },
     {
@@ -7226,7 +7892,7 @@
           "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
         }
       },
-      "num": 30,
+      "num": 33,
       "reviewed": null
     },
     {
@@ -7394,7 +8060,7 @@
           "t": "Nextdoor's 2016 changes to reduce racial profiling (news coverage, e.g. NPR)"
         }
       },
-      "num": 31,
+      "num": 34,
       "reviewed": null
     },
     {
@@ -7563,7 +8229,7 @@
           "t": "Bloomberg, “Humans Are Biased. Generative AI Is Even Worse” (2023)"
         }
       },
-      "num": 32,
+      "num": 35,
       "reviewed": null
     },
     {
@@ -7740,7 +8406,7 @@
           "url": "https://en.wikipedia.org/wiki/Darnella_Frazier"
         }
       },
-      "num": 33,
+      "num": 36,
       "reviewed": null
     },
     {
@@ -8001,7 +8667,7 @@
           "url": "https://en.wikipedia.org/wiki/Yuri_Kochiyama"
         }
       },
-      "num": 34,
+      "num": 37,
       "reviewed": null
     },
     {
@@ -8183,7 +8849,7 @@
           "url": "https://www.aapf.org/sayhername"
         }
       },
-      "num": 35,
+      "num": 38,
       "reviewed": null
     },
     {
@@ -8371,7 +9037,7 @@
           "url": "https://en.wikipedia.org/wiki/Hound_Dog_(song)"
         }
       },
-      "num": 36,
+      "num": 39,
       "reviewed": null
     },
     {
@@ -8730,7 +9396,7 @@
           "url": "https://www.uspto.gov/patents/basics/using-legal-services/pro-bono/patent-pro-bono-program"
         }
       },
-      "num": 37,
+      "num": 40,
       "reviewed": null
     },
     {
@@ -8883,7 +9549,7 @@
           "url": "https://www.hrc.org/"
         }
       },
-      "num": 38,
+      "num": 41,
       "reviewed": null
     },
     {
@@ -9060,7 +9726,7 @@
           "t": "Glenn C. Loury, The Anatomy of Racial Inequality (2002)"
         }
       },
-      "num": 39,
+      "num": 42,
       "reviewed": null
     },
     {
@@ -9257,7 +9923,7 @@
           "url": "data.html#calls"
         }
       },
-      "num": 40,
+      "num": 43,
       "reviewed": null
     },
     {
@@ -9462,7 +10128,7 @@
           "url": "https://en.wikipedia.org/wiki/CROWN_Act"
         }
       },
-      "num": 41,
+      "num": 44,
       "reviewed": null
     },
     {
@@ -9663,7 +10329,7 @@
           "t": "National Assessment of Educational Progress, Long-Term Trend results"
         }
       },
-      "num": 42,
+      "num": 45,
       "reviewed": null
     },
     {
@@ -9876,7 +10542,7 @@
           "t": "CARICOM Reparations Commission, Ten Point Plan (2013)"
         }
       },
-      "num": 43,
+      "num": 46,
       "reviewed": null
     },
     {
@@ -10063,7 +10729,7 @@
           "url": "https://www.un.org/en/observances/decade-people-african-descent"
         }
       },
-      "num": 44,
+      "num": 47,
       "reviewed": null
     },
     {
@@ -10318,7 +10984,709 @@
           "url": "https://en.wikipedia.org/wiki/2018_Florida_Amendment_4"
         }
       },
-      "num": 45,
+      "num": 48,
+      "reviewed": null
+    },
+    {
+      "id": "presidents-early",
+      "title": "Presidents and race, part 1: Washington to Franklin Roosevelt",
+      "short": "The enslavers in the White House, the compromises before the Civil War, Lincoln's record and what it meant, Reconstruction's presidents, the long retreat from Hayes to Hoover, and Franklin Roosevelt.",
+      "status": "draft",
+      "minutes": 12,
+      "intro": "Presidents sign or veto the laws, enforce them or don't, appoint the judges and set the tone. This lesson and the next go through every president's record on race: what they did in office, the laws they signed or vetoed, and their words on the record. Where a famous quote or claim isn't supported, we say so. Judge them by the record, not by party: both parties appear on both sides of this history.",
+      "sections": [
+        {
+          "h": "Enslavers in the White House",
+          "label": "documented",
+          "body": "<p>Twelve presidents enslaved people at some point in their lives, and eight of them did so while in office: Washington, Jefferson, Madison, Monroe, Jackson, Tyler, Polk and Taylor.</p><ul><li><b>George Washington</b> pursued Ona Judge, a woman who escaped from his household in Philadelphia, for years. His will freed the people he owned after his wife's death.</li><li><b>Thomas Jefferson</b> wrote that “all men are created equal,” enslaved more than 600 people over his lifetime, and speculated in writing that Black people were inferior. DNA evidence and the historical record led the Thomas Jefferson Foundation to conclude in 2000 that he most likely fathered the children of Sally Hemings, an enslaved woman; most historians agree.</li><li><b>James Monroe</b> backed sending free Black Americans to Africa; Liberia's capital, Monrovia, is named for him.</li><li><b>Andrew Jackson</b> enslaved about 150 people and signed the Indian Removal Act of 1830, which led to the Trail of Tears.</li></ul>",
+          "sources": [
+            "presslavery",
+            "onajudge",
+            "hemings",
+            "removal"
+          ]
+        },
+        {
+          "h": "Before the war: compromise after compromise",
+          "label": "documented",
+          "body": "<ul><li><b>John Quincy Adams</b>, after his presidency, fought the House “gag rule” that blocked anti-slavery petitions and argued the <em>Amistad</em> case before the Supreme Court in 1841, winning freedom for the Africans who had seized the ship.</li><li><b>Millard Fillmore</b> signed the Fugitive Slave Act of 1850, which forced Northern officials to help capture people who had escaped.</li><li><b>Franklin Pierce</b> signed the Kansas-Nebraska Act of 1854, opening Western territory to slavery.</li><li><b>James Buchanan</b> privately pressed a Supreme Court justice to join a broad ruling in <em>Dred Scott</em> (1857), which held that Black Americans could not be citizens.</li></ul>",
+          "sources": [
+            "amistad",
+            "fugitive",
+            "kansasnebraska",
+            "buchanan"
+          ]
+        },
+        {
+          "h": "Lincoln: the record and what it means",
+          "label": "debated",
+          "body": "<p><b>Documented:</b> Abraham Lincoln opposed the spread of slavery and was elected on that platform. In an 1858 debate he said he was not “in favor of bringing about in any way the social and political equality of the white and black races.” As president he urged Black leaders in 1862 to support colonization abroad. The Emancipation Proclamation (1863) freed people only in areas in rebellion, but it let Black men join the Union army, and about 180,000 served. Lincoln pushed the 13th Amendment through the House in 1865. In his last speech, on April 11, 1865, he publicly supported the vote for some Black men; John Wilkes Booth was in the crowd and killed him three days later.</p><p><b>Debated:</b> whether Lincoln changed his views or always held them and spoke for his audience, and how much credit belongs to him versus the enslaved people who fled to Union lines and the Black soldiers and abolitionists who pushed him. The record supports parts of both.</p>",
+          "sources": [
+            "lincolnrace",
+            "emancipation"
+          ]
+        },
+        {
+          "h": "Reconstruction's presidents",
+          "label": "documented",
+          "body": "<ul><li><b>Andrew Johnson</b> returned confiscated land to former Confederates, including land promised to freed families, and vetoed the Civil Rights Act of 1866 and a Freedmen's Bureau bill. Congress overrode the Civil Rights Act veto.</li><li><b>Ulysses S. Grant</b> signed the Ku Klux Klan Act of 1871, used federal troops and prosecutors against the Klan, and suspended habeas corpus in nine South Carolina counties.</li><li><b>Rutherford B. Hayes</b> withdrew the last federal troops from Southern statehouses in 1877, after a disputed election (see the lesson on Reconstruction).</li></ul>",
+          "sources": [
+            "ajohnson",
+            "kkkact",
+            "hayes"
+          ]
+        },
+        {
+          "h": "The long retreat, 1877–1933",
+          "label": "documented",
+          "body": "<ul><li><b>Chester Arthur</b> signed the Chinese Exclusion Act of 1882.</li><li><b>Benjamin Harrison</b> backed the 1890 Lodge bill to protect Black voting in federal elections; it died in the Senate.</li><li><b>Theodore Roosevelt</b> invited Booker T. Washington to dinner at the White House in 1901, to a storm of Southern outrage. In 1906 he dismissed 167 Black soldiers without trial after a shooting in Brownsville, Texas; the Army reversed the discharges in 1972.</li><li><b>Woodrow Wilson</b>'s administration segregated workers in federal departments starting in 1913, and he screened <em>The Birth of a Nation</em> at the White House in 1915. Princeton removed his name from its public policy school in 2020.</li><li><b>Warren Harding</b>, in Birmingham in 1921, called for Black political and economic equality while rejecting “social equality,” and backed an anti-lynching bill that Southern senators filibustered.</li><li><b>Calvin Coolidge</b> signed the Immigration Act of 1924, which set quotas favoring Northern Europeans and barred most Asian immigrants.</li><li><b>Herbert Hoover</b>, as commerce secretary, ran relief for the 1927 Mississippi flood, in which Black refugees were held in camps under guard and forced to work. As president he nominated John Parker to the Supreme Court; the NAACP helped defeat him over his earlier statements against Black voting.</li></ul>",
+          "sources": [
+            "chineseexcl",
+            "lodgebill",
+            "brownsville",
+            "wilson",
+            "harding",
+            "imm1924",
+            "flood1927",
+            "parker"
+          ]
+        },
+        {
+          "h": "A famous quote that probably wasn't said",
+          "label": "belief",
+          "body": "<p>Woodrow Wilson is often quoted as saying <em>The Birth of a Nation</em> was “like writing history with lightning.” The screening is documented, and so is Wilson's segregation of the federal workforce. But the quote first appeared in print decades later, and historians consider it unverified and probably invented. His documented record is damning enough.</p>",
+          "sources": [
+            "birthwilson"
+          ]
+        },
+        {
+          "h": "Franklin Roosevelt",
+          "label": "documented",
+          "body": "<p>Franklin Roosevelt's New Deal brought jobs and relief to millions of Black Americans, and many switched to his party. But its core laws left out farm and domestic workers (see the lesson on wealth), and he declined to back federal anti-lynching bills, telling the NAACP's Walter White he needed Southern votes. In June 1941, when A. Philip Randolph threatened a march on Washington, Roosevelt signed Executive Order 8802, banning discrimination in defense industries. In 1942 he signed Executive Order 9066, which led to the incarceration of about 120,000 Japanese Americans. Jesse Owens, after winning four gold medals at the 1936 Berlin Olympics, later said: “Hitler didn't snub me; it was our president who snubbed me.”</p>",
+          "sources": [
+            "eo8802",
+            "eo9066",
+            "owens"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1830,
+          "t": "Andrew Jackson signs the Indian Removal Act",
+          "label": "documented"
+        },
+        {
+          "y": 1850,
+          "t": "Millard Fillmore signs the Fugitive Slave Act",
+          "label": "documented"
+        },
+        {
+          "y": 1863,
+          "t": "Emancipation Proclamation",
+          "label": "documented"
+        },
+        {
+          "y": 1866,
+          "t": "Andrew Johnson vetoes the Civil Rights Act; Congress overrides",
+          "label": "documented"
+        },
+        {
+          "y": 1871,
+          "t": "Grant signs the Ku Klux Klan Act",
+          "label": "documented"
+        },
+        {
+          "y": 1906,
+          "t": "Theodore Roosevelt dismisses 167 Black soldiers after Brownsville",
+          "label": "documented"
+        },
+        {
+          "y": 1913,
+          "t": "Wilson's administration segregates federal departments",
+          "label": "documented"
+        },
+        {
+          "y": 1941,
+          "t": "Roosevelt bans discrimination in defense industries (EO 8802)",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many presidents enslaved people while in office?",
+          "options": [
+            "None",
+            "Two",
+            "Eight",
+            "Twelve"
+          ],
+          "a": 2,
+          "why": "Twelve did at some point in their lives; eight while in office."
+        },
+        {
+          "q": "Whom did the Emancipation Proclamation free?",
+          "options": [
+            "Every enslaved person in the U.S.",
+            "People in areas in rebellion against the Union",
+            "Only soldiers",
+            "No one"
+          ],
+          "a": 1,
+          "why": "The 13th Amendment ended slavery everywhere."
+        },
+        {
+          "q": "Which president segregated federal departments starting in 1913?",
+          "options": [
+            "Lincoln",
+            "Wilson",
+            "Grant",
+            "Harding"
+          ],
+          "a": 1,
+          "why": "Woodrow Wilson."
+        },
+        {
+          "q": "The quote that The Birth of a Nation was “like writing history with lightning” is:",
+          "options": [
+            "Documented",
+            "Probably invented decades later",
+            "From Lincoln",
+            "From the film's credits"
+          ],
+          "a": 1,
+          "why": "The screening is documented; the quote isn't."
+        }
+      ],
+      "quest": "presidents-record",
+      "map": [],
+      "sourcesList": {
+        "presslavery": {
+          "t": "List of presidents of the United States who owned slaves",
+          "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_who_owned_slaves"
+        },
+        "onajudge": {
+          "t": "Ona Judge",
+          "url": "https://en.wikipedia.org/wiki/Ona_Judge"
+        },
+        "hemings": {
+          "t": "Thomas Jefferson Foundation (Monticello), Thomas Jefferson and Sally Hemings: a brief account",
+          "url": "https://www.monticello.org/thomas-jefferson/jefferson-slavery/thomas-jefferson-and-sally-hemings-a-brief-account/"
+        },
+        "removal": {
+          "t": "Indian Removal Act",
+          "url": "https://en.wikipedia.org/wiki/Indian_Removal_Act"
+        },
+        "amistad": {
+          "t": "United States v. The Amistad (1841)",
+          "url": "https://en.wikipedia.org/wiki/United_States_v._The_Amistad"
+        },
+        "fugitive": {
+          "t": "Fugitive Slave Act of 1850",
+          "url": "https://en.wikipedia.org/wiki/Fugitive_Slave_Act_of_1850"
+        },
+        "kansasnebraska": {
+          "t": "Kansas–Nebraska Act",
+          "url": "https://en.wikipedia.org/wiki/Kansas%E2%80%93Nebraska_Act"
+        },
+        "buchanan": {
+          "t": "Dred Scott v. Sandford (Buchanan's role)",
+          "url": "https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford"
+        },
+        "lincolnrace": {
+          "t": "Abraham Lincoln and slavery",
+          "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln_and_slavery"
+        },
+        "emancipation": {
+          "t": "National Archives, The Emancipation Proclamation",
+          "url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+        },
+        "ajohnson": {
+          "t": "Andrew Johnson",
+          "url": "https://en.wikipedia.org/wiki/Andrew_Johnson"
+        },
+        "kkkact": {
+          "t": "Enforcement Acts (Ku Klux Klan Act of 1871)",
+          "url": "https://en.wikipedia.org/wiki/Enforcement_Acts"
+        },
+        "hayes": {
+          "t": "Compromise of 1877",
+          "url": "https://en.wikipedia.org/wiki/Compromise_of_1877"
+        },
+        "chineseexcl": {
+          "t": "Chinese Exclusion Act",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Exclusion_Act"
+        },
+        "lodgebill": {
+          "t": "Lodge Bill (1890)",
+          "url": "https://en.wikipedia.org/wiki/Lodge_Bill"
+        },
+        "brownsville": {
+          "t": "Brownsville affair (1906)",
+          "url": "https://en.wikipedia.org/wiki/Brownsville_affair"
+        },
+        "wilson": {
+          "t": "Woodrow Wilson and race",
+          "url": "https://en.wikipedia.org/wiki/Woodrow_Wilson_and_race"
+        },
+        "harding": {
+          "t": "Warren G. Harding (Birmingham speech, 1921; Dyer bill)",
+          "url": "https://en.wikipedia.org/wiki/Dyer_Anti-Lynching_Bill"
+        },
+        "imm1924": {
+          "t": "Immigration Act of 1924",
+          "url": "https://en.wikipedia.org/wiki/Immigration_Act_of_1924"
+        },
+        "flood1927": {
+          "t": "Great Mississippi Flood of 1927",
+          "url": "https://en.wikipedia.org/wiki/Great_Mississippi_Flood_of_1927"
+        },
+        "parker": {
+          "t": "John J. Parker (1930 Supreme Court nomination)",
+          "url": "https://en.wikipedia.org/wiki/John_J._Parker"
+        },
+        "birthwilson": {
+          "t": "The Birth of a Nation (on the disputed Wilson quote)",
+          "url": "https://en.wikipedia.org/wiki/The_Birth_of_a_Nation"
+        },
+        "eo8802": {
+          "t": "Executive Order 8802 (1941)",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_8802"
+        },
+        "eo9066": {
+          "t": "Executive Order 9066 (1942)",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_9066"
+        },
+        "owens": {
+          "t": "Jesse Owens",
+          "url": "https://en.wikipedia.org/wiki/Jesse_Owens"
+        }
+      },
+      "num": 49,
+      "reviewed": null
+    },
+    {
+      "id": "presidents-modern",
+      "title": "Presidents and race, part 2: Truman to Trump",
+      "short": "Every president since 1945 on race: civil rights laws and the backlash, the war on drugs, the first Black president, and Donald Trump's record in both terms, sorted into what is documented, what was reported and denied, and what is debated.",
+      "status": "draft",
+      "minutes": 16,
+      "intro": "Since World War II, presidents have signed the civil rights laws and the crime laws, sent troops to integrate schools and to cities, and spoken words that are now part of the record. This lesson covers each of them, and gives the most space to Donald Trump, the subject of the most allegations of racism. For him, as for every president here, we separate what is documented from what was reported and denied, and from what is a matter of interpretation.",
+      "sections": [
+        {
+          "h": "Truman and Eisenhower",
+          "label": "documented",
+          "body": "<p><b>Harry Truman</b>'s civil rights committee published <em>To Secure These Rights</em> in 1947, and in 1948 he ordered the desegregation of the armed forces, after the blinding of Sgt. Isaac Woodard (see the lesson on veterans). His private letters used racial slurs, especially as a young man. <b>Dwight Eisenhower</b> sent the 101st Airborne to Little Rock in 1957 to enforce school integration and signed the first civil rights laws since Reconstruction, in 1957 and 1960, though he declined to publicly endorse the <em>Brown</em> decision.</p>",
+          "sources": [
+            "eo9981",
+            "littlerock"
+          ]
+        },
+        {
+          "h": "Kennedy and Johnson",
+          "label": "documented",
+          "body": "<p><b>John F. Kennedy</b> moved slowly at first and appointed several segregationist federal judges in the South. On June 11, 1963, after Birmingham, he called civil rights “a moral issue” on national television and sent Congress the bill that became the Civil Rights Act; that October his brother, Attorney General Robert Kennedy, approved FBI wiretaps on Dr. King.</p><p><b>Lyndon Johnson</b> signed the Civil Rights Act of 1964, the Voting Rights Act of 1965 and the Fair Housing Act of 1968, and appointed Thurgood Marshall, the first Black Supreme Court justice, in 1967. His private speech often included racial slurs, according to aides and recordings. He set aside the Kerner Commission's 1968 report, which warned of “two societies, one black, one white — separate and unequal.”</p>",
+          "sources": [
+            "jfk1963",
+            "cra1964",
+            "kerner"
+          ]
+        },
+        {
+          "h": "Nixon, Ford and Carter",
+          "label": "debated",
+          "body": "<p><b>Documented:</b> <b>Richard Nixon</b> began the Philadelphia Plan (1969), the first federal affirmative-action requirement for construction contractors, and his administration desegregated most Southern schools in 1970. He also opposed busing, declared drugs “public enemy number one” in 1971, and was recorded making racist remarks in private; on a 1971 tape released in 2019, then-Governor Ronald Reagan called African diplomats “monkeys” to him, and Nixon laughed. <b>Gerald Ford</b> issued the first presidential message recognizing Black History Month in 1976. <b>Jimmy Carter</b> appointed more Black federal judges than all earlier presidents combined.</p><p><b>Debated:</b> the “Southern strategy.” Nixon's campaigns appealed to white voters angry about desegregation and crime, and adviser Kevin Phillips wrote about winning the South that way. How much of the realignment of white Southern voters came from racial appeals, and how much from religion, economics and the Cold War, is argued by historians. A 1994 quote attributed to Nixon aide John Ehrlichman, that the drug war targeted Black people and the antiwar left, was published in 2016; his family disputes it.</p>",
+          "sources": [
+            "phillyplan",
+            "reagantape",
+            "southernstrategy",
+            "carterjudges"
+          ]
+        },
+        {
+          "h": "Reagan and the first Bush",
+          "label": "documented",
+          "body": "<p><b>Ronald Reagan</b> told a 1980 campaign crowd near Philadelphia, Mississippi, where three civil rights workers were murdered in 1964, “I believe in states' rights.” He used a “welfare queen” story in his 1976 campaign. He supported tax-exempt status for Bob Jones University despite its racial rules (the Supreme Court rejected it in 1983), signed the Martin Luther King Jr. holiday into law in 1983 after initially opposing it, signed the 1986 drug law that punished crack cocaine 100 times more harshly than powder, vetoed sanctions on apartheid South Africa (Congress overrode him in 1986), and signed the 1988 law apologizing and paying reparations to Japanese Americans incarcerated in World War II.</p><p><b>George H.W. Bush</b>'s 1988 campaign was aided by the “Willie Horton” ad, made by an outside group, and ran its own “Revolving Door” ad on the same theme; his campaign manager, Lee Atwater, later apologized. He vetoed the Civil Rights Act of 1990, signed a revised version in 1991, and nominated Clarence Thomas to the Supreme Court.</p>",
+          "sources": [
+            "neshoba",
+            "bobjones",
+            "mlkday",
+            "antiapartheid",
+            "hortonad"
+          ]
+        },
+        {
+          "h": "Clinton and the second Bush",
+          "label": "documented",
+          "body": "<p><b>Bill Clinton</b> signed the 1994 crime bill, which funded prisons and police and expanded the death penalty, and the 1996 welfare and immigration laws. In 1997 he apologized for the Tuskegee study and launched a national conversation on race. In 2015 he said the crime bill had made mass incarceration worse.</p><p><b>George W. Bush</b> appointed the first Black secretaries of state, Colin Powell and Condoleezza Rice, signed the law creating the National Museum of African American History and Culture in 2003, and signed the 25-year renewal of the Voting Rights Act in 2006. After the slow federal response to Hurricane Katrina in 2005, Kanye West said on live television that Bush “doesn't care about black people”; Bush later called it one of the worst moments of his presidency.</p>",
+          "sources": [
+            "crimebill",
+            "tuskegeeapology",
+            "katrina"
+          ]
+        },
+        {
+          "h": "Barack Obama",
+          "label": "documented",
+          "body": "<p><b>Barack Obama</b> was the first Black president. He signed the Fair Sentencing Act of 2010, which reduced the crack-powder gap from 100 to 1 to 18 to 1, and commuted more than 1,700 federal sentences. His Justice Department investigated police departments, including Ferguson's in 2015. His administration also deported about 3 million people, more than any earlier president, which led critics to call him the “deporter in chief.” Some Black leaders said he did too little specifically for Black Americans; he answered that he was “not the president of black America” but of the whole country. For five years, from 2011 to 2016, Donald Trump promoted the false claim that Obama was not born in the United States.</p>",
+          "sources": [
+            "fairsentencing",
+            "obamaclemency",
+            "fergusonreport",
+            "birtherism"
+          ]
+        },
+        {
+          "h": "Donald Trump before and during his first term: what is documented",
+          "label": "documented",
+          "body": "<p><b>Actions:</b></p><ul><li>In 1973 the Justice Department sued Trump and his father's company for refusing to rent to Black tenants; it was settled in 1975 without an admission of wrongdoing.</li><li>In 1989 he bought full-page newspaper ads calling for the death penalty after the arrest of five Black and Latino teenagers in the Central Park jogger case. They were exonerated in 2002 by DNA and a confession; he still said in 2016 that they were guilty. The men sued him for defamation in 2024 over remarks in a presidential debate.</li><li>As president he signed the First Step Act (2018), which shortened some federal drug sentences and made the 2010 sentencing reform retroactive, and the FUTURE Act (2019), which made yearly funding for historically Black colleges and other minority-serving institutions permanent. His 2017 tax law created Opportunity Zones. Black unemployment fell to the lowest level recorded until then in 2019.</li><li>He imposed a ban on travel from several Muslim-majority countries (upheld by the Supreme Court in 2018) and a family separation policy at the border.</li></ul><p><b>Words on the record:</b></p><ul><li>He promoted the false claim that Obama was born outside the U.S. from 2011 until 2016.</li><li>After the deadly white nationalist rally in Charlottesville in 2017, he said there were “very fine people on both sides.”</li><li>In 2019 he wrote that four congresswomen of color, three of them born in the U.S., should “go back and help fix the totally broken and crime infested places from which they came.” The House voted to condemn the remarks as racist.</li><li>During the 2020 protests he wrote “when the looting starts, the shooting starts,” a phrase used by a Miami police chief in 1967.</li><li>In 2023 he said immigrants were “poisoning the blood of our country,” and in a 2024 debate he repeated the false claim that Haitian immigrants in Springfield, Ohio, were eating pets.</li></ul>",
+          "sources": [
+            "trumphousing",
+            "centralpark",
+            "firststep",
+            "futureact",
+            "travelban",
+            "birtherism",
+            "charlottesville",
+            "goback",
+            "looting",
+            "springfield"
+          ]
+        },
+        {
+          "h": "Reported, and denied",
+          "label": "debated",
+          "body": "<p>Some of the most-quoted remarks rest on other people's accounts, which Trump has disputed:</p><ul><li>In January 2018, participants in a White House meeting told reporters he called Haiti and African nations “shithole countries” and asked why the U.S. couldn't take more people from places like Norway. Sen. Dick Durbin confirmed it publicly; Trump denied using that language.</li><li>In a 1991 book, former Trump casino executive John O'Donnell wrote that Trump said “laziness is a trait in blacks.” Trump called the book false, but in a 1997 Playboy interview he said “the stuff O'Donnell wrote about me is probably true.”</li></ul><p>On Charlottesville, the full transcript matters: in the same remarks he also said he was “not talking about the neo-Nazis and the white nationalists, because they should be condemned totally.” His critics say “very fine people” marched alongside white nationalists chanting “Jews will not replace us”; his defenders say he meant protesters over the Confederate statue. Both are quoting the record.</p>",
+          "sources": [
+            "shithole",
+            "odonnell",
+            "charlottesville"
+          ]
+        },
+        {
+          "h": "Joe Biden",
+          "label": "documented",
+          "body": "<p>As a senator, <b>Joe Biden</b> opposed court-ordered busing in the 1970s and was a lead author of the 1994 crime bill. In 2019 he spoke fondly of working with segregationist senators, and in 2020 he told a Black radio host that if voters were undecided between him and Trump, “you ain't black”; he apologized. As president he appointed Ketanji Brown Jackson, the first Black woman on the Supreme Court; signed laws making Juneteenth a federal holiday (2021) and lynching a federal hate crime (the Emmett Till Antilynching Act, 2022); pardoned federal convictions for simple marijuana possession; and, in December 2024, commuted the death sentences of 37 of the 40 people on federal death row.</p>",
+          "sources": [
+            "bidenbusing",
+            "kbj",
+            "juneteenth",
+            "tillact"
+          ]
+        },
+        {
+          "h": "Donald Trump's second term",
+          "label": "documented",
+          "body": "<ul><li><b>Diversity programs:</b> in January 2025 he ended federal diversity, equity and inclusion programs and revoked Executive Order 11246, a 1965 order requiring federal contractors to take affirmative action, and in 2026 barred contractors from “racially discriminatory DEI activities.”</li><li><b>Disparate impact:</b> an April 2025 order (EO 14281) directed agencies to stop using disparate-impact liability, the rule that policies with unjustified discriminatory effects can be illegal even without proof of intent. The rule itself is in statutes and court decisions the order cannot repeal.</li><li><b>History:</b> a March 2025 order directed a review of Smithsonian museums to remove “improper ideology.” The Defense Department briefly took down a page about Jackie Robinson's Army service in a DEI purge and restored it after an outcry. Army bases that had been renamed in 2023 to drop Confederate officers were renamed again in 2025, after different people who shared the old names.</li><li><b>Policing:</b> the Justice Department dropped consent decrees with the Minneapolis and Louisville police, reached after the killings of George Floyd and Breonna Taylor. In August 2025 the president took control of the Washington, D.C., police and deployed the National Guard there.</li><li><b>Immigration:</b> refugee admissions were suspended in January 2025, while white Afrikaners from South Africa were admitted as refugees from May 2025.</li><li><b>Redistricting:</b> he urged Texas and other states to redraw their congressional maps mid-decade (see the lesson on redistricting).</li><li>He also issued Black History Month proclamations.</li></ul>",
+          "sources": [
+            "deieos",
+            "eo14281",
+            "smithsonian",
+            "robinson",
+            "basenames",
+            "consent",
+            "dcguard",
+            "afrikaners"
+          ]
+        },
+        {
+          "h": "Claims about presidents that go too far",
+          "label": "belief",
+          "body": "<ul><li><b>“Lyndon Johnson said the civil rights laws would have Black voters voting Democratic for 200 years,” with a slur.</b> The quote comes from a 1995 book by Ronald Kessler, citing a former Air Force One steward recalling it decades later; no other witness has confirmed it. Johnson's use of slurs in private is better documented.</li><li><b>“Trump has done more for Black Americans than any president since Lincoln”</b> (Trump's own claim, 2020). Historians point to Lyndon Johnson's civil rights laws, among others. His supporters point to the First Step Act, HBCU funding and pre-pandemic Black unemployment, which are real.</li><li><b>“Trump called neo-Nazis very fine people.”</b> The words are on the record, but so is the sentence condemning neo-Nazis that followed. What he meant is the debated part; see above.</li><li><b>“Lincoln freed the slaves.”</b> The Emancipation Proclamation freed people only in rebel areas; the 13th Amendment, and the enslaved people who fled and fought, ended slavery.</li></ul><p>Whether any president “is racist” is a judgment, not a fact we can label. This lesson gives you the record to judge for yourself.</p>",
+          "sources": [
+            "lbjquote",
+            "charlottesville",
+            "lincolnrace"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1948,
+          "t": "Truman orders the armed forces desegregated",
+          "label": "documented"
+        },
+        {
+          "y": 1957,
+          "t": "Eisenhower sends troops to Little Rock",
+          "label": "documented"
+        },
+        {
+          "y": 1964,
+          "t": "Johnson signs the Civil Rights Act",
+          "label": "documented"
+        },
+        {
+          "y": 1980,
+          "t": "Reagan: “I believe in states' rights,” near Philadelphia, Mississippi",
+          "label": "documented"
+        },
+        {
+          "y": 1994,
+          "t": "Clinton signs the crime bill",
+          "label": "documented"
+        },
+        {
+          "y": 2009,
+          "t": "Barack Obama becomes the first Black president",
+          "label": "documented"
+        },
+        {
+          "y": 2017,
+          "t": "Trump: “very fine people on both sides” after Charlottesville",
+          "label": "documented"
+        },
+        {
+          "y": 2018,
+          "t": "Trump signs the First Step Act",
+          "label": "documented"
+        },
+        {
+          "y": 2022,
+          "t": "Biden appoints Ketanji Brown Jackson and signs the Emmett Till Antilynching Act",
+          "label": "documented"
+        },
+        {
+          "y": 2025,
+          "t": "Trump ends federal DEI programs and orders agencies to drop disparate-impact enforcement",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which president signed the Civil Rights Act of 1964 and the Voting Rights Act of 1965?",
+          "options": [
+            "Kennedy",
+            "Johnson",
+            "Nixon",
+            "Eisenhower"
+          ],
+          "a": 1,
+          "why": "Lyndon Johnson, who also signed the Fair Housing Act of 1968."
+        },
+        {
+          "q": "What did the Fair Sentencing Act of 2010 change?",
+          "options": [
+            "Ended the death penalty",
+            "Cut the crack-powder cocaine sentencing gap from 100 to 1 to 18 to 1",
+            "Legalized marijuana",
+            "Created Juneteenth"
+          ],
+          "a": 1,
+          "why": "Signed by Obama; the First Step Act (2018) made it retroactive."
+        },
+        {
+          "q": "The report that Trump called African nations “shithole countries” is:",
+          "options": [
+            "A recorded speech",
+            "An account from meeting participants that he denied",
+            "A fabricated story with no witnesses",
+            "From a book review"
+          ],
+          "a": 1,
+          "why": "Sen. Durbin confirmed it publicly; Trump denied the language."
+        },
+        {
+          "q": "What did the April 2025 executive order on disparate impact do?",
+          "options": [
+            "Repealed the Civil Rights Act",
+            "Directed federal agencies to stop using disparate-impact liability",
+            "Created new protections",
+            "Applied only to schools"
+          ],
+          "a": 1,
+          "why": "The statutes and court decisions behind the rule remain."
+        }
+      ],
+      "quest": "presidents-record",
+      "map": [],
+      "sourcesList": {
+        "eo9981": {
+          "t": "Executive Order 9981 (1948)",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_9981"
+        },
+        "littlerock": {
+          "t": "Little Rock Nine",
+          "url": "https://en.wikipedia.org/wiki/Little_Rock_Nine"
+        },
+        "jfk1963": {
+          "t": "Kennedy's Report to the American People on Civil Rights (June 11, 1963)",
+          "url": "https://en.wikipedia.org/wiki/Report_to_the_American_People_on_Civil_Rights"
+        },
+        "cra1964": {
+          "t": "Civil Rights Act of 1964",
+          "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964"
+        },
+        "kerner": {
+          "t": "Kerner Commission",
+          "url": "https://en.wikipedia.org/wiki/Kerner_Commission"
+        },
+        "phillyplan": {
+          "t": "Philadelphia Plan",
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_Plan"
+        },
+        "reagantape": {
+          "t": "The Atlantic, Ronald Reagan's Racist Conversation With Richard Nixon (2019)",
+          "url": "https://www.theatlantic.com/ideas/archive/2019/07/ronald-reagans-racist-conversation-richard-nixon/595102/"
+        },
+        "southernstrategy": {
+          "t": "Southern strategy",
+          "url": "https://en.wikipedia.org/wiki/Southern_strategy"
+        },
+        "carterjudges": {
+          "t": "Jimmy Carter judicial appointment controversies and record",
+          "url": "https://en.wikipedia.org/wiki/List_of_federal_judges_appointed_by_Jimmy_Carter"
+        },
+        "neshoba": {
+          "t": "Reagan's 1980 Neshoba County Fair speech",
+          "url": "https://en.wikipedia.org/wiki/Ronald_Reagan_1980_presidential_campaign"
+        },
+        "bobjones": {
+          "t": "Bob Jones University v. United States (1983)",
+          "url": "https://en.wikipedia.org/wiki/Bob_Jones_University_v._United_States"
+        },
+        "mlkday": {
+          "t": "Martin Luther King Jr. Day",
+          "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Day"
+        },
+        "antiapartheid": {
+          "t": "Comprehensive Anti-Apartheid Act of 1986",
+          "url": "https://en.wikipedia.org/wiki/Comprehensive_Anti-Apartheid_Act"
+        },
+        "hortonad": {
+          "t": "Willie Horton ad (1988)",
+          "url": "https://en.wikipedia.org/wiki/Willie_Horton_ad"
+        },
+        "crimebill": {
+          "t": "Violent Crime Control and Law Enforcement Act (1994)",
+          "url": "https://en.wikipedia.org/wiki/Violent_Crime_Control_and_Law_Enforcement_Act"
+        },
+        "tuskegeeapology": {
+          "t": "Tuskegee syphilis study (1997 apology)",
+          "url": "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study"
+        },
+        "katrina": {
+          "t": "Political effects of Hurricane Katrina",
+          "url": "https://en.wikipedia.org/wiki/Political_effects_of_Hurricane_Katrina"
+        },
+        "fairsentencing": {
+          "t": "Fair Sentencing Act (2010)",
+          "url": "https://en.wikipedia.org/wiki/Fair_Sentencing_Act"
+        },
+        "obamaclemency": {
+          "t": "List of people granted executive clemency by Barack Obama",
+          "url": "https://en.wikipedia.org/wiki/List_of_people_granted_executive_clemency_by_Barack_Obama"
+        },
+        "fergusonreport": {
+          "t": "U.S. Department of Justice, Investigation of the Ferguson Police Department (2015)",
+          "url": "https://www.justice.gov/sites/default/files/opa/press-releases/attachments/2015/03/04/ferguson_police_department_report.pdf"
+        },
+        "birtherism": {
+          "t": "Barack Obama citizenship conspiracy theories",
+          "url": "https://en.wikipedia.org/wiki/Barack_Obama_citizenship_conspiracy_theories"
+        },
+        "trumphousing": {
+          "t": "Racial views of Donald Trump (1973 housing suit and other records)",
+          "url": "https://en.wikipedia.org/wiki/Racial_views_of_Donald_Trump"
+        },
+        "centralpark": {
+          "t": "Central Park jogger case",
+          "url": "https://en.wikipedia.org/wiki/Central_Park_jogger_case"
+        },
+        "firststep": {
+          "t": "First Step Act (2018)",
+          "url": "https://en.wikipedia.org/wiki/First_Step_Act"
+        },
+        "futureact": {
+          "t": "FUTURE Act, H.R. 5363 (2019)",
+          "url": "https://www.congress.gov/bill/116th-congress/house-bill/5363"
+        },
+        "travelban": {
+          "t": "Trump v. Hawaii (2018)",
+          "url": "https://en.wikipedia.org/wiki/Trump_v._Hawaii"
+        },
+        "charlottesville": {
+          "t": "Full transcript: Trump's August 15, 2017 remarks (Politico)",
+          "url": "https://www.politico.com/story/2017/08/15/full-text-trump-comments-white-supremacists-alt-left-transcript-241662"
+        },
+        "goback": {
+          "t": "H.Res. 489 (2019), condemning the president's remarks",
+          "url": "https://www.congress.gov/bill/116th-congress/house-resolution/489"
+        },
+        "looting": {
+          "t": "“When the looting starts, the shooting starts”",
+          "url": "https://en.wikipedia.org/wiki/When_the_looting_starts,_the_shooting_starts"
+        },
+        "springfield": {
+          "t": "Springfield, Ohio, cat-eating hoax (2024)",
+          "url": "https://en.wikipedia.org/wiki/Springfield_pet-eating_hoax"
+        },
+        "shithole": {
+          "t": "“Shithole countries” (2018)",
+          "url": "https://en.wikipedia.org/wiki/Shithole_countries"
+        },
+        "odonnell": {
+          "t": "Washington Post Fact Checker on the O'Donnell quote and the 1997 Playboy interview",
+          "url": "https://en.wikipedia.org/wiki/Racial_views_of_Donald_Trump"
+        },
+        "bidenbusing": {
+          "t": "Political positions of Joe Biden (busing, 1994 crime bill)",
+          "url": "https://en.wikipedia.org/wiki/Political_positions_of_Joe_Biden"
+        },
+        "kbj": {
+          "t": "Ketanji Brown Jackson",
+          "url": "https://en.wikipedia.org/wiki/Ketanji_Brown_Jackson"
+        },
+        "juneteenth": {
+          "t": "Juneteenth National Independence Day Act (2021)",
+          "url": "https://en.wikipedia.org/wiki/Juneteenth_National_Independence_Day_Act"
+        },
+        "tillact": {
+          "t": "Emmett Till Antilynching Act (2022)",
+          "url": "https://en.wikipedia.org/wiki/Emmett_Till_Antilynching_Act"
+        },
+        "deieos": {
+          "t": "Executive Order 14173 (2025)",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_14173"
+        },
+        "eo14281": {
+          "t": "Executive Order 14281, Restoring Equality of Opportunity and Meritocracy (April 23, 2025)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/04/restoring-equality-of-opportunity-and-meritocracy/"
+        },
+        "smithsonian": {
+          "t": "Executive Order 14253, Restoring Truth and Sanity to American History (March 27, 2025)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/restoring-truth-and-sanity-to-american-history/"
+        },
+        "robinson": {
+          "t": "NPR, Pentagon restores webpages of Black veterans, Navajo Code Talkers and others after outcry (March 20, 2025)",
+          "url": "https://www.npr.org/2025/03/20/nx-s1-5334461/pentagon-black-veterans-navajo-code-talkers-website-diversity"
+        },
+        "basenames": {
+          "t": "Naming Commission (and the 2025 renamings)",
+          "url": "https://en.wikipedia.org/wiki/Naming_Commission"
+        },
+        "consent": {
+          "t": "U.S. Department of Justice dismisses Minneapolis and Louisville police cases (May 2025)",
+          "url": "https://en.wikipedia.org/wiki/Minneapolis_Police_Department"
+        },
+        "dcguard": {
+          "t": "Executive Order 14333 (August 2025), Declaring a crime emergency in the District of Columbia",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_14333"
+        },
+        "afrikaners": {
+          "t": "White South African refugee program",
+          "url": "https://en.wikipedia.org/wiki/White_South_African_refugee_program"
+        },
+        "lbjquote": {
+          "t": "Snopes, LBJ voting Democratic quote",
+          "url": "https://www.snopes.com/lbj-voting-democratic/"
+        },
+        "lincolnrace": {
+          "t": "Abraham Lincoln and slavery",
+          "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln_and_slavery"
+        }
+      },
+      "num": 50,
       "reviewed": null
     },
     {
@@ -10443,7 +11811,7 @@
           "url": "history.html"
         }
       },
-      "num": 46,
+      "num": 51,
       "reviewed": null
     },
     {
@@ -10627,12 +11995,12 @@
           "t": "Ta-Nehisi Coates, “The Case for Reparations,” The Atlantic (2014)"
         }
       },
-      "num": 47,
+      "num": 52,
       "reviewed": null
     },
     {
       "id": "path-forward",
-      "num": 48,
+      "num": 53,
       "title": "The path forward",
       "short": "What has actually worked, and where you fit in.",
       "status": "draft",
@@ -10899,7 +12267,8 @@
         "wealth",
         "courts",
         "prison-labor",
-        "twenty-twenties"
+        "twenty-twenties",
+        "presidents-modern"
       ],
       "icon": "🔬"
     },
@@ -10989,6 +12358,22 @@
         "environment"
       ],
       "icon": "🪶"
+    },
+    {
+      "id": "government",
+      "title": "Government: power, money and representation",
+      "desc": "Voting, district lines, every president's record on race, white flight and the return to the city, taxes, and how a bill becomes law.",
+      "modules": [
+        "voting",
+        "redistricting",
+        "presidents-early",
+        "presidents-modern",
+        "white-flight",
+        "taxes",
+        "banking",
+        "lawmaking"
+      ],
+      "icon": "🏛️"
     }
   ],
   "factChecks": [
@@ -11135,21 +12520,31 @@
       "id": "dei-orders",
       "module": "twenty-twenties",
       "claim": "In January 2025, executive orders ended federal diversity, equity and inclusion programs.",
-      "status": "open",
-      "checked": null,
+      "status": "verified",
+      "checked": "2026-12-06",
       "recheck": "2026-12-15",
-      "note": "Confirm order numbers (e.g. EO 14151, EO 14173) and current court status.",
-      "sources": []
+      "note": "Executive Orders 14151 and 14173 (January 2025); EO 14173 revoked EO 11246. A March 2026 order (EO 14398) extended the policy to federal contractors.",
+      "sources": [
+        {
+          "t": "Executive Order 14173",
+          "url": "https://en.wikipedia.org/wiki/Executive_Order_14173"
+        }
+      ]
     },
     {
       "id": "disparate-impact-eo",
       "module": "systemic",
       "claim": "An April 2025 executive order directed federal agencies to stop using disparate-impact liability.",
-      "status": "open",
-      "checked": null,
+      "status": "verified",
+      "checked": "2026-12-06",
       "recheck": "2026-12-15",
-      "note": "Confirm the order (“Restoring Equality of Opportunity and Meritocracy”) and agency follow-through.",
-      "sources": []
+      "note": "Executive Order 14281, Restoring Equality of Opportunity and Meritocracy (April 23, 2025).",
+      "sources": [
+        {
+          "t": "White House, EO 14281",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/04/restoring-equality-of-opportunity-and-meritocracy/"
+        }
+      ]
     },
     {
       "id": "detention-287g",
@@ -11483,6 +12878,115 @@
         {
           "t": "Wikipedia, Sarah E. Goode",
           "url": "https://en.wikipedia.org/wiki/Sarah_E._Goode"
+        }
+      ]
+    },
+    {
+      "id": "callais",
+      "module": "redistricting",
+      "claim": "Louisiana v. Callais (April 29, 2026, 6–3) held Louisiana's second majority-Black district unconstitutional; Louisiana enacted a map eliminating one of its two majority-Black districts on May 29, 2026.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": "2027-03-01",
+      "note": "CRS summary; Roll Call.",
+      "sources": [
+        {
+          "t": "CRS",
+          "url": "https://www.congress.gov/crs-product/LSB11431"
+        },
+        {
+          "t": "Roll Call",
+          "url": "https://rollcall.com/2026/05/29/louisiana-new-house-map-gop-pickup-opportunity/"
+        }
+      ]
+    },
+    {
+      "id": "map-war",
+      "module": "redistricting",
+      "claim": "Texas (2025), California Prop 50 (65–35), Missouri map repealed by voters on Nov. 3, 2026, North Carolina, Ohio, Utah, Florida (May 2026); Georgia dropped redistricting in June 2026.",
+      "status": "open",
+      "checked": null,
+      "recheck": "2027-01-15",
+      "note": "Moving target: recheck litigation status and any later Georgia, Alabama or Mississippi redraws.",
+      "sources": [
+        {
+          "t": "Ballotpedia",
+          "url": "https://ballotpedia.org/Redistricting_ahead_of_the_2026_elections"
+        }
+      ]
+    },
+    {
+      "id": "irs-audits",
+      "module": "taxes",
+      "claim": "Black taxpayers are audited at 2.9 to 4.7 times the rate of non-Black taxpayers, mostly through EITC audit selection.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": null,
+      "note": "Elzayn et al. (2023).",
+      "sources": [
+        {
+          "t": "Stanford SIEPR",
+          "url": "https://siepr.stanford.edu/publications/working-paper/measuring-and-mitigating-racial-disparities-tax-audits"
+        }
+      ]
+    },
+    {
+      "id": "rosenwald-share",
+      "module": "taxes",
+      "claim": "Black communities gave more money toward Rosenwald schools than the Rosenwald Fund did.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Commonly cited breakdown: Black communities ~17%, the Fund ~15%, public money ~64%. Confirm against Fisk University Rosenwald Fund records or Hoffschwelle.",
+      "sources": [
+        {
+          "t": "Rosenwald School",
+          "url": "https://en.wikipedia.org/wiki/Rosenwald_School"
+        }
+      ]
+    },
+    {
+      "id": "dc-black-share",
+      "module": "white-flight",
+      "claim": "Washington, D.C., was about 71% Black in 1970 and about 41% Black in 2020; about 54% of Black residents of big metros lived in suburbs in 2020.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": null,
+      "note": "Census figures via Wikipedia and Brookings (Frey).",
+      "sources": [
+        {
+          "t": "Brookings",
+          "url": "https://www.brookings.edu/articles/todays-suburbs-are-symbolic-of-americas-rising-diversity-a-2020-census-portrait/"
+        }
+      ]
+    },
+    {
+      "id": "obama-deportations",
+      "module": "presidents-modern",
+      "claim": "The Obama administration deported about 3 million people.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Confirm the DHS removals count for FY2009–2016 (Migration Policy Institute cites nearly 3 million removals).",
+      "sources": [
+        {
+          "t": "Migration Policy Institute",
+          "url": "https://www.migrationpolicy.org/article/obama-record-deportations-deporter-chief-or-not"
+        }
+      ]
+    },
+    {
+      "id": "trump-o-donnell",
+      "module": "presidents-modern",
+      "claim": "John O'Donnell's 1991 book quoted Trump saying \"laziness is a trait in blacks\"; in a 1997 Playboy interview Trump said O'Donnell's account was \"probably true.\"",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Find the Playboy interview text or a fact-checker quoting it directly.",
+      "sources": [
+        {
+          "t": "Racial views of Donald Trump",
+          "url": "https://en.wikipedia.org/wiki/Racial_views_of_Donald_Trump"
         }
       ]
     }

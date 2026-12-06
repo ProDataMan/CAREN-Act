@@ -931,12 +931,47 @@ def build_priority(counties, acs, lynch, police, police_black, hate):
     }
 
 
+# ---------------------------------------------------------------- Opportunity Atlas (Chetty et al.): children's outcomes by county and race
+OPPORTUNITY_URL = "https://opportunityinsights.org/wp-content/uploads/2018/10/county_outcomes_simple.csv"
+
+
+def build_opportunity():
+    """Average adult income rank (percentile, 0-100) of children who grew up in each county with parents at the
+    25th income percentile, by race, and the share incarcerated on April 1, 2010. Opportunity Insights,
+    Chetty, Friedman, Hendren, Jones and Porter (2018). Cells with fewer than 100 children of a race are left out."""
+    log("Opportunity Atlas")
+    text = fetch(OPPORTUNITY_URL, binary=False)
+    rows = []
+
+    def val(r, k, scale, nd):
+        v = r.get(k, "")
+        try:
+            return round(float(v) * scale, nd)
+        except ValueError:
+            return None
+    for r in csv.DictReader(io.StringIO(text)):
+        fips = r["state"].zfill(2) + r["county"].zfill(3)
+        nb, nw = val(r, "black_pooled_count", 1, 0) or 0, val(r, "white_pooled_count", 1, 0) or 0
+        row = [fips, val(r, "kfr_pooled_pooled_p25", 100, 1),
+               val(r, "kfr_black_pooled_p25", 100, 1) if nb >= 100 else None, val(r, "kfr_white_pooled_p25", 100, 1) if nw >= 100 else None,
+               val(r, "kfr_hisp_pooled_p25", 100, 1) if (val(r, "hisp_pooled_count", 1, 0) or 0) >= 100 else None,
+               val(r, "jail_black_pooled_p25", 100, 2) if nb >= 100 else None, val(r, "jail_white_pooled_p25", 100, 2) if nw >= 100 else None,
+               int(nb), int(nw)]
+        if row[1] is not None:
+            rows.append(row)
+    write_json("opportunity.json", {"fields": ["fips", "all", "black", "white", "hispanic", "jail_black", "jail_white", "n_black", "n_white"],
+                                    "units": "income: mean adult household income percentile rank (0-100) for children whose parents were at the 25th percentile; jail: % incarcerated on April 1, 2010",
+                                    "cohorts": "children born 1978-1983, incomes measured in 2014-2015", "source": OPPORTUNITY_URL, "rows": rows})
+    manifest["datasets"]["opportunity"] = {"source": OPPORTUNITY_URL, "records": len(rows),
+                                           "citation": "Chetty, Friedman, Hendren, Jones and Porter, The Opportunity Atlas (2018)"}
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     only = set(sys.argv[1:])
     # Standalone builders: `python3 scripts/build_data.py calls covenants` reruns just those and keeps the rest of the manifest.
     standalone = {"cdc": build_cdc_deaths, "wonder": build_cdc_wonder, "calls": build_city_calls, "covenants": build_covenants,
-                  "mwt": build_mwt, "bjs": build_bjs, "acs": lambda: refresh_county_demographics(build_acs()[0])}
+                  "mwt": build_mwt, "bjs": build_bjs, "opportunity": build_opportunity, "acs": lambda: refresh_county_demographics(build_acs()[0])}
     if only and only <= set(standalone):
         global manifest
         manifest = json.load(open(os.path.join(OUT, "manifest.json")))
@@ -963,7 +998,7 @@ def main():
         previous = json.load(open(os.path.join(OUT, "manifest.json")))["datasets"]
     except (OSError, ValueError, KeyError):
         previous = {}
-    for fn, key in ((build_city_calls, "city_calls"), (build_covenants, "covenants"), (build_mwt, "mwt"), (build_bjs, "bjs")):
+    for fn, key in ((build_city_calls, "city_calls"), (build_covenants, "covenants"), (build_mwt, "mwt"), (build_bjs, "bjs"), (build_opportunity, "opportunity")):
         try:
             fn()
         except Exception as e:  # noqa: BLE001

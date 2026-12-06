@@ -172,8 +172,8 @@
     const get = f => fetch('data/' + f).then(x => x.json()).catch(() => null);
     function town(r) {
       $('townBody').innerHTML = '<p class="note">Loading local history…</p>';
-      townData = townData || Promise.all(['lynchings_all_races.json', 'destroyed_communities.json', 'history_sites.json', 'residual_ordinances.json', 'contested_deaths.json', 'redlining_cities.json', 'covenants.json', 'city_calls.json', 'justice_sites.json'].map(get));
-      townData.then(([mwt, des, his, res, cd, red, cov, calls, jus]) => {
+      townData = townData || Promise.all(['lynchings_all_races.json', 'destroyed_communities.json', 'history_sites.json', 'residual_ordinances.json', 'contested_deaths.json', 'redlining_cities.json', 'covenants.json', 'city_calls.json', 'justice_sites.json', 'opportunity.json'].map(get));
+      townData.then(([mwt, des, his, res, cd, red, cov, calls, jus, opp]) => {
         const lat = r[3], lon = r[4], cname = r[1] + ', ' + r[2], near = (a, b, lim) => km(lat, lon, a, b) <= lim;
         const at = '&at=' + lat.toFixed(3) + ',' + lon.toFixed(3) + ',9';
         const cards = [];
@@ -197,6 +197,15 @@
         if (his) {
           const H = his.entries.filter(x => near(x.lat, x.lon, 80));
           if (H.length) cards.push('<div class="tcard"><h3>Boarding schools and incarceration camps nearby</h3><ul>' + H.map(x => '<li><b>' + esc(x.name) + '</b> (' + x.year + (x.end ? '–' + x.end : '') + '): ' + esc(x.summary) + '</li>').join('') + '</ul></div>');
+        }
+        if (opp) {
+          const o = opp.rows.find(x => x[0] === r[0]);
+          if (o && (o[2] != null || o[3] != null)) {
+            const p = v => v == null ? 'too few to report' : Math.round(v) + ' out of 100';
+            cards.push('<div class="tcard"><h3>Where children get ahead</h3><p>Children who grew up here in low-income families ranked, as adults, on average (in national household income, where 100 is the top): Black children <b>' + p(o[2]) + '</b>, white children <b>' + p(o[3]) + '</b>.' +
+              (o[2] != null && o[3] != null ? ' A gap of ' + Math.round(o[3] - o[2]) + ' points for children whose parents earned the same.' : '') + '</p><p class="note">Opportunity Atlas (Chetty et al., 2018), children born 1978–1983 whose parents were at the 25th income percentile.</p>' +
+              '<p class="more"><a href="index.html?layers=opportunity' + at.replace(',9', ',7') + '">On the map</a> · <a href="https://www.opportunityatlas.org/" target="_blank" rel="noopener">Neighborhood detail</a> · <a href="module.html?m=white-flight">Learn</a></p></div>');
+          }
         }
         if (jus) {
           const J = jus.entries.filter(x => x.type === 'unpaid' || x.type === 'quota' ? x.state === r[2] : near(x.lat, x.lon, 80));

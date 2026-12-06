@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:29:20+00:00",
+  "generated_at": "2026-12-06T19:15:43+00:00",
   "datasets": {
     "gazetteer": {
       "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip",
@@ -148,6 +148,11 @@
         "Hispanic": 2.4,
         "Asian": 1.0
       }
+    },
+    "opportunity": {
+      "source": "https://opportunityinsights.org/wp-content/uploads/2018/10/county_outcomes_simple.csv",
+      "records": 3208,
+      "citation": "Chetty, Friedman, Hendren, Jones and Porter, The Opportunity Atlas (2018)"
     }
   }
 }

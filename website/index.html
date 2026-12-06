@@ -89,6 +89,7 @@
         <label><input type="checkbox" data-layer="calls"> <span class="sw" style="background:#0570b0"></span> “Suspicious person” calls: SF, Seattle, New Orleans</label>
         <h2 class="grp">Population &amp; history</h2>
         <label><input type="checkbox" data-layer="minority"> <span class="sw" style="background:#3182bd"></span> Minority population share (Census)</label>
+        <label><input type="checkbox" data-layer="opportunity"> <span class="sw" style="background:#2c7fb8"></span> Where Black children get ahead (Opportunity Atlas)</label>
         <label><input type="checkbox" data-layer="destroyed"> <span class="sw" style="background:#b35806"></span> Communities burned, flooded or taken</label>
         <label><input type="checkbox" data-layer="history"> <span class="sw" style="background:#7f3b08"></span> Indian boarding schools &amp; incarceration camps</label>
         <label><input type="checkbox" data-layer="justice"> <span class="sw" style="background:#4d4d4d"></span> Prison labor, private prisons &amp; sentencing gaps</label>
@@ -287,6 +288,19 @@
           onEachFeature: (f, l) => { const r = byF[f.id]; if (r) l.bindPopup(countyPopup(r)); }
         });
       }),
+      opportunity: () => Promise.all([atlas(), getJSON('data/opportunity.json')]).then(([topo, d]) => {
+        const byF = {}; d.rows.forEach(r => byF[r[0]] = r);
+        const color = v => v == null ? '#d9d9d9' : v >= 42 ? '#253494' : v >= 37 ? '#2c7fb8' : v >= 33 ? '#41b6c4' : v >= 29 ? '#a1dab4' : '#ffffcc';
+        const pct = v => v == null ? 'too few children to report' : Math.round(v) + ' out of 100';
+        return L.geoJSON(topojson.feature(topo, topo.objects.counties), {
+          pane: 'choropleth',
+          style: f => { const r = byF[f.id]; return { weight: 0.2, color: '#fff', fillColor: color(r && r[2]), fillOpacity: 0.65 }; },
+          onEachFeature: (f, l) => { const r = byF[f.id]; if (!r) return; l.bindPopup('<b>' + esc((f.properties && f.properties.name) || 'County') + '</b><br>Children who grew up here in low-income families (parents at the 25th percentile) ranked, as adults, on average (national household income, 100 = top):' +
+            '<br>Black children: <b>' + pct(r[2]) + '</b><br>White children: <b>' + pct(r[3]) + '</b><br>All children: ' + pct(r[1]) +
+            (r[5] != null ? '<br>Incarcerated in 2010: ' + r[5] + '% of Black boys and girls from this group' + (r[6] != null ? ', ' + r[6] + '% of white' : '') : '') +
+            '<br><span class="note">Children born 1978–1983. <a href="https://www.opportunityatlas.org/" target="_blank" rel="noopener">Opportunity Atlas</a> (Chetty et al.) · <a href="module.html?m=white-flight">Learn</a></span>'); }
+        });
+      }),
       redlining: () => getJSON('data/redlining.json').then(d => {
         const C = { A: '#76a865', B: '#7cb5bd', C: '#ffff00', D: '#d9533c' };
         return L.geoJSON(d, {
@@ -453,6 +467,7 @@
       d.tabIndex = 0; d.setAttribute('role', 'region'); d.setAttribute('aria-label', 'Map legend');
       d.innerHTML = '<button class="legend-toggle" type="button">Legend ▾</button><div class="body"><b>Priority score</b><div class="grad"></div><div style="display:flex;justify-content:space-between"><span>lower</span><span>higher</span></div>' +
         '<b>Police killings: victim race</b>' + ['B', 'H', 'N', 'A', 'W', 'U'].map(k => '<i style="background:' + RACE_COLOR[k] + '"></i>' + RACE[k]).join('<br>') +
+        '<b>Black children\'s adult income rank (Opportunity Atlas)</b><i style="background:#ffffcc"></i>under 29 <i style="background:#a1dab4"></i>29+ <i style="background:#41b6c4"></i>33+<br><i style="background:#2c7fb8"></i>37+ <i style="background:#253494"></i>42+ <i style="background:#d9d9d9"></i>too few' +
         '<b>Redlining (HOLC)</b><i style="background:#76a865"></i>A <i style="background:#7cb5bd"></i>B <i style="background:#ffff00"></i>C <i style="background:#d9533c"></i>D' +
         '<b>Allies</b><i style="background:#1a1a1a"></i>Chair / ranking<br><i style="background:#5a5a5a"></i>Committee member<br><i style="background:#1b7837"></i>Champion<br><i style="background:#888"></i>Local<b>Contested deaths</b><i style="background:#000;border-radius:50%"></i>Disputed hanging death' +
         '<b>Lynchings, all races (MWT)</b>' + [['B', 'Black'], ['H', 'Latino / Mexican'], ['N', 'Native American'], ['A', 'Asian'], ['W', 'White']].map(k => '<i style="background:' + RACE_COLOR[k[0]] + '"></i>' + k[1]).join('<br>') +

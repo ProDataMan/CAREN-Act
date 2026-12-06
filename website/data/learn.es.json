@@ -236,6 +236,22 @@
   "check-a-list": {
    "title": "Corrige una lista del Mes de la Historia Negra",
    "desc": "Busca una lista de inventores negros compartida en internet. Verifica tres entradas con un registro de patente o una biografía confiable y, si alguna exagera, comparte la versión correcta."
+  },
+  "draw-the-lines": {
+   "title": "Averigua quién traza tus mapas",
+   "desc": "Investiga quién traza los distritos de tu estado y de tu concejo municipal, y cuándo es la próxima audiencia pública. Inscríbete para opinar o envía un comentario por escrito."
+  },
+  "check-assessment": {
+   "title": "Revisa un avalúo de propiedad",
+   "desc": "Busca el valor de avalúo de tu casa o la de un familiar, compáralo con ventas recientes de casas parecidas y presenta una apelación si es demasiado alto. Ayuda a un vecino a hacer lo mismo."
+  },
+  "your-city-change": {
+   "title": "¿Cómo ha cambiado tu ciudad?",
+   "desc": "Busca tu ciudad o condado en Census QuickFacts y compara su población negra y blanca de hoy con la de 1970 o 2000. Comparte algo que te haya sorprendido."
+  },
+  "presidents-record": {
+   "title": "Léelo en sus propias palabras",
+   "desc": "Lee o mira completo un discurso de un presidente sobre la raza y compáralo con lo que hizo en el cargo."
   }
  },
  "badges": {
@@ -1352,6 +1368,26 @@
   "inventors": {
    "title": "Inventores y científicos negros: lo que crearon y lo que se interpuso en su camino",
    "short": "De Thomas Jennings y Norbert Rillieux a Katherine Johnson, Mark Dean y Kizzmekia Corbett: lo que realmente hicieron los inventores y científicos negros, las leyes de patentes y la violencia que los frenaron, y las afirmaciones populares que exageran."
+  },
+  "redistricting": {
+   "title": "Redistribución de distritos: quién traza las líneas y quién queda representado",
+   "short": "Cómo se han usado los límites de los distritos para diluir el voto negro, desde Tuskegee hasta Louisiana v. Callais (2026), la guerra de mapas de 2025–2026, el gerrymandering carcelario y lo que hace más justos los mapas."
+  },
+  "taxes": {
+   "title": "Impuestos y raza: quién paga y quién recibe los beneficios",
+   "short": "Contribuyentes negros que financiaban escuelas blancas, avalúos que cobran de más a propietarios negros, ventas por impuestos y propiedad de herederos, quién se beneficia de las deducciones, a quién audita el IRS y qué lograron las Zonas de Oportunidad."
+  },
+  "white-flight": {
+   "title": "La huida blanca y el regreso a la ciudad",
+   "short": "La Gran Migración, la salida blanca a los suburbios, las líneas escolares y municipales que siguieron, y el regreso de residentes más blancos y ricos a las ciudades mientras familias negras se mudan a los suburbios y al Sur."
+  },
+  "presidents-early": {
+   "title": "Los presidentes y la raza, parte 1: de Washington a Franklin Roosevelt",
+   "short": "Los esclavistas en la Casa Blanca, los compromisos antes de la Guerra Civil, el historial de Lincoln, los presidentes de la Reconstrucción, la larga retirada de Hayes a Hoover, y Franklin Roosevelt."
+  },
+  "presidents-modern": {
+   "title": "Los presidentes y la raza, parte 2: de Truman a Trump",
+   "short": "Cada presidente desde 1945: las leyes de derechos civiles y la reacción, la guerra contra las drogas, el primer presidente negro y el historial de Donald Trump en sus dos mandatos, separando lo documentado, lo reportado y negado, y lo debatido."
   }
  },
  "paths": {
@@ -1386,6 +1422,10 @@
   "native": {
    "title": "Naciones indígenas",
    "desc": "Conquista, supervivencia y soberanía hoy."
+  },
+  "government": {
+   "title": "Gobierno: poder, dinero y representación",
+   "desc": "El voto, los límites de los distritos, el historial de cada presidente sobre la raza, la huida blanca y el regreso a la ciudad, los impuestos y cómo se aprueba una ley."
   }
  }
 }

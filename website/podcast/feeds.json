@@ -4,14 +4,14 @@
   "voice": "female",
   "file": "podcast/en-female.xml",
   "title": "How We Got Here: Lessons on Systemic Racism (female voice)",
-  "episodes": 48
+  "episodes": 53
  },
  {
   "lang": "en",
   "voice": "male",
   "file": "podcast/en-male.xml",
   "title": "How We Got Here: Lessons on Systemic Racism (male voice)",
-  "episodes": 48
+  "episodes": 53
  },
  {
   "lang": "es",
@@ -32,7 +32,7 @@
   "voice": "female",
   "file": "podcast/en-intros-female.xml",
   "title": "Federal CAREN Act: Start Here (female voice)",
-  "episodes": 73,
+  "episodes": 79,
   "kind": "intros"
  },
  {
@@ -40,7 +40,7 @@
   "voice": "male",
   "file": "podcast/en-intros-male.xml",
   "title": "Federal CAREN Act: Start Here (male voice)",
-  "episodes": 73,
+  "episodes": 79,
   "kind": "intros"
  }
 ]
