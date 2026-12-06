@@ -2,9 +2,9 @@
  "storage": "https://carenactmedia.blob.core.windows.net/audio/",
  "account": "carenactmedia",
  "container": "audio",
- "updated": "2026-11-29T19:06:30Z",
- "count": 114,
- "total_bytes": 126225818,
+ "updated": "2026-12-06T09:59:52Z",
+ "count": 116,
+ "total_bytes": 137647177,
  "narrations": [
   {
    "lang": "en",
@@ -528,6 +528,32 @@
   },
   {
    "lang": "en",
+   "module": "inventors",
+   "title": "Black inventors and scientists: what they made, and what stood in their way",
+   "voice": "female",
+   "label": "Female voice",
+   "kind": "tts",
+   "source": "en_US-kristin-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/inventors.female.b8b1081809.mp3",
+   "bytes": 4948271,
+   "duration": 824.7,
+   "sha256": "b8b108180990d7b507c76878a8c88e7ce53ccaa48f5b503484f73629d6c2bf1a"
+  },
+  {
+   "lang": "en",
+   "module": "inventors",
+   "title": "Black inventors and scientists: what they made, and what stood in their way",
+   "voice": "male",
+   "label": "Male voice",
+   "kind": "tts",
+   "source": "en_US-john-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/inventors.male.0e0a46f46a.mp3",
+   "bytes": 5183059,
+   "duration": 863.8,
+   "sha256": "0e0a46f46a0f556062d572cd1657472b184ae75f580004645e20a97c2a0fdbd2"
+  },
+  {
+   "lang": "en",
    "module": "labor",
    "title": "Labor: work, unions and the fight for fair pay",
    "voice": "female",
@@ -716,10 +742,10 @@
    "label": "Female voice",
    "kind": "tts",
    "source": "en_US-kristin-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/performance.female.facc47b57d.mp3",
-   "bytes": 1222531,
-   "duration": 305.6,
-   "sha256": "facc47b57d569a6855a61aee26d4062d50185a0d1b5013dd1967a704016af9af"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/performance.female.37e5e2fcd7.mp3",
+   "bytes": 1863575,
+   "duration": 310.5,
+   "sha256": "37e5e2fcd7bbe66ff6b7b32bdd42a6b937b05fdedfb8eaca740e3b7eff83b6ce"
   },
   {
    "lang": "en",
@@ -729,10 +755,10 @@
    "label": "Male voice",
    "kind": "tts",
    "source": "en_US-john-medium",
-   "url": "https://carenactmedia.blob.core.windows.net/audio/en/performance.male.2e34cb6530.mp3",
-   "bytes": 1248758,
-   "duration": 312.1,
-   "sha256": "2e34cb6530b5daa4db23113fa3f59bacf49be07dc11928d250fa7a3e37f5bcbb"
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/performance.male.87741ad19c.mp3",
+   "bytes": 1897743,
+   "duration": 316.2,
+   "sha256": "87741ad19c09dc8d5a979b0cef091fe9263b36e9209b72c249b403b487cf04d4"
   },
   {
    "lang": "en",

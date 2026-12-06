@@ -411,6 +411,14 @@
       "cat": "verify",
       "desc": "Find out what your state pays incarcerated workers and whether its constitution still allows forced labor “as a punishment for crime.” Then tell a state lawmaker what you found.",
       "href": "https://www.aclu.org/publications/captive-labor-exploitation-incarcerated-workers"
+    },
+    {
+      "id": "check-a-list",
+      "title": "Fix a Black History Month list",
+      "xp": 50,
+      "cat": "verify",
+      "desc": "Find a list of Black inventors shared online. Check three entries against a patent record or a reliable biography, and if one overstates the record, share the accurate version.",
+      "href": "https://patents.google.com/"
     }
   ],
   "badges": [
@@ -8367,6 +8375,365 @@
       "reviewed": null
     },
     {
+      "id": "inventors",
+      "title": "Black inventors and scientists: what they made, and what stood in their way",
+      "short": "From Thomas Jennings and Norbert Rillieux to Katherine Johnson, Mark Dean and Kizzmekia Corbett: what Black inventors and scientists actually did, the patent laws and violence that held them back, and the popular claims that go too far.",
+      "status": "draft",
+      "minutes": 10,
+      "intro": "Black Americans invented, discovered and engineered things the whole country still uses, often while the law refused to recognize them as inventors or citizens. This lesson tells what they did, accurately, and why there should have been many more of them. It also checks some popular claims that overstate the record, because the true version is strong enough.",
+      "sections": [
+        {
+          "h": "When the law said an enslaved person could not invent",
+          "label": "documented",
+          "body": "<p>A U.S. patent goes to the “inventor,” and in 1858 the U.S. Attorney General ruled that an enslaved person could not hold one. The case began when Mississippi slaveholder Oscar Stuart tried to patent a cotton scraper invented by a man he enslaved, known only as Ned. The Patent Office refused: Ned could not receive a patent because he was enslaved, and Stuart could not because he was not the inventor.</p><p>Benjamin Montgomery, enslaved on the Mississippi plantation of Joseph Davis, brother of Jefferson Davis, designed a propeller for steamboats in shallow water. Attempts to patent it failed for the same reason. In 1861 the Confederacy wrote a patent law that let slaveholders patent their slaves' inventions. After the war, Montgomery bought the Davis plantations and ran them as one of the largest cotton operations in Mississippi, until the debt and the economy of the 1870s took them back.</p><p>Free Black inventors did receive patents. Thomas Jennings of New York, generally credited as the first Black American to hold a U.S. patent, received one in 1821 for a dry-cleaning process, and used his earnings to buy his family's freedom and to fund the abolition movement. Patent records did not record race, so no one knows how many Black inventors there were. Henry Baker, a Black examiner at the Patent Office, spent years around 1900 writing to patent lawyers to identify them, and found hundreds.</p>",
+          "sources": [
+            "patentracism",
+            "montgomery",
+            "jennings",
+            "baker"
+          ]
+        },
+        {
+          "h": "Machines, chemistry and the factory age",
+          "label": "documented",
+          "body": "<p><b>Norbert Rillieux</b>, born free in New Orleans, patented a multiple-effect evaporator in the 1840s that made sugar refining safer, cheaper and better. The same principle is still used to make sugar, condensed milk and other products.</p><p><b>Elijah McCoy</b>, born in Canada to parents who had escaped slavery, trained as an engineer in Scotland but could find work in Michigan only as a railroad fireman. In 1872 he patented an automatic lubricator that oiled locomotive engines while they ran, and he held more than 50 patents in all.</p><p><b>Lewis Latimer</b>, the son of parents who escaped slavery, taught himself drafting. He drew the patent drawings for Alexander Graham Bell's telephone, patented an improved way to make the carbon filaments in light bulbs in 1882, and worked for Thomas Edison's company as a draftsman, engineer and expert witness.</p><p><b>Granville Woods</b> held about 60 patents, including a system that let moving trains send telegraph messages to stations, and improvements to the electric railway. He won patent disputes against companies with far more money than he had.</p><p><b>Sarah Goode</b>, who owned a furniture store in Chicago, patented a folding cabinet bed in 1885, one of the earliest patents known to have gone to a Black woman. <b>Madam C.J. Walker</b> built a hair care company that made her one of the first self-made women millionaires in America, and trained thousands of Black women as sales agents.</p>",
+          "sources": [
+            "rillieux",
+            "mccoy",
+            "latimer",
+            "woods",
+            "goode",
+            "walker"
+          ]
+        },
+        {
+          "h": "Safety, cold and the road",
+          "label": "documented",
+          "body": "<p><b>Garrett Morgan</b> of Cleveland patented a breathing device, a “safety hood,” in 1914. In 1916, when an explosion trapped workers in a tunnel under Lake Erie, Morgan and his brother went in wearing the hoods and pulled men out. Some buyers canceled orders when they learned the inventor was Black. In 1923 he patented a three-position traffic signal and sold the rights to General Electric.</p><p><b>Frederick McKinley Jones</b>, who left school as a boy and taught himself mechanics, patented a refrigeration unit for trucks in 1940. It made it possible to ship fresh food and medicine over long distances, and the company he co-founded, Thermo King, became a leader in the field. In 1991 he became the first Black American awarded the National Medal of Technology, after his death.</p>",
+          "sources": [
+            "morgan",
+            "jones"
+          ]
+        },
+        {
+          "h": "Scientists and doctors",
+          "label": "documented",
+          "body": "<p><b>Benjamin Banneker</b>, a free Black man in Maryland, built a wooden striking clock, published almanacs from his own astronomical calculations, and in 1791 helped survey the boundaries of the new capital, Washington, D.C. He sent Thomas Jefferson his almanac with a letter challenging Jefferson to square slavery with the Declaration of Independence.</p><p><b>Daniel Hale Williams</b> founded Provident Hospital in Chicago, one of the first interracial hospitals, and in 1893 performed one of the first successful operations on the lining around a living patient's heart.</p><p><b>Alice Ball</b>, a chemist at the College of Hawaii, developed in 1915 the first injectable treatment that worked against Hansen's disease (leprosy). She died in 1916 at 24. Her supervisor, Arthur Dean, published the method without crediting her. A doctor named Harry Hollmann restored her credit in 1922, and the University of Hawaii placed a plaque in her honor in 2000.</p><p><b>Percy Julian</b> synthesized physostigmine, a drug for glaucoma, in 1935, and developed ways to make cortisone and sex hormones cheaply from soybeans. When he bought a home in the white Chicago suburb of Oak Park in 1950, it was firebombed before his family moved in, and attacked again in 1951. He was the first Black chemist elected to the National Academy of Sciences.</p><p><b>Charles Drew</b> developed ways to store blood plasma and ran the Blood for Britain program and the first American Red Cross blood bank in 1941. He resigned when the military insisted that blood from Black donors be kept separate, a rule with no scientific basis.</p><p><b>George Washington Carver</b>, at Tuskegee Institute, taught Southern farmers, many of them Black sharecroppers, to rotate cotton with peanuts, sweet potatoes and soybeans to restore worn-out soil, and published hundreds of uses for those crops.</p>",
+          "sources": [
+            "banneker",
+            "williams",
+            "ball",
+            "julian",
+            "drew2",
+            "carver"
+          ]
+        },
+        {
+          "h": "Space, computers and medicine today",
+          "label": "documented",
+          "body": "<p>At NASA's Langley center in Virginia, Black women mathematicians worked in a segregated unit, West Area Computing. <b>Katherine Johnson</b> calculated the flight paths for Alan Shepard's 1961 flight and checked the computer's numbers for John Glenn's 1962 orbit at his request. <b>Dorothy Vaughan</b> led the unit and taught herself and her staff the FORTRAN programming language. <b>Mary Jackson</b> became NASA's first Black woman engineer. <b>George Carruthers</b> built the ultraviolet camera that astronauts set up on the Moon in 1972. <b>Mae Jemison</b> became the first Black woman in space in 1992.</p><p>In computing, <b>Jerry Lawson</b> led the team that built the Fairchild Channel F (1976), the first home video game system with swappable game cartridges. <b>Mark Dean</b> co-invented the system that let IBM's personal computer connect printers, disk drives and other devices, and holds three of the original nine patents on the IBM PC. <b>Marian Croak</b> led AT&amp;T's work on internet calling (voice over IP), holds more than 200 patents, and was inducted into the National Inventors Hall of Fame in 2022.</p><p>In medicine, ophthalmologist <b>Patricia Bath</b> invented a laser device for removing cataracts and received a patent in 1988, the first Black woman doctor to receive a patent for a medical invention. Immunologist <b>Kizzmekia Corbett</b> was a lead scientist on the National Institutes of Health team that designed the spike protein used in the Moderna COVID-19 vaccine. Engineer <b>Lonnie Johnson</b>, who worked on NASA spacecraft, also invented the Super Soaker water gun.</p>",
+          "sources": [
+            "hiddenfigures",
+            "carruthers",
+            "lawson",
+            "dean",
+            "croak",
+            "bath",
+            "corbett",
+            "ljohnson"
+          ]
+        },
+        {
+          "h": "Why there were not more of them",
+          "label": "documented",
+          "body": "<p>Economist Lisa Cook studied patents by Black inventors from 1870 to 1940. Black patenting rose after the Civil War, then fell as lynchings, race riots and segregation laws spread, with a sharp drop after the 1921 Tulsa massacre destroyed one of the wealthiest Black business districts in the country. Inventing takes money, safety and the expectation that you will be allowed to keep what you make. Violence took all three.</p><p>The pattern continues in a different form. A 2019 study by Alex Bell, Raj Chetty and colleagues followed more than a million inventors and found that white children were about three times as likely as Black children to grow up to hold a patent, and children from the richest 1% of families about ten times as likely as children from the bottom half. Math scores in third grade explained only part of the gap. Children who grew up around inventors, in their families or neighborhoods, were much more likely to become inventors themselves. The researchers called the missing ones “lost Einsteins.”</p><p>In 2021, Pew Research Center found that Black workers held 9% of science, technology, engineering and math jobs, compared with 11% of all jobs, and only 5% of engineering and architecture jobs, with no change since 2016. In 2025, Howard University became the only historically Black university in the top research classification (R1).</p><p>Science was also done <em>to</em> Black Americans, as the lesson on science as a weapon shows: the Tuskegee syphilis study, and the cells taken from Henrietta Lacks without her knowledge that became one of the most important tools in medical research.</p>",
+          "sources": [
+            "cook",
+            "lostein",
+            "pew",
+            "howard"
+          ]
+        },
+        {
+          "h": "Popular claims that go too far",
+          "label": "belief",
+          "body": "<p>Lists of Black inventors circulate widely online, especially each February. Many are accurate. Some turn an improvement into an invention, or credit a person with something they did not do. These mistakes hand skeptics an easy way to dismiss the whole record.</p><ul><li><b>“Garrett Morgan invented the traffic light.”</b> Traffic signals existed before him, starting with a gas-lit signal in London in 1868 and electric signals in American cities by 1914. Morgan patented an improved three-position signal in 1923. Accurate version: he patented an important early traffic signal and a breathing hood that saved lives.</li><li><b>“George Washington Carver invented peanut butter.”</b> He did not. Forms of peanut butter were patented by others in the 1880s and 1890s, and Carver held only three patents, for cosmetics and for paints and stains. Accurate version: he changed Southern farming and published hundreds of uses for peanuts and other crops.</li><li><b>“Charles Drew bled to death after a whites-only hospital refused him.”</b> After a car crash in North Carolina in 1950, Drew was treated in the emergency room of Alamance General Hospital, which segregated its wards but treated Black patients. His injuries were fatal. The story spread because other Black Americans did die after being refused care, and historian Spencie Love traced how the two stories merged.</li><li><b>“Lewis Latimer invented the light bulb.”</b> Edison, Joseph Swan and others built working bulbs. Latimer patented a better way to make the carbon filaments, and drafted and testified for Edison's company.</li><li><b>Many “firsts” are uncertain.</b> Because patents did not record race, claims like “the first Black woman to receive a patent” are best stated as “one of the first known.”</li></ul><p>The opposite myth, that Black people invented little or nothing, is false: the record in this lesson is documented in patent files, scientific journals and federal honors.</p>",
+          "sources": [
+            "morgan",
+            "trafficsignal",
+            "carverpatents",
+            "drewmyth",
+            "latimer"
+          ]
+        },
+        {
+          "h": "What helps",
+          "label": "plan",
+          "body": "<p>The “lost Einsteins” research points to exposure as a key lever: children who meet inventors and scientists are more likely to become them. Volunteer as a mentor or speaker if you work in a technical field, and support science programs at schools that serve Black students. Funding research at historically Black colleges and universities, which produce a large share of Black scientists and engineers, widens the pipeline. The U.S. Patent and Trademark Office runs a free pro bono program that matches inventors who cannot afford a patent lawyer with volunteer attorneys. And when you share a list of inventors, check it: the quest for this lesson asks you to.</p>",
+          "sources": [
+            "lostein",
+            "probono",
+            "howard"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1791,
+          "t": "Benjamin Banneker helps survey Washington, D.C., and writes to Jefferson",
+          "label": "documented"
+        },
+        {
+          "y": 1821,
+          "t": "Thomas Jennings receives a patent for dry cleaning",
+          "label": "documented"
+        },
+        {
+          "y": 1858,
+          "t": "Attorney General rules enslaved inventors cannot hold patents",
+          "label": "documented"
+        },
+        {
+          "y": 1872,
+          "t": "Elijah McCoy patents his automatic lubricator",
+          "label": "documented"
+        },
+        {
+          "y": 1915,
+          "t": "Alice Ball develops the first effective injectable treatment for leprosy",
+          "label": "documented"
+        },
+        {
+          "y": 1916,
+          "t": "Garrett Morgan's safety hood saves workers in a Lake Erie tunnel",
+          "label": "documented"
+        },
+        {
+          "y": 1921,
+          "t": "Black patenting falls after the Tulsa massacre (Cook, 2014)",
+          "label": "documented"
+        },
+        {
+          "y": 1941,
+          "t": "Charles Drew directs the first American Red Cross blood bank",
+          "label": "documented"
+        },
+        {
+          "y": 1950,
+          "t": "Percy Julian's new home in Oak Park is firebombed",
+          "label": "documented"
+        },
+        {
+          "y": 1962,
+          "t": "Katherine Johnson checks the numbers for John Glenn's orbit",
+          "label": "documented"
+        },
+        {
+          "y": 1988,
+          "t": "Patricia Bath patents her laser cataract device",
+          "label": "documented"
+        },
+        {
+          "y": 2019,
+          "t": "“Lost Einsteins” study: exposure shapes who becomes an inventor",
+          "label": "documented"
+        },
+        {
+          "y": 2020,
+          "t": "Kizzmekia Corbett's team designs the spike protein in the Moderna vaccine",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why could Ned, the enslaved man who invented a cotton scraper, not receive a patent?",
+          "options": [
+            "His design was copied",
+            "The government ruled in 1858 that an enslaved person could not hold a patent",
+            "He never applied",
+            "Cotton tools could not be patented"
+          ],
+          "a": 1,
+          "why": "And his enslaver could not patent it either, because he was not the inventor."
+        },
+        {
+          "q": "What did Lisa Cook find about Black patents from 1870 to 1940?",
+          "options": [
+            "They rose steadily",
+            "They fell as lynchings, riots and segregation laws spread",
+            "There were none",
+            "They matched white patent rates"
+          ],
+          "a": 1,
+          "why": "With a sharp drop after the 1921 Tulsa massacre."
+        },
+        {
+          "q": "Which statement about George Washington Carver is accurate?",
+          "options": [
+            "He invented peanut butter",
+            "He held hundreds of patents",
+            "He taught farmers crop rotation and published hundreds of uses for peanuts and other crops",
+            "He invented the cotton gin"
+          ],
+          "a": 2,
+          "why": "He held only three patents, none for peanut butter."
+        },
+        {
+          "q": "What did the “lost Einsteins” study find matters for who becomes an inventor?",
+          "options": [
+            "Only test scores",
+            "Growing up around inventors",
+            "Birth order",
+            "Nothing measurable"
+          ],
+          "a": 1,
+          "why": "Children exposed to inventors in their families or neighborhoods were much more likely to invent."
+        }
+      ],
+      "quest": "check-a-list",
+      "map": [],
+      "sourcesList": {
+        "patentracism": {
+          "t": "Patent racism (Oscar Stuart and Ned; 1858 Attorney General opinion; Confederate patent law)",
+          "url": "https://en.wikipedia.org/wiki/Patent_racism"
+        },
+        "montgomery": {
+          "t": "Benjamin Montgomery",
+          "url": "https://en.wikipedia.org/wiki/Ben_Montgomery"
+        },
+        "jennings": {
+          "t": "Thomas L. Jennings",
+          "url": "https://en.wikipedia.org/wiki/Thomas_L._Jennings"
+        },
+        "baker": {
+          "t": "Henry E. Baker, The Colored Inventor (1913)",
+          "url": "https://en.wikipedia.org/wiki/Henry_E._Baker"
+        },
+        "rillieux": {
+          "t": "Norbert Rillieux",
+          "url": "https://en.wikipedia.org/wiki/Norbert_Rillieux"
+        },
+        "mccoy": {
+          "t": "Elijah McCoy",
+          "url": "https://en.wikipedia.org/wiki/Elijah_McCoy"
+        },
+        "latimer": {
+          "t": "Lewis Howard Latimer",
+          "url": "https://en.wikipedia.org/wiki/Lewis_Howard_Latimer"
+        },
+        "woods": {
+          "t": "Granville Woods",
+          "url": "https://en.wikipedia.org/wiki/Granville_Woods"
+        },
+        "goode": {
+          "t": "Sarah E. Goode",
+          "url": "https://en.wikipedia.org/wiki/Sarah_E._Goode"
+        },
+        "walker": {
+          "t": "Madam C. J. Walker",
+          "url": "https://en.wikipedia.org/wiki/Madam_C._J._Walker"
+        },
+        "morgan": {
+          "t": "U.S. Patent and Trademark Office, Garrett Morgan: courage and caution",
+          "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/courage-and-caution"
+        },
+        "jones": {
+          "t": "Frederick McKinley Jones",
+          "url": "https://en.wikipedia.org/wiki/Frederick_McKinley_Jones"
+        },
+        "banneker": {
+          "t": "Benjamin Banneker",
+          "url": "https://en.wikipedia.org/wiki/Benjamin_Banneker"
+        },
+        "williams": {
+          "t": "Daniel Hale Williams",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Hale_Williams"
+        },
+        "ball": {
+          "t": "National Geographic, How Alice Ball found a treatment for leprosy",
+          "url": "https://www.nationalgeographic.com/science/article/alice-ball-leprosy-hansens-disease-hawaii-womens-history-science"
+        },
+        "julian": {
+          "t": "Percy Lavon Julian",
+          "url": "https://en.wikipedia.org/wiki/Percy_Lavon_Julian"
+        },
+        "drew2": {
+          "t": "National Library of Medicine, The Charles R. Drew Papers",
+          "url": "https://profiles.nlm.nih.gov/spotlight/bg/feature/my-chief-interest-was-and-is-surgery-howard-university-1941-1950"
+        },
+        "carver": {
+          "t": "George Washington Carver",
+          "url": "https://en.wikipedia.org/wiki/George_Washington_Carver"
+        },
+        "hiddenfigures": {
+          "t": "NASA, Katherine Johnson biography",
+          "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/"
+        },
+        "carruthers": {
+          "t": "George Robert Carruthers",
+          "url": "https://en.wikipedia.org/wiki/George_Robert_Carruthers"
+        },
+        "lawson": {
+          "t": "Jerry Lawson (engineer)",
+          "url": "https://en.wikipedia.org/wiki/Jerry_Lawson_(engineer)"
+        },
+        "dean": {
+          "t": "Mark Dean (computer scientist)",
+          "url": "https://en.wikipedia.org/wiki/Mark_Dean_(computer_scientist)"
+        },
+        "croak": {
+          "t": "National Inventors Hall of Fame, Marian Croak",
+          "url": "https://www.invent.org/inductees/marian-croak"
+        },
+        "bath": {
+          "t": "Patricia Bath",
+          "url": "https://en.wikipedia.org/wiki/Patricia_Bath"
+        },
+        "corbett": {
+          "t": "Kizzmekia Corbett",
+          "url": "https://en.wikipedia.org/wiki/Kizzmekia_Corbett"
+        },
+        "ljohnson": {
+          "t": "Lonnie Johnson (inventor)",
+          "url": "https://en.wikipedia.org/wiki/Lonnie_Johnson_(inventor)"
+        },
+        "cook": {
+          "t": "Lisa D. Cook, “Violence and economic activity: evidence from African American patents, 1870–1940,” Journal of Economic Growth (2014)",
+          "url": "https://link.springer.com/article/10.1007/s10887-014-9102-z"
+        },
+        "lostein": {
+          "t": "Bell, Chetty, Jaravel, Petkova and Van Reenen, “Who Becomes an Inventor in America?” Quarterly Journal of Economics (2019)",
+          "url": "https://academic.oup.com/qje/article/134/2/647/5218522"
+        },
+        "pew": {
+          "t": "Pew Research Center, STEM Jobs See Uneven Progress in Increasing Gender, Racial and Ethnic Diversity (April 1, 2021)",
+          "url": "https://www.pewresearch.org/social-trends/2021/04/01/stem-jobs-see-uneven-progress-in-increasing-gender-racial-and-ethnic-diversity/"
+        },
+        "howard": {
+          "t": "Howard University, Research One Carnegie classification (February 2025)",
+          "url": "https://thedig.howard.edu/all-stories/howard-university-receives-research-one-carnegie-classification-indicating-highest-level-research"
+        },
+        "trafficsignal": {
+          "t": "U.S. Department of Transportation, Safer stop and go: Garrett Morgan's traffic signal legacy",
+          "url": "https://highways.dot.gov/highway-history/general-highway-history/safer-stop-and-go-garrett-morgans-traffic-signal-legacy"
+        },
+        "carverpatents": {
+          "t": "National Archives, George Washington Carver's patents",
+          "url": "https://www.archives.gov/college-park/highlights/carver-patents"
+        },
+        "drewmyth": {
+          "t": "Spencie Love, One Blood: The Death and Resurrection of Charles R. Drew (1996); Library of Congress, Dr. Charles R. Drew: blood bank pioneer",
+          "url": "https://blogs.loc.gov/headlinesandheroes/2021/02/dr-charles-r-drew-blood-bank-pioneer/"
+        },
+        "probono": {
+          "t": "U.S. Patent and Trademark Office, Patent Pro Bono Program",
+          "url": "https://www.uspto.gov/patents/basics/using-legal-services/pro-bono/patent-pro-bono-program"
+        }
+      },
+      "num": 37,
+      "reviewed": null
+    },
+    {
       "id": "lgbtq",
       "title": "Black LGBTQ history",
       "short": "Bayard Rustin, who organized the March on Washington, the Harlem Renaissance, Stonewall, James Baldwin, Audre Lorde and Pauli Murray, and the violence facing Black trans women today.",
@@ -8516,7 +8883,7 @@
           "url": "https://www.hrc.org/"
         }
       },
-      "num": 37,
+      "num": 38,
       "reviewed": null
     },
     {
@@ -8693,7 +9060,7 @@
           "t": "Glenn C. Loury, The Anatomy of Racial Inequality (2002)"
         }
       },
-      "num": 38,
+      "num": 39,
       "reviewed": null
     },
     {
@@ -8890,7 +9257,7 @@
           "url": "data.html#calls"
         }
       },
-      "num": 39,
+      "num": 40,
       "reviewed": null
     },
     {
@@ -9095,7 +9462,7 @@
           "url": "https://en.wikipedia.org/wiki/CROWN_Act"
         }
       },
-      "num": 40,
+      "num": 41,
       "reviewed": null
     },
     {
@@ -9137,7 +9504,7 @@
         {
           "h": "Achievement against every barrier",
           "label": "documented",
-          "body": "<p>In 1858 the U.S. Attorney General ruled that enslaved inventors could not hold patents. Free Black inventors patented anyway. Economist Lisa Cook (now a Federal Reserve governor) showed in 2014 that Black patenting rose after the Civil War and then fell sharply as lynchings, riots and segregation laws spread, with a steep drop after the Tulsa massacre. The innovation was there. Violence suppressed it.</p><p>A few of the people who succeeded anyway: Garrett Morgan (an improved traffic signal and a safety hood), Madam C.J. Walker (one of the first American women to become a self-made millionaire), Dr. Charles Drew (large-scale blood banks), and Katherine Johnson (orbital calculations for NASA).</p>",
+          "body": "<p>In 1858 the U.S. Attorney General ruled that enslaved inventors could not hold patents. Free Black inventors patented anyway. Economist Lisa Cook (now a Federal Reserve governor) showed in 2014 that Black patenting rose after the Civil War and then fell sharply as lynchings, riots and segregation laws spread, with a steep drop after the Tulsa massacre. The innovation was there. Violence suppressed it.</p><p>A few of the people who succeeded anyway: Garrett Morgan (an improved traffic signal and a safety hood), Madam C.J. Walker (one of the first American women to become a self-made millionaire), Dr. Charles Drew (large-scale blood banks), and Katherine Johnson (orbital calculations for NASA). The lesson on <a href=\"module.html?m=inventors\">Black inventors and scientists</a> tells many more of these stories.</p>",
           "sources": [
             "cook",
             "morgan",
@@ -9296,7 +9663,7 @@
           "t": "National Assessment of Educational Progress, Long-Term Trend results"
         }
       },
-      "num": 41,
+      "num": 42,
       "reviewed": null
     },
     {
@@ -9509,7 +9876,7 @@
           "t": "CARICOM Reparations Commission, Ten Point Plan (2013)"
         }
       },
-      "num": 42,
+      "num": 43,
       "reviewed": null
     },
     {
@@ -9696,7 +10063,7 @@
           "url": "https://www.un.org/en/observances/decade-people-african-descent"
         }
       },
-      "num": 43,
+      "num": 44,
       "reviewed": null
     },
     {
@@ -9951,7 +10318,7 @@
           "url": "https://en.wikipedia.org/wiki/2018_Florida_Amendment_4"
         }
       },
-      "num": 44,
+      "num": 45,
       "reviewed": null
     },
     {
@@ -10076,7 +10443,7 @@
           "url": "history.html"
         }
       },
-      "num": 45,
+      "num": 46,
       "reviewed": null
     },
     {
@@ -10260,12 +10627,12 @@
           "t": "Ta-Nehisi Coates, “The Case for Reparations,” The Atlantic (2014)"
         }
       },
-      "num": 46,
+      "num": 47,
       "reviewed": null
     },
     {
       "id": "path-forward",
-      "num": 47,
+      "num": 48,
       "title": "The path forward",
       "short": "What has actually worked, and where you fit in.",
       "status": "draft",
@@ -10546,6 +10913,7 @@
         "reconstruction",
         "prison-labor",
         "black-towns",
+        "inventors",
         "destroyed",
         "wealth",
         "movements",
@@ -10563,6 +10931,7 @@
         "reconstruction",
         "schools",
         "women",
+        "inventors",
         "movements"
       ],
       "icon": "🍎"
@@ -11012,6 +11381,108 @@
         {
           "t": "Louisiana fiscal note (2026)",
           "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1453840"
+        }
+      ]
+    },
+    {
+      "id": "montgomery-dates",
+      "module": "inventors",
+      "claim": "Attempts to patent Benjamin Montgomery's propeller failed because he was enslaved; the 1861 Confederate patent law let slaveholders patent their slaves' inventions.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Sources disagree on the year(s) of the Montgomery applications (1857 vs 1864) and whether the Confederate provision was ever used; the lesson avoids dates. Confirm against Patent Office records or Portia James, The Real McCoy (1989).",
+      "sources": [
+        {
+          "t": "Wikipedia, Ben Montgomery",
+          "url": "https://en.wikipedia.org/wiki/Ben_Montgomery"
+        },
+        {
+          "t": "HistoryNet, Whose patent is it?",
+          "url": "https://historynet.com/whose-patent-is-it-american-patent-law-denies-slave-creativity/"
+        }
+      ]
+    },
+    {
+      "id": "carver-patents",
+      "module": "inventors",
+      "claim": "George Washington Carver held three patents, none for peanut butter.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": null,
+      "note": "National Archives lists the three patents (a cosmetic and paints/stains).",
+      "sources": [
+        {
+          "t": "National Archives",
+          "url": "https://www.archives.gov/college-park/highlights/carver-patents"
+        }
+      ]
+    },
+    {
+      "id": "drew-death",
+      "module": "inventors",
+      "claim": "Charles Drew was treated at Alamance General Hospital after his 1950 crash; he was not refused care.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": null,
+      "note": "Spencie Love, One Blood (1996); National Library of Medicine biography.",
+      "sources": [
+        {
+          "t": "Library of Congress",
+          "url": "https://blogs.loc.gov/headlinesandheroes/2021/02/dr-charles-r-drew-blood-bank-pioneer/"
+        },
+        {
+          "t": "National Library of Medicine",
+          "url": "https://profiles.nlm.nih.gov/spotlight/bg/feature/my-chief-interest-was-and-is-surgery-howard-university-1941-1950"
+        }
+      ]
+    },
+    {
+      "id": "lost-einsteins",
+      "module": "inventors",
+      "claim": "White children are about three times as likely as Black children to become inventors; top-1% children about ten times as likely as bottom-half children.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": null,
+      "note": "Bell et al., QJE 2019.",
+      "sources": [
+        {
+          "t": "Quarterly Journal of Economics",
+          "url": "https://academic.oup.com/qje/article/134/2/647/5218522"
+        }
+      ]
+    },
+    {
+      "id": "pew-stem",
+      "module": "inventors",
+      "claim": "Black workers are 9% of the STEM workforce versus 11% of all employed, 5% in engineering and architecture.",
+      "status": "verified",
+      "checked": "2026-12-06",
+      "recheck": "2027-06-01",
+      "note": "Pew, April 2021 (2017-19 ACS). Recheck for a newer release.",
+      "sources": [
+        {
+          "t": "Pew Research Center",
+          "url": "https://www.pewresearch.org/social-trends/2021/04/01/stem-jobs-see-uneven-progress-in-increasing-gender-racial-and-ethnic-diversity/"
+        }
+      ]
+    },
+    {
+      "id": "jennings-goode-firsts",
+      "module": "inventors",
+      "claim": "Thomas Jennings (1821) is generally credited as the first Black patent holder; Sarah Goode (1885) is one of the earliest known Black women patentees.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Race was not recorded on patents; Judy W. Reed (1884) may predate Goode. Wording already hedged.",
+      "sources": [
+        {
+          "t": "Wikipedia, Thomas L. Jennings",
+          "url": "https://en.wikipedia.org/wiki/Thomas_L._Jennings"
+        },
+        {
+          "t": "Wikipedia, Sarah E. Goode",
+          "url": "https://en.wikipedia.org/wiki/Sarah_E._Goode"
         }
       ]
     }

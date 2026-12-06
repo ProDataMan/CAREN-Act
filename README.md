@@ -46,6 +46,7 @@ The site runs at **https://prodataman.github.io/CAREN-Act/website/** (GitHub Pag
   - **Lessons:** each has a `reviewed` field (`{"date", "by"}`, null until a historian reviews it). Lesson pages show the review status and a "Fact-checked <date>" link.
   - **`factChecks` in `learn.json`:** time-sensitive claims with a status (open, verified or corrected), date checked, note, sources and recheck date.
   - **CI** requires checked items to have a date and a source.
+  - **2026-12-06:** a new lesson, [Black inventors and scientists](https://prodataman.github.io/CAREN-Act/website/module.html?m=inventors): what they made (from Thomas Jennings and Norbert Rillieux to Katherine Johnson, Mark Dean and Kizzmekia Corbett), the patent law and violence that held them back, and popular claims that go too far (Morgan and the traffic light, Carver and peanut butter, Drew's death). 6 new fact checks.
   - **2026-11-29 (later):** a new lesson on prison labor and private prisons, the Lloyd/Legleitner case (26 years versus about 2) in the Courts lesson, and a correction of the claim that Georgia made homelessness a felony. 7 new fact checks.
   - **2026-11-29:** the Courts lesson was expanded with the sentencing-disparity research (equal criminal history comparisons, judge-level studies, Florida's "Bias on the Bench"), and 4 claims were verified.
   - **First pass (2026-11-23):** verified the Massey verdict, the Greenwood Trust, the Los Angeles stops ruling (Noem v. Vasquez Perdomo), the revocation of EO 14074 and the ProPublica citizen detentions. Corrected the tribe count to 575 (Lumbee, December 2025). 7 items are open.
@@ -132,7 +133,7 @@ The site uses a **hub and spoke** model: English is the hub, and each other lang
 | Google sign-in | ✅ Switched on (Nov 9). Test it on the admin page and the Learn page |
 | Facebook sign-in | ⬜ Not started (see [Step C](#c-facebook-sign-in-optional)) |
 | Weekly data refresh | ✅ Runs Mondays 09:17 UTC. Tested by hand on Nov 9. It now also redeploys the Azure copy |
-| Learn section | ✅ Live: 47 modules, all written and narrated (English, two voices), each with a teach-in kit. 8 learning paths. 43 quests in 6 categories, plus a reading list of 18 books. ⚠️ Not yet reviewed by a historian | Progress saves by device ID; sign-in adds a profile and badge card. ⚠️ No historian has reviewed the modules yet |
+| Learn section | ✅ Live: 48 modules, all written and narrated (English, two voices), each with a teach-in kit. 8 learning paths. 44 quests in 6 categories, plus a reading list of 18 books. ⚠️ Not yet reviewed by a historian | Progress saves by device ID; sign-in adds a profile and badge card. ⚠️ No historian has reviewed the modules yet |
 | GitHub issues | None yet: no comments, old-law reports, volunteers or cases filed |
 | Outreach to JULIAN and LDF | ⬜ Letters drafted, not yet sent |
 
@@ -343,7 +344,7 @@ The [volunteer page](https://prodataman.github.io/CAREN-Act/website/volunteer.ht
 - **Quests:** 42, in six categories: Learn and share, Advocate, Research and verify, Show up for your community, Give your professional skills (pro bono), and Build wealth back home (banking, mentoring, hiring, investing and board seats, beyond donating).
 - **Teach-in kits:** `teach.html` lists them, and `teach.html?m=<id>&view=guide|slides|handout` builds each one from `learn.json`. Slides use the arrow keys, F for full screen and A to reveal quiz answers. Discussion questions come from the module's optional `discuss` list plus generic prompts.
 - **Fourth label:** `plan` ("Our recommendation") marks campaign advice, as opposed to historical claims.
-- **Narration (all 47 English lessons; Spanish for the 10 fully translated lessons):** a **Listen** bar on every lesson page.
+- **Narration (all 48 English lessons; Spanish for the 10 fully translated lessons):** a **Listen** bar on every lesson page.
   - **Highlighting:** each word is highlighted as it is read, with its sentence shaded.
   - **Controls:** play, seek, speed, and a choice of a **female or male voice**, which is remembered.
   - **Clicking a sentence** during playback jumps there. Hearing a lesson to the end counts as reading it.
