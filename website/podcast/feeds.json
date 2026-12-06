@@ -26,5 +26,21 @@
   "file": "podcast/es-male.xml",
   "title": "Cómo llegamos aquí: lecciones sobre el racismo sistémico (voz masculina)",
   "episodes": 10
+ },
+ {
+  "lang": "en",
+  "voice": "female",
+  "file": "podcast/en-intros-female.xml",
+  "title": "Federal CAREN Act: Start Here (female voice)",
+  "episodes": 73,
+  "kind": "intros"
+ },
+ {
+  "lang": "en",
+  "voice": "male",
+  "file": "podcast/en-intros-male.xml",
+  "title": "Federal CAREN Act: Start Here (male voice)",
+  "episodes": 73,
+  "kind": "intros"
  }
 ]

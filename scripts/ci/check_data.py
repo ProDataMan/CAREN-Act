@@ -123,6 +123,17 @@ for name, obj in (('flashcards.json', _full), ('flashcards_featured.json', _feat
     fp = _fc.ROOT / 'data' / name
     if not fp.exists() or fp.read_text(encoding='utf-8') != _fc.dump(obj): err('data/%s is out of date (run python3 scripts/build_flashcards.py)' % name)
 
+# Spoken intros: every lesson, path and page needs one whose recorded text matches the current script.
+import intros as _in
+_want = _in.scripts()
+_ip = _in.OUT
+_have = json.loads(_ip.read_text(encoding='utf-8'))['items'] if _ip.exists() else {}
+for k, v in _want.items():
+    h = _have.get(k)
+    if not h: err('intro %s: not recorded (run scripts/intros.py)' % k)
+    elif h.get('sha') != v['sha']: err('intro %s: script changed since it was recorded (run scripts/intros.py)' % k)
+    elif not all(str(h.get(x, '')).startswith('https://') for x in ('female', 'male')): err('intro %s: missing a voice (run scripts/intros.py)' % k)
+
 for w in warnings: print('warning:', w)
 for e in errors: print('ERROR:', e)
 print('%d errors, %d warnings' % (len(errors), len(warnings)))

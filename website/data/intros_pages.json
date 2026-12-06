@@ -1,0 +1,90 @@
+{
+ "note": "Spoken introductions to each part of the site (about a minute each). Lesson and path intros are written automatically from learn.json by scripts/intros.py. Edit the text here, then run scripts/intros.py to re-record.",
+ "pages": [
+  {
+   "page": "index.html",
+   "title": "The map",
+   "text": "Welcome to the Federal CAREN Act campaign. We are working to make it illegal, nationwide, to call the police on someone in order to discriminate against them, the way San Francisco did in 2020. This page is the map. Every county is shaded by a priority score that combines its history of lynching, police killings and hate crimes, and how many people of color live there, to show where discriminatory police calls are likely to cause the most harm. Use the layers to turn on lynchings, destroyed communities, redlining, old segregation laws, prison sites and more, and click any place to see its sources. Then use the contact box to reach your representatives. Every claim on this site is sourced and labeled documented, debated, or belief or myth."
+  },
+  {
+   "page": "county.html",
+   "title": "Your county",
+   "text": "This is your county's page. Pick a county to see its history of racial violence and policing from public records: lynchings by name, communities that were burned or taken, redlining, racial covenants, old segregation laws still in the code, and what the local data shows today. Every fact links to its source. When you have read it, share the page with people who live there, and use the buttons at the bottom to ask your lawmakers to act. Local history is the most persuasive argument a lawmaker can hear."
+  },
+  {
+   "page": "bill.html",
+   "title": "The draft bill",
+   "text": "This is the draft Federal CAREN Act, written in plain language and open to public comment. It would let anyone sue a person who calls the police on them in order to discriminate, for at least one thousand dollars in damages, while protecting everyone who calls nine one one in good faith. Click any paragraph to comment or suggest new wording. An editor reviews each comment before it is published, and accepted changes earn a gold star. The bill is meant to be improved by the people it protects, so please tell us what is missing."
+  },
+  {
+   "page": "deaths.html",
+   "title": "Contested deaths",
+   "text": "This page tracks deaths of Black Americans found hanged, often from trees, that were ruled suicides while their families say the investigations were incomplete. Each case lists what officials concluded, what the family disputes, and the reporting behind it. Beside the cases is national death data by race and state, so you can see the larger pattern. We do not claim to know what happened in any one case. We ask for complete, transparent investigations, and you can help by reporting a case or checking our sources."
+  },
+  {
+   "page": "laws.html",
+   "title": "Old laws tracker",
+   "text": "Courts can no longer enforce segregation and sundown laws, but some of their words are still printed in city codes, county codes and state constitutions. This tracker follows that language, place by place, and shows the ones already repealed. Repealing it is a public statement that it was wrong, and it is one of the easiest wins a local group can have. Find a law near you, confirm it is still on the books, and use the template to ask your council to remove it."
+  },
+  {
+   "page": "history.html",
+   "title": "Where the CAREN Act came from",
+   "text": "This page tells how the San Francisco CAREN Act came about. After a series of videos showed people calling the police on Black neighbors for barbecuing, waiting in a coffee shop, selling water and birdwatching, Supervisor Shamann Walton introduced an ordinance, and the Board of Supervisors passed it unanimously in 2020. You'll find the incidents, the legislative timeline, what the law actually says, the similar laws passed in Oregon, New York and California, and why we think the whole country needs a federal version."
+  },
+  {
+   "page": "learn.html",
+   "title": "Learn",
+   "text": "Welcome to Learn. These short lessons trace how systemic racism was built in America, using laws, court records and data, from the first slave laws to the weaponized nine one one call, and what has worked to undo it. Start with the three things everyone should know, or choose a learning path, such as Black history from start to now, or lessons for skeptics. Every lesson can be read or heard, has a short quiz, a quest you can do, and a teach-in kit. Claims are labeled documented, debated, or belief or myth, so you always know how solid the ground is."
+  },
+  {
+   "page": "flashcards.html",
+   "title": "Flash cards",
+   "text": "These are Black history flash cards. The featured deck covers inventors and scientists, people, history, research, and popular claims that turn out to be myths. Other decks hold every date and quiz question from the lessons. Read the question, try to answer, then flip the card. Mark the ones you knew, and the deck will help you focus on the rest. Every card links to the lesson it comes from, with the full sources. Share a card with someone who needs to hear it."
+  },
+  {
+   "page": "stories.html",
+   "title": "Stories",
+   "text": "Statistics persuade some people. Stories reach everyone else. This page collects first-person accounts from people who lived through segregation, the Great Migration, urban renewal, deportation raids, or a police call made out of prejudice. Many of them are still alive, and their memories are evidence. You can share your own story here, or use the guide to record an elder in your family before those memories are lost. You decide how your story is credited and shared."
+  },
+  {
+   "page": "data.html",
+   "title": "Data",
+   "text": "This page shows the data behind the map and the methods we used. You'll find every dataset, how the priority score is calculated, what suspicious person nine one one calls actually lead to in cities that publish their records, and the national survey of police contact by race. We also list data we would like to add. If you work with data, check our methods and tell us where they can be better."
+  },
+  {
+   "page": "volunteer.html",
+   "title": "Volunteer",
+   "text": "We need people in every state who can check facts against primary sources: confirming that an old law is still in the current code, checking the reporting behind a contested death, or delivering a repeal request to their own city council. Nothing is published until it has been checked. Sign up here, choose a role that fits your time and skills, and see which states still need someone. We'll tell you exactly what to do next."
+  },
+  {
+   "page": "act.html",
+   "title": "Take action",
+   "text": "This page shows how to make a difference in about ten minutes. The people who decide whether discriminatory police calls stay legal are your members of Congress, your state lawmakers and your city council. Here you can find and contact all of them with a ready-made script, share your county's numbers, make sure you are registered to vote, learn your rights if the police are called on you, and join the campaign in your state."
+  },
+  {
+   "page": "toolkit.html",
+   "title": "Local toolkit",
+   "text": "San Francisco passed its CAREN Act in about three months, because one supervisor introduced it and residents showed up. This toolkit helps you do the same where you live. It has an eight step plan, a council resolution, a model local ordinance, a two minute public comment, a public records request for your city's nine one one data, tips for meeting a lawmaker, a coalition letter, and a letter to the editor. Copy them, change them, and use them."
+  },
+  {
+   "page": "press.html",
+   "title": "Press kit",
+   "text": "This is the press kit, for reporters, editors and partner organizations. It has a fact sheet with sources, a press release template you can adapt for a local event or vote, story ideas, including the history of your county and laws still on the books, and logos you are free to use. Reporters can reach the campaign through the private press form on this page."
+  },
+  {
+   "page": "search.html",
+   "title": "Search",
+   "text": "Search the whole site from here: lessons, places on the map, counties, old laws, contested deaths, stories and the draft bill. Type a name, a place, a law or a topic, and the results link straight to the right section."
+  },
+  {
+   "page": "review.html",
+   "title": "Review and fact checks",
+   "text": "These lessons are only as trustworthy as their sources. This page shows which lessons an expert has reviewed, and which time-sensitive facts are waiting to be checked or rechecked. If you are a historian, a lawyer, or just careful, pick an open item, check it against the source, and tell us what you find."
+  },
+  {
+   "page": "teach.html",
+   "title": "Teach-in kits",
+   "text": "Teach any lesson to a class, church, club, union, book group or chapter. Each kit has slides to present, a one-page handout to print, and a facilitator guide with a sixty minute agenda and questions for discussion. Everything is free to use and share."
+  }
+ ]
+}

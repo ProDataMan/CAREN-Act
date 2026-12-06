@@ -71,6 +71,41 @@ def main():
             (out / name).write_text(xml, encoding='utf-8')
             feeds.append({'lang': lang, 'voice': voice, 'file': 'podcast/' + name, 'title': feed_title, 'episodes': len(items)})
             print(name, len(items), 'episodes')
+    # Introductions feed: a one-minute spoken intro to every page, learning path and lesson (scripts/intros.py).
+    ip = ROOT / 'audio' / 'en' / 'intros.json'
+    if ip.exists():
+        it = json.loads(ip.read_text(encoding='utf-8'))
+        order = {'page': 0, 'path': 1, 'lesson': 2}
+        keys = sorted(it['items'], key=lambda k: (order.get(it['items'][k]['kind'], 9), list(it['items']).index(k)))
+        desc = 'One-minute introductions to every part of the Federal CAREN Act site: the map, the draft bill, the tools, each learning path and each lesson. Start here, then follow the links to the full lessons.'
+        for voice, vl in (('female', 'female voice'), ('male', 'male voice')):
+            items = []
+            base = datetime(2026, 12, 1, 12, tzinfo=timezone.utc)
+            for n, k in enumerate(keys, 1):
+                x = it['items'][k]
+                if not x.get(voice):
+                    continue
+                link = SITE + x['href']; d = int(x['duration'][voice])
+                items.append('<item><title>%s</title><description>%s</description><link>%s</link><guid isPermaLink="false">caren-intro-%s-%s-%s</guid>'
+                             '<pubDate>%s</pubDate><enclosure url="%s" length="%d" type="audio/mpeg"/><itunes:duration>%d:%02d</itunes:duration>'
+                             '<itunes:episode>%d</itunes:episode><itunes:explicit>false</itunes:explicit></item>' % (
+                                 esc('Intro: ' + x['title']), esc(x['text'] + ' ' + link), esc(link), voice, k.replace(':', '-'), x['sha'],
+                                 email.utils.format_datetime(datetime.fromtimestamp(base.timestamp() + n * 3600, timezone.utc)),
+                                 esc(x[voice]), x['bytes'][voice], d // 60, d % 60, n))
+            if not items:
+                continue
+            name = 'en-intros-%s.xml' % voice
+            title = 'Federal CAREN Act: Start Here (%s)' % vl
+            xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+                   '<title>%s</title><link>%s</link><language>en</language><description>%s</description>'
+                   '<atom:link href="%s" rel="self" type="application/rss+xml"/><itunes:author>%s</itunes:author><itunes:summary>%s</itunes:summary>'
+                   '<itunes:image href="%s"/><image><url>%s</url><title>%s</title><link>%s</link></image>'
+                   '<itunes:category text="History"/><itunes:category text="Education"/><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type>'
+                   '%s</channel></rss>\n') % (esc(title), esc(SITE), esc(desc), esc(SITE + 'podcast/' + name), esc(TEXT['en']['author']), esc(desc),
+                                              esc(SITE + 'podcast/cover.png'), esc(SITE + 'podcast/cover.png'), esc(title), esc(SITE), ''.join(items))
+            (out / name).write_text(xml, encoding='utf-8')
+            feeds.append({'lang': 'en', 'voice': voice, 'file': 'podcast/' + name, 'title': title, 'episodes': len(items), 'kind': 'intros'})
+            print(name, len(items), 'episodes')
     (out / 'feeds.json').write_text(json.dumps(feeds, ensure_ascii=False, indent=1), encoding='utf-8')
 
 

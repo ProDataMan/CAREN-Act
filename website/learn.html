@@ -188,7 +188,7 @@
           return '<div class="path" id="path-' + p.id + '"><h3>' + p.icon + ' ' + ui.esc(p.title) + '</h3><p>' + ui.esc(p.desc) + '</p>' +
             '<div class="xpbar" aria-hidden="true"><i style="width:' + Math.round(100 * done / mods.length) + '%"></i></div><span class="note">' + done + ' / ' + mods.length + '</span>' +
             '<ol>' + mods.map(m => '<li' + (s.events['read:' + m.id] ? ' class="done"' : '') + '><a href="module.html?m=' + m.id + '&path=' + p.id + '">' + ui.esc(m.title.split(':')[0]) + '</a></li>').join('') + '</ol>' +
-            (next ? '<p class="go"><a class="btn secondary" href="module.html?m=' + next.id + '&path=' + p.id + '">' + (done ? 'Continue' : 'Start') + ' →</a></p>' : '<p class="go note">✓ Path complete</p>') +
+            (next ? '<p class="go"><a class="btn secondary" href="module.html?m=' + next.id + '&path=' + p.id + '">' + (done ? 'Continue' : 'Start') + ' →</a> <button class="btn secondary" type="button" data-intro="path:' + p.id + '">▶ Path intro</button></p>' : '<p class="go note">✓ Path complete</p>') +
             (L.offline && L.offline.supported ? '<p class="go"><button class="btn secondary" type="button" data-savepath="' + p.id + '">' + (mods.every(m => L.offline.isSaved(m.id)) ? '✓ Saved for offline' : '⬇ Save this path for offline') + '</button></p>' : '') + '</div>';
         }).join('');
         $('questList').innerHTML = (cat.questCategories || [{ id: null, name: '' }]).map(c => {

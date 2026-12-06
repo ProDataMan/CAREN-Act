@@ -208,3 +208,11 @@ main:focus { outline: none; }
 .fc-pop-off { display: inline-flex; align-items: center; gap: 6px; font-size: .8rem; margin-top: 10px; min-height: 24px; cursor: pointer; }
 @media (max-width: 600px) { .fc-pop { left: 12px; right: 12px; width: auto; bottom: 64px; } }
 .fc-pop [hidden] { display: none !important; }
+
+/* Spoken introductions */
+.intro-box { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: -4px 0 14px; }
+.intro-box .intro-btn { padding: 6px 12px; font-size: .88rem; }
+.intro-tr { font-size: .88rem; color: inherit; }
+.intro-tr summary { cursor: pointer; min-height: 24px; display: inline-flex; align-items: center; text-decoration: underline; }
+.intro-tr[open] { flex-basis: 100%; }
+.intro-tr p { margin: 6px 0 0; color: inherit; max-width: 70ch; }

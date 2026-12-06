@@ -419,3 +419,50 @@
     if (cards && cards.length) setTimeout(show, force ? 0 : 1200);
   }).catch(function () { /* no card if offline */ });
 })();
+
+// ---- Spoken introductions (audio/en/intros.json, made by scripts/intros.py): a "Listen to a 1-minute introduction"
+// button under the page title (lesson pages use the lesson intro), plus any [data-intro="key"] button on the page.
+(function () {
+  if (!document.getElementById('siteHeader') || (window.CarenI18n && window.CarenI18n.lang) === 'es') return;
+  var page = location.pathname.split('/').pop() || 'index.html';
+  var m = /^module\.html$/.test(page) && new URLSearchParams(location.search).get('m');
+  var key = m ? 'lesson:' + m : 'page:' + page;
+  var data, audio, playing, btnOf = {};
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  function fmt(s) { s = Math.round(s || 0); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function voice(it) { var v = 'female'; try { v = localStorage.getItem('caren-voice') || v; } catch (e) { /* ignore */ } return it[v] ? v : (it.female ? 'female' : 'male'); }
+  function label(b, on) { b.textContent = on ? '❚❚ Pause introduction' : (b.getAttribute('data-label') || '▶ Intro'); }
+  function play(k, b) {
+    var it = data && data.items[k]; if (!it) return;
+    if (!audio) { audio = new Audio(); audio.addEventListener('ended', function () { if (playing) label(playing, false); playing = null; }); }
+    if (playing === b && !audio.paused) { audio.pause(); label(b, false); return; }
+    if (playing && playing !== b) label(playing, false);
+    var src = it[voice(it)];
+    if (audio.src !== src) audio.src = src;
+    audio.play(); playing = b; label(b, true);
+    if (window.CarenStats) CarenStats.event('intro:' + k);
+  }
+  function mount() {
+    var it = data.items[key], h1 = document.querySelector('main h1, .page h1, h1');
+    if (it && h1 && !document.getElementById('introBox')) {
+      var v = voice(it), box = document.createElement('div');
+      box.className = 'intro-box'; box.id = 'introBox';
+      box.innerHTML = '<button type="button" class="btn secondary intro-btn" data-intro="' + esc(key) + '" data-label="▶ Listen to an introduction (' + fmt(it.duration && it.duration[v]) + ')">▶ Listen to an introduction (' + fmt(it.duration && it.duration[v]) + ')</button>' +
+        '<details class="intro-tr"><summary>Transcript</summary><p>' + esc(it.text) + '</p></details>';
+      h1.insertAdjacentElement('afterend', box);
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-intro]'); if (!b) return;
+    e.preventDefault();
+    var k = b.getAttribute('data-intro');
+    if (!b.getAttribute('data-label')) b.setAttribute('data-label', b.textContent);
+    if (data) play(k, b);
+  });
+  fetch('audio/en/intros.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+    if (!j || !j.items) return; data = j;
+    if (!data.items[key]) return;
+    var tries = 0, t = setInterval(function () { if (document.querySelector('h1') || ++tries > 30) { clearInterval(t); mount(); } }, 200);
+  }).catch(function () { /* offline: no intro button */ });
+  window.CarenIntros = { play: function (k, b) { if (data) play(k, b); } };
+})();
