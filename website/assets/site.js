@@ -10,6 +10,7 @@
     { href: 'laws.html', label: 'Old laws tracker' },
     { href: 'history.html', label: 'History' },
     { href: 'learn.html', label: 'Learn' },
+    { href: 'flashcards.html', label: 'Flash cards' },
     { href: 'stories.html', label: 'Stories' },
     { href: 'data.html', label: 'Data' },
     { href: 'volunteer.html', label: 'Volunteer' },
@@ -338,4 +339,83 @@
     open({ kind: b.getAttribute('data-kind') || undefined, module: b.getAttribute('data-module') || undefined, section: b.getAttribute('data-section') || undefined });
   });
   if (/[?&#]feedback\b/.test(location.search + location.hash)) open({ kind: (/[?&]kind=([a-z]+)/.exec(location.search) || [])[1] });
+})();
+
+// ---- Welcome flash card: on the first page of each visit, a "Did you know?" card from data/flashcards_featured.json,
+// with links to the lesson section, its intro podcast and the flash cards page. Off for this device with "Don't show these".
+(function () {
+  if (!document.getElementById('siteHeader')) return;
+  var page = location.pathname.split('/').pop() || 'index.html';
+  var force = /[?&]showcard\b/.test(location.search);
+  if (!force && (/^(flashcards|admin|embed|offline|brief|class)\.html$/.test(page) || navigator.webdriver)) return;
+  if ((window.CarenI18n && window.CarenI18n.lang) === 'es') return;  // card text is English only for now
+  function get(k, ss) { try { return (ss ? sessionStorage : localStorage).getItem(k); } catch (e) { return null; } }
+  function set(k, v, ss) { try { (ss ? sessionStorage : localStorage).setItem(k, v); } catch (e) { /* ignore */ } }
+  if (!force && (get('caren-cards-pop') === 'off' || get('caren-card-shown', true))) return;
+  set('caren-card-shown', '1', true);
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var cards, cats, box, cur, audio, intros;
+  function pick() {
+    var seen = []; try { seen = JSON.parse(get('caren-cards-seen') || '[]'); } catch (e) { seen = []; }
+    var fresh = cards.filter(function (c) { return seen.indexOf(c.id) < 0; });
+    if (!fresh.length) { seen = []; fresh = cards; }
+    var c = fresh[Math.floor(Math.random() * fresh.length)];
+    seen.push(c.id); set('caren-cards-seen', JSON.stringify(seen.slice(-40)));
+    return c;
+  }
+  function close() { if (audio) audio.pause(); if (box) box.remove(); box = null; }
+  function draw(c) {
+    cur = c;
+    var cat = cats[c.cat] || { name: '', icon: '' };
+    var href = 'module.html?m=' + encodeURIComponent(c.m) + (c.s ? '#s' + c.s : '');
+    box.innerHTML = '<div class="fc-pop-head"><span>Did you know?</span><button type="button" class="fc-pop-x" aria-label="Close">×</button></div>' +
+      '<div class="fc-pop-cat">' + cat.icon + ' ' + esc(cat.name) + '</div>' +
+      '<p class="fc-pop-q">' + esc(c.front) + '</p>' +
+      '<div class="fc-pop-a" hidden><p>' + esc(c.back) + '</p><p class="fc-pop-from">From lesson ' + c.num + ': ' + esc(c.lesson) + '</p></div>' +
+      '<div class="fc-pop-actions"><button type="button" class="btn" data-a="reveal">Show the answer</button>' +
+      '<a class="btn secondary" data-a="more" href="' + href + '" hidden>Read more</a>' +
+      '<button type="button" class="btn secondary" data-a="listen" hidden>▶ Listen</button>' +
+      '<button type="button" class="btn secondary" data-a="next">Next card</button>' +
+      '<a class="btn secondary" href="flashcards.html?card=' + encodeURIComponent(c.id) + '&amp;deck=featured">All flash cards</a></div>' +
+      '<label class="fc-pop-off"><input type="checkbox" data-a="off"> Don’t show these</label>';
+  }
+  function listen(btn) {
+    var go = function () {
+      var it = intros && intros.items && intros.items['lesson:' + cur.m];
+      if (!it) { location.href = 'module.html?m=' + encodeURIComponent(cur.m) + '#narr'; return; }
+      var v = get('caren-voice') || 'female';
+      if (!audio) audio = new Audio();
+      if (!audio.paused) { audio.pause(); btn.textContent = '▶ Listen'; return; }
+      audio.src = it[v] || it.female || it.male; audio.play(); btn.textContent = '❚❚ Pause';
+      audio.onended = function () { btn.textContent = '▶ Listen'; };
+      if (window.CarenStats) CarenStats.event('cardpop:listen');
+    };
+    if (intros) go(); else fetch('audio/en/intros.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (j) { intros = j; go(); });
+  }
+  function show() {
+    box = document.createElement('aside');
+    box.className = 'fc-pop'; box.setAttribute('aria-label', 'Did you know? A Black history flash card');
+    draw(pick());
+    box.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-a], .fc-pop-x'); if (!t) return;
+      var a = t.getAttribute('data-a');
+      if (t.classList.contains('fc-pop-x')) { close(); return; }
+      if (a === 'reveal') {
+        box.querySelector('.fc-pop-a').hidden = false; t.hidden = true;
+        box.querySelector('[data-a="more"]').hidden = false; box.querySelector('[data-a="listen"]').hidden = false;
+        box.querySelector('[data-a="more"]').focus();
+        if (window.CarenStats) CarenStats.event('cardpop:reveal');
+      } else if (a === 'next') { if (audio) audio.pause(); draw(pick()); box.querySelector('[data-a="reveal"]').focus(); }
+      else if (a === 'listen') listen(t);
+      else if (a === 'more' && window.CarenStats) CarenStats.event('cardpop:more');
+    });
+    box.addEventListener('change', function (e) { if (e.target.getAttribute('data-a') === 'off') { set('caren-cards-pop', e.target.checked ? 'off' : 'on'); if (e.target.checked) setTimeout(close, 400); } });
+    box.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    document.body.appendChild(box);
+    if (window.CarenStats) CarenStats.event('cardpop:view');
+  }
+  fetch('data/flashcards_featured.json').then(function (r) { return r.json(); }).then(function (d) {
+    cards = d.cards; cats = d.categories;
+    if (cards && cards.length) setTimeout(show, force ? 0 : 1200);
+  }).catch(function () { /* no card if offline */ });
 })();

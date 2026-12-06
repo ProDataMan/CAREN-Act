@@ -1,0 +1,469 @@
+{
+ "note": "Hand-written featured flash cards: shown on flashcards.html and as the welcome card on the first page of each visit. Each card links to a lesson section (m = lesson id, s = exact section heading). Rebuild with: python3 scripts/build_flashcards.py",
+ "cards": [
+  {
+   "cat": "invention",
+   "front": "In 1858 the U.S. government ruled that one group of inventors could not hold patents. Who?",
+   "back": "Enslaved people. A Mississippi slaveholder tried to patent a cotton scraper invented by a man he enslaved, known only as Ned. Neither could get the patent.",
+   "m": "inventors",
+   "s": "When the law said an enslaved person could not invent",
+   "label": "documented"
+  },
+  {
+   "cat": "invention",
+   "front": "Who received a patent in 1821 and used the money to buy his family's freedom?",
+   "back": "Thomas Jennings of New York, generally credited as the first Black American to hold a U.S. patent, for a dry-cleaning process.",
+   "m": "inventors",
+   "s": "When the law said an enslaved person could not invent",
+   "label": "documented"
+  },
+  {
+   "cat": "invention",
+   "front": "Whose patent drawings were filed for Alexander Graham Bell's telephone?",
+   "back": "Lewis Latimer, a self-taught draftsman and the son of parents who escaped slavery. He later patented a better way to make light bulb filaments.",
+   "m": "inventors",
+   "s": "Machines, chemistry and the factory age",
+   "label": "documented"
+  },
+  {
+   "cat": "invention",
+   "front": "Who made it possible to ship fresh food across the country by truck?",
+   "back": "Frederick McKinley Jones, who patented a truck refrigeration unit in 1940 and co-founded Thermo King.",
+   "m": "inventors",
+   "s": "Safety, cold and the road",
+   "label": "documented"
+  },
+  {
+   "cat": "invention",
+   "front": "Who led the team behind the first home video game system with swappable cartridges?",
+   "back": "Jerry Lawson, at Fairchild, with the Channel F in 1976.",
+   "m": "inventors",
+   "s": "Space, computers and medicine today",
+   "label": "documented"
+  },
+  {
+   "cat": "invention",
+   "front": "Which Black engineer holds three of the nine original patents on the IBM PC?",
+   "back": "Mark Dean, who co-invented the system that let PCs connect printers, disk drives and other devices.",
+   "m": "inventors",
+   "s": "Space, computers and medicine today",
+   "label": "documented"
+  },
+  {
+   "cat": "invention",
+   "front": "Who was a lead scientist on the team that designed the spike protein in the Moderna COVID-19 vaccine?",
+   "back": "Immunologist Kizzmekia Corbett, at the National Institutes of Health.",
+   "m": "inventors",
+   "s": "Space, computers and medicine today",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "A young chemist found the first effective injectable treatment for leprosy in 1915. Her supervisor published it without crediting her. Who was she?",
+   "back": "Alice Ball, who died at 24. Her credit was restored in 1922, and the University of Hawaii honored her in 2000.",
+   "m": "inventors",
+   "s": "Scientists and doctors",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Which pioneering chemist's new home in Oak Park, Illinois, was firebombed in 1950?",
+   "back": "Percy Julian, who made glaucoma medicine and cortisone affordable. He was the first Black chemist elected to the National Academy of Sciences.",
+   "m": "inventors",
+   "s": "Scientists and doctors",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Which NASA mathematician did John Glenn ask to check the computer's numbers before his 1962 orbit?",
+   "back": "Katherine Johnson, who worked in Langley's segregated West Area Computing unit.",
+   "m": "inventors",
+   "s": "Space, computers and medicine today",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: George Washington Carver invented peanut butter.",
+   "back": "Myth. Others patented forms of it in the 1880s and 1890s, and Carver held only three patents. His real legacy: crop rotation and hundreds of uses for peanuts and other crops.",
+   "m": "inventors",
+   "s": "Popular claims that go too far",
+   "label": "belief"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Garrett Morgan invented the traffic light.",
+   "back": "Overstated. Signals existed before him. He patented an improved three-position signal in 1923, and a breathing hood he used to rescue men trapped in a tunnel under Lake Erie.",
+   "m": "inventors",
+   "s": "Popular claims that go too far",
+   "label": "belief"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Dr. Charles Drew bled to death after a whites-only hospital refused to treat him.",
+   "back": "Myth. He was treated in the emergency room of Alamance General Hospital after a 1950 car crash; his injuries were fatal. The story spread because others were refused care.",
+   "m": "inventors",
+   "s": "Popular claims that go too far",
+   "label": "belief"
+  },
+  {
+   "cat": "fact",
+   "front": "Why did Black patenting fall after 1900, according to economist Lisa Cook?",
+   "back": "Lynchings, race riots and segregation laws. Black patents dropped sharply after the 1921 Tulsa massacre. The innovation was there; violence suppressed it.",
+   "m": "inventors",
+   "s": "Why there were not more of them",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "Identical résumés, different names. How many more callbacks did “Emily” and “Greg” get than “Lakisha” and “Jamal”?",
+   "back": "About 50% more, in the 2004 Bertrand and Mullainathan experiment. A white-sounding name was worth about eight years of experience.",
+   "m": "performance",
+   "s": "Same résumé, different callbacks",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "In a Milwaukee job study, white applicants with a criminal record did about as well as which group?",
+   "back": "Black applicants with no record (Devah Pager, 2003).",
+   "m": "performance",
+   "s": "Same résumé, different callbacks",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What did the 13th Amendment leave out when it abolished slavery?",
+   "back": "An exception: “except as a punishment for crime.” Southern states used it to arrest Black workers and lease them out.",
+   "m": "incarceration",
+   "s": "“Except as a punishment for crime”",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "An 1911 explosion at Alabama's Banner coal mine killed 128 men. Who were most of them?",
+   "back": "Black prisoners leased to the mine by the state and county. Alabama was the last state to end convict leasing, in 1928.",
+   "m": "prison-labor",
+   "s": "From convict leasing to the prison farm",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What is Louisiana's state penitentiary at Angola built on?",
+   "back": "Former plantations owned by slave trader Isaac Franklin. Incarcerated men still work its fields.",
+   "m": "prison-labor",
+   "s": "From convict leasing to the prison farm",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Georgia made homelessness a felony.",
+   "back": "Myth. Georgia's laws push cities to enforce camping bans, which are local ordinances. Neither law creates a felony.",
+   "m": "prison-labor",
+   "s": "Did Georgia make homelessness a felony?",
+   "label": "belief"
+  },
+  {
+   "cat": "history",
+   "front": "What was “Black Wall Street”?",
+   "back": "Greenwood, in Tulsa, Oklahoma, one of the most prosperous Black business districts in America, burned by a white mob in 1921.",
+   "m": "destroyed",
+   "s": "Greenwood, Tulsa: “Black Wall Street”",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What was redlining?",
+   "back": "In the 1930s, federal maps graded Black neighborhoods “hazardous” and colored them red, cutting them off from mortgages for decades.",
+   "m": "place",
+   "s": "Redlining",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What were sundown towns?",
+   "back": "Towns that kept Black residents out after dark, by sign, ordinance or violence. Historian James Loewen documented hundreds of them, North and South.",
+   "m": "place",
+   "s": "Sundown towns and white flight",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Who was left out of the 1935 Social Security Act and the minimum wage law?",
+   "back": "Farm and domestic workers, the jobs most Black workers in the South held at the time.",
+   "m": "wealth",
+   "s": "The New Deal left most Black workers out",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What happened to “40 acres” for freed people?",
+   "back": "Gen. Sherman's 1865 order set aside land for freed families. President Andrew Johnson reversed it and returned the land to former Confederates.",
+   "m": "wealth",
+   "s": "Forty acres, promised and taken back",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What did the Supreme Court decide in Shelby County v. Holder (2013)?",
+   "back": "It struck down the formula deciding which places needed federal approval before changing voting rules, ending that review.",
+   "m": "voting",
+   "s": "Weakened: Shelby County v. Holder (2013)",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Southern policing has roots in which institution?",
+   "back": "Slave patrols, which stopped Black people, demanded passes and hunted people who escaped. The lesson traces how patrols became police.",
+   "m": "policing",
+   "s": "Slave patrols",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "How did Emmett Till's death in 1955 begin?",
+   "back": "With an accusation by a white woman. Many lynchings began with a single accusation, which is why weaponized calls carry so much danger.",
+   "m": "policing",
+   "s": "An accusation could be a death sentence",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "What does San Francisco's CAREN Act do?",
+   "back": "Passed unanimously in 2020, it lets people sue someone who calls the police on them to discriminate against them.",
+   "m": "policing",
+   "s": "The weaponized 911 call today",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What was the Tuskegee study?",
+   "back": "From 1932 to 1972, the U.S. Public Health Service followed about 600 Black men in Alabama, 399 with syphilis, without telling or treating them, even after penicillin became the cure.",
+   "m": "science",
+   "s": "Experiments without consent",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Whose cells, taken without her knowledge in 1951, became one of the most important tools in medicine?",
+   "back": "Henrietta Lacks. Cells taken from her cancer became the HeLa line used in labs worldwide, without her knowledge or her family's.",
+   "m": "science",
+   "s": "Experiments without consent",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Do some medical trainees still hold false beliefs about Black bodies?",
+   "back": "Yes. A 2016 study found about half of white medical students and residents surveyed believed at least one false claim, such as Black people having thicker skin.",
+   "m": "health",
+   "s": "False beliefs about Black bodies",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: spirituals like “Follow the Drinking Gourd” were coded maps to freedom.",
+   "back": "Debated. Spirituals carried hope and double meanings, but specific “code song” stories mostly appeared long after slavery.",
+   "m": "faith",
+   "s": "Did spirituals carry escape codes?",
+   "label": "debated"
+  },
+  {
+   "cat": "person",
+   "front": "Which World War II veteran was blinded by a South Carolina police chief in 1946, still in uniform?",
+   "back": "Sgt. Isaac Woodard. The attack moved President Truman to desegregate the armed forces in 1948.",
+   "m": "veterans",
+   "s": "Isaac Woodard and desegregation",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Who organized the 1963 March on Washington, and was pushed to the background for being gay?",
+   "back": "Bayard Rustin. He received the Presidential Medal of Freedom after his death in 2013, and California pardoned his 1953 “morals” conviction in 2020.",
+   "m": "lgbtq",
+   "s": "Bayard Rustin",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Who refused to give up her bus seat in Montgomery nine months before Rosa Parks?",
+   "back": "Claudette Colvin, at 15. She was a plaintiff in Browder v. Gayle, the case that ended bus segregation.",
+   "m": "women",
+   "s": "Montgomery's women",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "How long did the Montgomery bus boycott last?",
+   "back": "381 days, from December 1955 to December 1956, organized by people prepared for years before.",
+   "m": "movements",
+   "s": "Montgomery: preparation, then pressure",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Which Virginia county closed its public schools for five years rather than integrate?",
+   "back": "Prince Edward County, from 1959 to 1964, while white students went to private “segregation academies.”",
+   "m": "schools",
+   "s": "Brown, and massive resistance",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "What happened to Black teachers and principals after Brown v. Board?",
+   "back": "An estimated 38,000 Black teachers and administrators in 17 Southern and border states lost their jobs between 1954 and 1965 as Black schools were closed.",
+   "m": "schools",
+   "s": "The educators who were pushed out",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "Where is “Cancer Alley”?",
+   "back": "About 85 miles of the Mississippi River in Louisiana with well over a hundred petrochemical plants, many next to Black communities founded by freed people.",
+   "m": "environment",
+   "s": "Cancer Alley",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What did Black sanitation workers carry on signs in Memphis in 1968?",
+   "back": "“I AM A MAN.” Dr. King was killed in Memphis while supporting their strike.",
+   "m": "labor",
+   "s": "“I AM A MAN”: Memphis, 1968",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Who did the FBI's COINTELPRO target?",
+   "back": "Civil rights and Black political groups, including Dr. King and the Black Panthers, from 1956 to 1971.",
+   "m": "surveillance",
+   "s": "COINTELPRO",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Which 1915 film was screened at the White House and helped revive the Ku Klux Klan?",
+   "back": "The Birth of a Nation.",
+   "m": "media",
+   "s": "The Birth of a Nation",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Which country studied U.S. race laws when writing its own in the 1930s?",
+   "back": "Nazi Germany. Its lawyers cited American segregation and immigration laws while drafting the Nuremberg Laws.",
+   "m": "world",
+   "s": "Hitler's American model",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "When Britain abolished slavery in 1833, who was paid compensation?",
+   "back": "The enslavers, not the enslaved: £20 million, about 40% of the government's yearly budget. The loan was not fully paid off until 2015. France also forced Haiti to pay for its own freedom.",
+   "m": "world",
+   "s": "Abolition paid the enslavers",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Which U.S. law first banned immigration by a specific nationality?",
+   "back": "The Chinese Exclusion Act of 1882.",
+   "m": "borders",
+   "s": "Chinese Exclusion",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Who could become a naturalized citizen under the first U.S. naturalization law in 1790?",
+   "back": "Only “free white persons.”",
+   "m": "borders",
+   "s": "“Free white persons”",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Who became the first Black world heavyweight boxing champion, in 1908?",
+   "back": "Jack Johnson. He was convicted in 1913 in a prosecution widely seen as racially motivated, and pardoned after his death in 2018.",
+   "m": "culture",
+   "s": "Jack Johnson",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "When did South Carolina write slave patrols into law?",
+   "back": "1704. White men rode at night, stopped Black people, demanded passes and searched slave quarters. Every white person was expected to help.",
+   "m": "policing",
+   "s": "Slave patrols",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "Can you legally record the police in public?",
+   "back": "Generally yes. Several federal appeals courts have recognized a First Amendment right to record police doing their jobs in public. Keep a safe distance and don't interfere.",
+   "m": "rights",
+   "s": "Recording the police",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What were the Black Codes?",
+   "back": "Laws passed after the Civil War that made it a crime for Black people to be unemployed, “loiter” or change employers, feeding convict leasing.",
+   "m": "policing",
+   "s": "Black Codes, vagrancy laws and convict leasing",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "How many Black men held office during Reconstruction?",
+   "back": "About 2,000, including 16 members of Congress such as Senators Hiram Revels and Blanche K. Bruce and Representative Robert Smalls.",
+   "m": "reconstruction",
+   "s": "A second founding",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What happened at Colfax, Louisiana, in 1873?",
+   "back": "White mobs killed as many as 150 Black men. The Supreme Court freed the killers in U.S. v. Cruikshank (1876).",
+   "m": "reconstruction",
+   "s": "Terror",
+   "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: African villages were already in the Americas when Columbus arrived.",
+   "back": "Not supported. Columbus's journal describes the Taíno, whom he said were “none of them black.” The first Africans documented in the Americas came with the Spanish, from 1501.",
+   "m": "columbus",
+   "s": "“African villages were already here when Columbus arrived”",
+   "label": "belief"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: the Civil War was about states' rights and tariffs, not slavery.",
+   "back": "Myth: the “Lost Cause.” The secession documents of the Southern states name slavery again and again.",
+   "m": "reconstruction",
+   "s": "The “Lost Cause”",
+   "label": "belief"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Planned Parenthood was founded to exterminate Black Americans.",
+   "back": "Goes beyond the record. Margaret Sanger supported eugenics, which is documented, but she opposed abortion in her lifetime and promoted contraception.",
+   "m": "science",
+   "s": "“Planned Parenthood was founded to exterminate Black Americans”",
+   "label": "belief"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: Brazil is a “racial democracy” where mixing erased racism.",
+   "back": "Myth. Brazil was the last country in the Americas to end slavery (1888), then paid for European immigration to “whiten” the population. Black and brown Brazilians remain far poorer and far more likely to be killed by police.",
+   "m": "afro-latino",
+   "s": "Brazil and the myth of “racial democracy”",
+   "label": "belief"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: racial gaps in test scores reflect inborn differences in ability.",
+   "back": "Myth. The American Psychological Association found no direct evidence for a genetic explanation, and the Black-white gap narrowed far too fast for genes as schools desegregated.",
+   "m": "performance",
+   "s": "The myth of innate inferiority",
+   "label": "belief"
+  }
+ ]
+}

@@ -114,6 +114,15 @@ for lang_dir in sorted(p for p in (W / 'audio').iterdir() if p.is_dir() and len(
                 diff = next((i for i, (a, b) in enumerate(zip(got, expected)) if a != b), min(len(got), len(expected)))
                 (warn if meta.get('human') else err)('audio/%s/%s: narration no longer matches the lesson text (first difference at sentence %d). Re-run scripts/narrate.py%s.' % (lang, f.name, diff + 1, '' if lang == 'en' else ' --lang ' + lang))
 
+# Flash cards: generated from learn.json and cards_featured.json; fail if stale or if a featured card links nowhere.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import build_flashcards as _fc
+_e, _full, _feat = _fc.build()
+for x in _e: err('flash cards: ' + x)
+for name, obj in (('flashcards.json', _full), ('flashcards_featured.json', _feat)):
+    fp = _fc.ROOT / 'data' / name
+    if not fp.exists() or fp.read_text(encoding='utf-8') != _fc.dump(obj): err('data/%s is out of date (run python3 scripts/build_flashcards.py)' % name)
+
 for w in warnings: print('warning:', w)
 for e in errors: print('ERROR:', e)
 print('%d errors, %d warnings' % (len(errors), len(warnings)))

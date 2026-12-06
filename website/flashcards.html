@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flash Cards</title>
+  <meta name="description" content="Black history flash cards: inventors, people, myths and facts, dates and lesson questions, each linked to the sourced lesson it comes from.">
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    .fc-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; margin: 14px 0; }
+    .fc-controls label { display: flex; flex-direction: column; font-size: .82rem; color: var(--muted); gap: 3px; }
+    .fc-controls select { font: inherit; font-size: .95rem; padding: 7px 8px; border: 1px solid #bbb; border-radius: 6px; background: #fff; color: var(--ink); min-width: 0; max-width: 100%; }
+    .fc-stage { max-width: 640px; margin: 0 auto; }
+    .fc-count { display: flex; justify-content: space-between; gap: 10px; font-size: .88rem; color: var(--muted); margin: 6px 0; }
+    .card3d { perspective: 1400px; }
+    .fc-card { position: relative; width: 100%; min-height: 300px; border: 0; padding: 0; background: none; cursor: pointer; font: inherit; color: inherit; text-align: left; transform-style: preserve-3d; transition: transform .45s ease; display: grid; }
+    .fc-card.flipped { transform: rotateY(180deg); }
+    @media (prefers-reduced-motion: reduce) { .fc-card { transition: none; } }
+    .fc-face { grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 16px; padding: 22px 24px 18px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 6px 24px rgba(14,42,71,.18); min-height: 300px; box-sizing: border-box; }
+    .fc-front { background: #0e2a47; color: #fff; }
+    .fc-back { background: #fff; color: var(--ink); border: 2px solid #0e2a47; transform: rotateY(180deg); }
+    .fc-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .78rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+    .fc-cat { padding: 3px 9px; border-radius: 999px; background: #f2c14e; color: #1f2328; }
+    .fc-back .fc-cat { background: #0e2a47; color: #fff; }
+    .fc-lab { padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; font-weight: 600; text-transform: none; }
+    .fc-text { font-size: 1.32rem; line-height: 1.4; font-weight: 600; flex: 1; display: flex; align-items: center; overflow-wrap: anywhere; }
+    .fc-back .fc-text { font-size: 1.1rem; font-weight: 500; }
+    .fc-hint { font-size: .82rem; opacity: .8; }
+    .fc-from { font-size: .85rem; color: var(--muted); }
+    .fc-nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; margin: 14px 0 6px; }
+    .fc-nav .grp { display: flex; flex-wrap: wrap; gap: 8px; }
+    .fc-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; min-height: 40px; }
+    .fc-bar { height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+    .fc-bar span { display: block; height: 100%; background: #2e7d4f; width: 0; transition: width .2s; }
+    .fc-empty { padding: 30px; text-align: center; border: 2px dashed var(--line); border-radius: 16px; }
+    .kbd { font-size: .8rem; color: var(--muted); text-align: center; }
+    .btn.good { background: #2e7d4f; border-color: #2e7d4f; }
+  </style>
+</head>
+<body>
+  <header id="siteHeader"></header>
+  <main class="page">
+    <h1>Flash cards</h1>
+    <p class="lede">Test yourself on Black history: inventors and scientists, people, myths and facts, dates, and the questions from every lesson. Each card links to the sourced lesson it comes from.</p>
+
+    <div class="fc-controls">
+      <label>Deck <select id="fcDeck"></select></label>
+      <label>Lesson <select id="fcLesson"><option value="">All lessons</option></select></label>
+      <label>Show <select id="fcShow"><option value="all">All cards</option><option value="learning">Cards I'm still learning</option></select></label>
+      <button class="btn secondary" type="button" id="fcShuffle">⤨ Shuffle</button>
+      <button class="btn secondary" type="button" id="fcReset">Reset progress</button>
+    </div>
+
+    <div class="fc-stage">
+      <div class="fc-count"><span id="fcPos" aria-live="polite"></span><span id="fcKnown"></span></div>
+      <div class="fc-bar" aria-hidden="true"><span id="fcBar"></span></div>
+      <div id="fcWrap" class="card3d" style="margin-top:12px"></div>
+      <div class="fc-links" id="fcLinks"></div>
+      <div class="fc-nav">
+        <div class="grp">
+          <button class="btn secondary" type="button" id="fcPrev">← Previous</button>
+          <button class="btn secondary" type="button" id="fcNext">Next →</button>
+        </div>
+        <div class="grp">
+          <button class="btn secondary" type="button" id="fcAgain">Study again</button>
+          <button class="btn good" type="button" id="fcGot">✓ I knew it</button>
+        </div>
+      </div>
+      <p class="kbd">Keyboard: Space or Enter flips the card, ← and → move between cards.</p>
+      <audio id="fcAudio" preload="none"></audio>
+    </div>
+
+    <h2 id="about">About these cards</h2>
+    <p>The featured cards are written by the campaign from the lessons; the rest come straight from each lesson's timeline and quiz, so they update when a lesson does. Labels show how solid each claim is: <b>documented</b>, <b>debated</b>, or <b>belief or myth</b>. Your progress stays on this device. Spot a mistake? <button type="button" class="suggest-edit" data-feedback data-kind="correction" data-section="Flash cards">Tell us</button>.</p>
+    <p class="note">A different featured card appears on the first page of each visit to the site. To turn that off, use the “Don't show these” box on the card.</p>
+  </main>
+  <footer id="siteFooter"></footer>
+  <script src="assets/site.js"></script>
+  <script>
+  (function () {
+    const $ = id => document.getElementById(id);
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const LABELS = { documented: 'Documented', debated: 'Debated', belief: 'Belief or myth', plan: 'Our recommendation' };
+    const KEY = 'caren-cards-known';
+    let known = {}; try { known = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { known = {}; }
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(known)); } catch (e) { /* ignore */ } };
+    let all = [], cats = {}, deck = [], i = 0, intros = null;
+    const q = new URLSearchParams(location.search);
+
+    fetch('data/flashcards.json').then(r => r.json()).then(d => {
+      all = d.cards; cats = d.categories;
+      const counts = {}; all.forEach(c => { counts[c.cat] = (counts[c.cat] || 0) + 1; });
+      $('fcDeck').innerHTML = '<option value="featured">⭐ Featured (' + all.filter(c => c.featured).length + ')</option>' +
+        Object.keys(cats).filter(k => counts[k]).map(k => '<option value="' + k + '">' + cats[k].icon + ' ' + esc(cats[k].name) + ' (' + counts[k] + ')</option>').join('') +
+        '<option value="all">Everything (' + all.length + ')</option>';
+      const lessons = {}; all.forEach(c => { lessons[c.m] = lessons[c.m] || { num: c.num, t: c.lesson }; });
+      $('fcLesson').innerHTML += Object.keys(lessons).sort((a, b) => lessons[a].num - lessons[b].num)
+        .map(id => '<option value="' + id + '">' + lessons[id].num + '. ' + esc(lessons[id].t) + '</option>').join('');
+      if (q.get('deck') && $('fcDeck').querySelector('option[value="' + q.get('deck') + '"]')) $('fcDeck').value = q.get('deck');
+      if (q.get('m') && lessons[q.get('m')]) { $('fcLesson').value = q.get('m'); if (!q.get('deck')) $('fcDeck').value = 'all'; }
+      rebuild(q.get('card'));
+    }).catch(() => { $('fcWrap').innerHTML = '<div class="fc-empty">The cards couldn’t be loaded. Check your connection and reload the page.</div>'; });
+
+    function rebuild(startId) {
+      const dk = $('fcDeck').value, m = $('fcLesson').value, show = $('fcShow').value;
+      deck = all.filter(c => (dk === 'all' || (dk === 'featured' ? c.featured : c.cat === dk)) && (!m || c.m === m) && (show === 'all' || !known[c.id]));
+      i = Math.max(0, startId ? deck.findIndex(c => c.id === startId) : 0);
+      draw();
+    }
+    function draw() {
+      const c = deck[i];
+      const nk = deck.filter(x => known[x.id]).length;
+      $('fcKnown').textContent = deck.length ? nk + ' of ' + deck.length + ' known' : '';
+      $('fcBar').style.width = deck.length ? (100 * nk / deck.length) + '%' : '0';
+      if (!c) {
+        $('fcPos').textContent = '';
+        $('fcWrap').innerHTML = '<div class="fc-empty">' + ($('fcShow').value === 'learning' ? 'You know every card in this deck. 🎉 Choose another deck, or show all cards.' : 'No cards match. Choose another deck or lesson.') + '</div>';
+        $('fcLinks').innerHTML = ''; return;
+      }
+      $('fcPos').textContent = 'Card ' + (i + 1) + ' of ' + deck.length;
+      const cat = cats[c.cat] || { name: c.cat, icon: '' };
+      const top = '<span class="fc-top"><span class="fc-cat">' + cat.icon + ' ' + esc(cat.name) + '</span>' + (c.label && c.label !== 'documented' ? '<span class="fc-lab">' + esc(LABELS[c.label] || c.label) + '</span>' : '') + (known[c.id] ? '<span class="fc-lab">✓ Known</span>' : '') + '</span>';
+      $('fcWrap').innerHTML = '<button type="button" class="fc-card" id="fcCard" aria-pressed="false" aria-label="Flash card. Press to flip.">' +
+        '<span class="fc-face fc-front">' + top + '<span class="fc-text">' + esc(c.front) + '</span><span class="fc-hint">Tap or press Space to see the answer</span></span>' +
+        '<span class="fc-face fc-back" aria-hidden="true">' + top + '<span class="fc-text">' + esc(c.back) + '</span><span class="fc-from">From lesson ' + c.num + ': ' + esc(c.lesson) + '</span></span></button>';
+      $('fcCard').addEventListener('click', flip);
+      $('fcLinks').innerHTML = '<a class="btn secondary" href="module.html?m=' + encodeURIComponent(c.m) + (c.s ? '#s' + c.s : '') + '">📖 Read the lesson' + (c.s ? ' section' : '') + '</a>' +
+        '<button class="btn secondary" type="button" id="fcListen">▶ Listen to the lesson intro</button>' +
+        '<button class="btn secondary" type="button" id="fcShare">Share this card</button>';
+      $('fcListen').addEventListener('click', () => listen(c));
+      $('fcShare').addEventListener('click', () => share(c));
+      $('fcPrev').disabled = i === 0; $('fcNext').disabled = i >= deck.length - 1;
+    }
+    function flip() {
+      const b = $('fcCard'); if (!b) return;
+      const on = !b.classList.contains('flipped');
+      b.classList.toggle('flipped', on); b.setAttribute('aria-pressed', on);
+      b.querySelector('.fc-front').setAttribute('aria-hidden', on); b.querySelector('.fc-back').setAttribute('aria-hidden', !on);
+      if (on) { $('fcPos').textContent = 'Answer: ' + deck[i].back; if (window.CarenStats) CarenStats.event('card:' + deck[i].cat); }
+    }
+    function go(d) { if (!deck.length) return; i = Math.min(deck.length - 1, Math.max(0, i + d)); $('fcAudio').pause(); draw(); }
+    function mark(v) { const c = deck[i]; if (!c) return; if (v) known[c.id] = 1; else delete known[c.id]; save();
+      if ($('fcShow').value === 'learning' && v) { deck.splice(i, 1); if (i >= deck.length) i = Math.max(0, deck.length - 1); draw(); } else if (i < deck.length - 1) go(1); else draw(); }
+    function listen(c) {
+      const a = $('fcAudio'), btn = $('fcListen');
+      const play = () => {
+        const it = intros && intros.items['lesson:' + c.m];
+        if (!it) { location.href = 'module.html?m=' + encodeURIComponent(c.m) + '#narr'; return; }
+        let v = 'female'; try { v = localStorage.getItem('caren-voice') || v; } catch (e) { /* ignore */ }
+        const src = it[v] || it.female || it.male;
+        if (!a.paused && a.dataset.m === c.m) { a.pause(); btn.textContent = '▶ Listen to the lesson intro'; return; }
+        a.src = src; a.dataset.m = c.m; a.play(); btn.textContent = '❚❚ Pause';
+        a.onended = () => { btn.textContent = '▶ Listen to the lesson intro'; };
+      };
+      if (intros) play(); else fetch('audio/en/intros.json').then(r => r.ok ? r.json() : { items: {} }).catch(() => ({ items: {} })).then(j => { intros = j; play(); });
+    }
+    function share(c) {
+      const url = location.origin + location.pathname + '?card=' + encodeURIComponent(c.id) + '&deck=' + (c.featured ? 'featured' : c.cat);
+      const text = c.front + '\n\n' + c.back;
+      if (navigator.share) navigator.share({ title: 'Black history flash card', text, url }).catch(() => {});
+      else navigator.clipboard.writeText(text + '\n' + url).then(() => { $('fcShare').textContent = '✓ Copied'; setTimeout(() => { if ($('fcShare')) $('fcShare').textContent = 'Share this card'; }, 1800); });
+    }
+    $('fcDeck').addEventListener('change', () => rebuild());
+    $('fcLesson').addEventListener('change', () => rebuild());
+    $('fcShow').addEventListener('change', () => rebuild());
+    $('fcPrev').addEventListener('click', () => go(-1));
+    $('fcNext').addEventListener('click', () => go(1));
+    $('fcGot').addEventListener('click', () => mark(true));
+    $('fcAgain').addEventListener('click', () => mark(false));
+    $('fcShuffle').addEventListener('click', () => { for (let k = deck.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [deck[k], deck[j]] = [deck[j], deck[k]]; } i = 0; draw(); });
+    $('fcReset').addEventListener('click', () => { if (confirm('Forget which cards you know on this device?')) { known = {}; save(); rebuild(); } });
+    document.addEventListener('keydown', e => {
+      if (e.target.closest && e.target.closest('select, input, textarea, dialog')) return;
+      if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
+      else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
+      else if ((e.key === ' ' || e.key === 'Enter') && !(e.target.closest && e.target.closest('button, a'))) { flip(); e.preventDefault(); }
+    });
+  })();
+  </script>
+</body>
+</html>
