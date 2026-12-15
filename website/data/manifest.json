@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:49:17+00:00",
+  "generated_at": "2026-12-15T06:35:06+00:00",
   "datasets": {
     "gazetteer": {
       "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_counties_national.zip",
@@ -94,11 +94,11 @@
     },
     "city_calls": {
       "publisher": "City open-data portals (San Francisco, Seattle, New Orleans)",
-      "since": "2025-12-07",
+      "since": "2025-12-15",
       "cities": {
-        "San Francisco, CA": 28186,
-        "Seattle, WA": 36685,
-        "New Orleans, LA": 12520
+        "San Francisco, CA": 28215,
+        "Seattle, WA": 36990,
+        "New Orleans, LA": 12493
       },
       "source": "https://data.sfgov.org/d/2zdj-bwza"
     },
