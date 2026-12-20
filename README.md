@@ -435,7 +435,7 @@ Repeal is a legislative act, so the tracker never files legal motions or sends a
 - `.github/workflows/`, `.github/scripts/apply-accepted.js`, `.github/ISSUE_TEMPLATE/`: automation and issue forms.
 - `docs/education-plan.md`: the plan for the Learn section.
 - `docs/SF-CAREN-Act.pdf`: the original ordinance, with its legislative history on the last page.
-- `context.md`: project status and decisions.
+- `AGENTS.md`: how any model or person picks up work. `STATE.md`: current state, next actions and claims. `context.md`: goal, architecture, decisions and legal notes. `devlog/`: history. `skills/`: repeatable procedures.
 
 ## About the original ordinance
 
