@@ -5,3 +5,5 @@
 website/audio/en/*.mp3
 website/audio/es/*.mp3
 website/audio/en/intro/
+__pycache__/
+*.pyc
