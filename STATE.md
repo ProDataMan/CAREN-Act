@@ -43,4 +43,4 @@ Replaced at every checkpoint, on main only. History is in [devlog/](devlog/). Wo
 
 | Task | Branch | Who | Claimed (UTC) | Expires (UTC) |
 |---|---|---|---|---|
-| | | | | |
+| Canada visitors see the Canada path first | canada-default | Claude (Opus 5.5, VS Code) | 2026-12-28 23:45 | 2026-12-29 03:45 |
