@@ -544,6 +544,78 @@
    "m": "presidents-modern",
    "s": "Barack Obama",
    "label": "documented"
+  },
+  {
+   "cat": "myth",
+   "front": "Myth or fact: immigrants are making gas prices go up.",
+   "back": "Myth. Gas prices follow world crude oil prices (about half the pump price), refining and taxes. When Canada ended its consumer carbon tax on April 1, 2025, gas fell about 17 cents a litre overnight.",
+   "m": "immigration-economy",
+   "s": "Do immigrants make gas prices go up?",
+   "label": "belief"
+  },
+  {
+   "cat": "fact",
+   "front": "How much of the rise in Canadian home prices and rents did a federal study link to recent immigrants (2006–2021)?",
+   "back": "About 11% overall, and more in big cities. Interest rates, too little building and other factors explained the rest.",
+   "m": "immigration-economy",
+   "s": "Do immigrants drive up rent and house prices?",
+   "label": "debated"
+  },
+  {
+   "cat": "fact",
+   "front": "In Texas, who had lower felony arrest rates: undocumented immigrants or U.S.-born citizens?",
+   "back": "Undocumented immigrants, for violent, drug and property crimes alike (PNAS, 2020).",
+   "m": "immigration-economy",
+   "s": "Do immigrants bring crime?",
+   "label": "documented"
+  },
+  {
+   "cat": "fact",
+   "front": "What changes someone's mind about immigrants more durably: arguing, or listening and sharing stories?",
+   "back": "Listening without judgment and sharing personal stories, in field experiments by Broockman and Kalla. Insults make people dig in.",
+   "m": "immigration-economy",
+   "s": "Talking about it with people you love",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Myth or fact: Canada never had slavery.",
+   "back": "Myth. Slavery was legal in New France and British North America for about two centuries, until August 1, 1834. Most enslaved people in New France were Indigenous.",
+   "m": "canada",
+   "s": "Slavery in Canada",
+   "label": "documented"
+  },
+  {
+   "cat": "person",
+   "front": "Who refused to leave a whites-only theatre section in Nova Scotia in 1946, and later appeared on the $10 bill?",
+   "back": "Viola Desmond. She was jailed and fined, pardoned in 2010, and put on the $10 bill in 2018.",
+   "m": "canada",
+   "s": "Canada's color line",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "What was Africville?",
+   "back": "A Black community in Halifax, founded in the 1840s, denied water and sewers, then bulldozed from 1964 to 1970. Halifax apologized in 2010.",
+   "m": "canada",
+   "s": "Canada's color line",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "How much did Canada charge each Chinese immigrant by 1903?",
+   "back": "$500, about two years' wages: the head tax. From 1923 to 1947 Chinese immigration was banned almost entirely.",
+   "m": "canada",
+   "s": "Keeping Asia out",
+   "label": "documented"
+  },
+  {
+   "cat": "history",
+   "front": "Where did Harriet Tubman live in the 1850s?",
+   "back": "St. Catharines, Ontario, near the end of the Underground Railroad.",
+   "m": "canada",
+   "s": "The North Star",
+   "label": "documented"
   }
  ]
 }

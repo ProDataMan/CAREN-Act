@@ -451,6 +451,22 @@
       "cat": "learn",
       "desc": "Read or watch one president's speech on race in full, such as Kennedy's June 11, 1963 address or Johnson's “We Shall Overcome” speech, then compare it with what that president did in office.",
       "href": "https://millercenter.org/the-presidency/presidential-speeches"
+    },
+    {
+      "id": "local-north-star",
+      "title": "Find the history near you",
+      "xp": 40,
+      "cat": "learn",
+      "desc": "Find one Underground Railroad, Black settlement, residential school or Japanese Canadian history site within a couple of hours of where you live, on either side of the border. Visit it or read its story, and share it with your family.",
+      "href": "https://thecanadianencyclopedia.ca/en/article/black-enslavement"
+    },
+    {
+      "id": "check-a-claim",
+      "title": "Check a claim about immigrants",
+      "xp": 40,
+      "cat": "verify",
+      "desc": "Pick one claim about immigrants you've heard recently, about prices, jobs, housing or crime. Find what the evidence says using this lesson's sources, then talk it over, kindly, with the person who said it.",
+      "href": "https://www.eia.gov/energyexplained/gasoline/factors-affecting-gasoline-prices.php"
     }
   ],
   "badges": [
@@ -4289,6 +4305,226 @@
       "reviewed": null
     },
     {
+      "id": "immigration-economy",
+      "title": "Immigration and the economy: gas, jobs, housing and crime",
+      "short": "Do immigrants raise gas prices, take jobs, drive up rent or bring crime? What the evidence says in the U.S. and Canada, which claims are myths, which are honestly debated, and how to talk about it with people you love.",
+      "status": "draft",
+      "minutes": 11,
+      "intro": "When prices rise or jobs get scarce, newcomers get blamed. Sometimes there's a grain of truth in the claim, and sometimes there's none. This lesson takes the most common claims one at a time, with the evidence from both the U.S. and Canada, and ends with how to talk about them at the dinner table without anyone storming off.",
+      "sections": [
+        {
+          "h": "Do immigrants make gas prices go up?",
+          "label": "belief",
+          "body": "<p>No. Gasoline is made from crude oil, which is bought and sold on a world market of more than 100 million barrels a day. According to the U.S. Energy Information Administration, crude oil is the largest part of the pump price, around half; the rest is refining, distribution and taxes. You can watch those forces move the price:</p><ul><li>On April 1, 2025, when Canada ended its consumer carbon tax, pump prices fell about 17 cents a litre overnight. The number of immigrants didn't change that day; the tax did.</li><li>In spring 2026, a war involving Iran disrupted oil shipments through the Strait of Hormuz, and gas prices jumped in both countries. Canada then suspended its 10-cent federal fuel excise tax from April 20 to September 7, 2026.</li></ul><p>More people do use a little more fuel, but Canada's whole population uses only about 2% of the world's oil, and a few hundred thousand newcomers a year can't move a world price. If gas is expensive, look at oil markets, refineries and taxes.</p>",
+          "sources": [
+            "eiagas",
+            "carbontax",
+            "excise2026"
+          ]
+        },
+        {
+          "h": "Do immigrants take jobs and lower wages?",
+          "label": "debated",
+          "body": "<p>The most thorough U.S. review, by the National Academies of Sciences in 2017, found that over the long run, immigration has very little effect on the overall wages or employment of native-born workers, and a positive effect on economic growth. The effects that do exist are concentrated: workers without a high school diploma and earlier immigrants, who compete most directly with new arrivals, can see their wages held down somewhat. Immigrants also start businesses, buy things and fill jobs in farming, construction, health care and elder care that employers say they can't fill. Economists still argue about how large the losses are for the groups most exposed, so it is fair to call this debated, but “immigrants are taking all the jobs” is not supported.</p>",
+          "sources": [
+            "nas2017"
+          ]
+        },
+        {
+          "h": "Do immigrants drive up rent and house prices?",
+          "label": "debated",
+          "body": "<p>This is the claim with the most truth in it, especially in Canada. Canada's population grew very fast in 2022–2024, mostly from temporary residents such as international students and temporary workers, whose share of the population rose from about 3.3% in 2018 to about 7.5% in 2024. More people means more demand for housing. A federal study by Immigration, Refugees and Citizenship Canada and Statistics Canada estimated that recent immigrants accounted for about 11% of the rise in home values and rents across municipalities from 2006 to 2021, and more in the biggest cities (about 21% of house values and 13% of rents). The rest came from interest rates, too little building, zoning, investors and incomes.</p><p>Canada responded: its 2026–2028 plan lowers permanent resident admissions to 380,000 a year, down from a record 484,000 in 2024, and sharply cuts new temporary residents. The accurate version: fast population growth adds to housing pressure, especially when governments don't plan for it. Immigrants also build many of the houses.</p>",
+          "sources": [
+            "ircchousing",
+            "levels2026"
+          ]
+        },
+        {
+          "h": "Do immigrants pay their way?",
+          "label": "debated",
+          "body": "<p>The 2017 National Academies review found that, in the U.S., first-generation immigrants cost governments somewhat more than they pay in, largely because of the cost of educating their children, while the second generation, those children as adults, are among the strongest net contributors of any group. Over 75 years, immigrants' effect was positive at the federal level and negative at the state and local level. Undocumented immigrants in the U.S. pay billions in taxes but are barred from most federal benefits. In Canada, most immigrants are selected for skills and arrive as working-age adults, which helps pay for an aging population's pensions and health care.</p>",
+          "sources": [
+            "nas2017"
+          ]
+        },
+        {
+          "h": "Do immigrants bring crime?",
+          "label": "documented",
+          "body": "<p>The evidence says no. A 2020 study of Texas arrest records, which record immigration status, found that undocumented immigrants had substantially lower felony arrest rates than U.S.-born citizens, for violent, drug and property crimes alike. A study of 150 years of U.S. census data by economists Ran Abramitzky and colleagues found that immigrants have been less likely to be incarcerated than the U.S.-born since 1960, and the gap has grown. Canada doesn't publish national data on accused persons by immigration status, but Statistics Canada surveys find immigrants report lower rates of violent victimization than people born in Canada. Individual crimes by immigrants are real and get wide coverage; the pattern is the opposite of the claim.</p>",
+          "sources": [
+            "texas",
+            "abramitzky",
+            "statcanvict"
+          ]
+        },
+        {
+          "h": "An old story",
+          "label": "documented",
+          "body": "<p>Blaming newcomers for hard times is old. In the 1880s, both the U.S. and Canada claimed Chinese workers drove down wages, and answered with the Chinese Exclusion Act (1882) and the head tax (1885). In the 1930s, during the Depression, U.S. officials deported or pressured hundreds of thousands of Mexicans and Mexican Americans, many of them citizens, to “save jobs.” In 1911 Canada's cabinet approved a ban on Black immigrants. In each case the economic claim was weak and the targets were chosen by race. That doesn't mean every concern about immigration is racist; it means the claims deserve to be checked.</p>",
+          "sources": [
+            "headtax",
+            "repatriation"
+          ]
+        },
+        {
+          "h": "Talking about it with people you love",
+          "label": "plan",
+          "body": "<p>When someone you care about repeats a claim like these, the urge is to tell them they're wrong, or worse. Research on persuasion points the other way. In field experiments by political scientists David Broockman and Joshua Kalla, short conversations in which canvassers listened without judgment and shared personal stories reduced exclusionary views toward immigrants, and the change lasted. Insults make people defend their position.</p><ul><li><b>Ask before you answer:</b> “Where did you hear that?” “What would change your mind?”</li><li><b>Agree on what's true:</b> gas and rent really are expensive, and that's frustrating.</li><li><b>Check it together:</b> look up why gas prices changed this year, or use the cards from this lesson.</li><li><b>Share a story:</b> many families, like ones that cross the U.S.-Canada border every day, are immigrant families.</li><li><b>Separate the person from the claim:</b> someone can be wrong without being stupid, and can change their mind more easily if they don't have to admit to being stupid first.</li></ul>",
+          "sources": [
+            "kalla"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1882,
+          "t": "U.S. Chinese Exclusion Act, justified by claims about wages",
+          "label": "documented"
+        },
+        {
+          "y": 1885,
+          "t": "Canada's Chinese head tax",
+          "label": "documented"
+        },
+        {
+          "y": 1930,
+          "t": "Mass deportations of Mexicans and Mexican Americans begin during the Depression",
+          "label": "documented"
+        },
+        {
+          "y": 2017,
+          "t": "National Academies review: little long-run effect of immigration on overall wages",
+          "label": "documented"
+        },
+        {
+          "y": 2020,
+          "t": "Texas study: undocumented immigrants have lower felony arrest rates than U.S.-born citizens",
+          "label": "documented"
+        },
+        {
+          "y": 2025,
+          "t": "Canada ends its consumer carbon tax; gas falls about 17 cents a litre overnight",
+          "label": "documented"
+        },
+        {
+          "y": 2026,
+          "t": "Canada cuts immigration targets and suspends its federal fuel excise tax during an oil price spike",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the largest part of the price of gasoline?",
+          "options": [
+            "Immigration",
+            "Crude oil, priced on a world market",
+            "Station owners' profits",
+            "Road repairs"
+          ],
+          "a": 1,
+          "why": "Around half the pump price, according to the U.S. Energy Information Administration."
+        },
+        {
+          "q": "What happened to Canadian gas prices on April 1, 2025?",
+          "options": [
+            "They doubled",
+            "They fell about 17 cents a litre when the consumer carbon tax ended",
+            "Nothing",
+            "They were frozen by law"
+          ],
+          "a": 1,
+          "why": "Taxes and oil prices move pump prices; population doesn't, day to day."
+        },
+        {
+          "q": "What share of the rise in Canadian home values and rents did a federal study attribute to recent immigrants (2006–2021)?",
+          "options": [
+            "All of it",
+            "About 11% overall, more in big cities",
+            "None",
+            "Half"
+          ],
+          "a": 1,
+          "why": "Interest rates, too little building and other factors explained the rest."
+        },
+        {
+          "q": "What did the Texas arrest-record study find?",
+          "options": [
+            "Undocumented immigrants commit more crime",
+            "Undocumented immigrants had lower felony arrest rates than U.S.-born citizens",
+            "No difference",
+            "Texas doesn't record crime"
+          ],
+          "a": 1,
+          "why": "Light, He and Robey, PNAS (2020)."
+        },
+        {
+          "q": "According to persuasion research, what changes minds most durably?",
+          "options": [
+            "Calling the person names",
+            "Listening without judgment and sharing personal stories",
+            "Posting statistics online",
+            "Ending the relationship"
+          ],
+          "a": 1,
+          "why": "Broockman and Kalla's field experiments."
+        }
+      ],
+      "quest": "check-a-claim",
+      "map": [],
+      "sourcesList": {
+        "eiagas": {
+          "t": "U.S. Energy Information Administration, Factors affecting gasoline prices",
+          "url": "https://www.eia.gov/energyexplained/gasoline/factors-affecting-gasoline-prices.php"
+        },
+        "carbontax": {
+          "t": "Government of Canada, Removing the consumer carbon price, effective April 1, 2025",
+          "url": "https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html"
+        },
+        "excise2026": {
+          "t": "Prime Minister of Canada, Prime Minister Carney suspends federal fuel excise tax on gasoline and diesel (April 14, 2026)",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/04/14/prime-minister-carney-suspends-federal-fuel-excise-tax-gasoline-and"
+        },
+        "nas2017": {
+          "t": "National Academies of Sciences, Engineering, and Medicine, The Economic and Fiscal Consequences of Immigration (2017)",
+          "url": "https://www.nationalacademies.org/news/2016/09/new-report-assesses-the-economic-and-fiscal-consequences-of-immigration"
+        },
+        "ircchousing": {
+          "t": "Immigration, Refugees and Citizenship Canada and Statistics Canada, Immigration and housing prices across municipalities in Canada",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/research/immigration-housing-prices-municipalities-canada.html"
+        },
+        "levels2026": {
+          "t": "Government of Canada, 2026–2028 Immigration Levels Plan",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/cimm-dec-04-2025/2026-2028-immigration-levels-plan.html"
+        },
+        "texas": {
+          "t": "Light, He and Robey, “Comparing crime rates between undocumented immigrants, legal immigrants, and native-born US citizens in Texas,” PNAS (2020)",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2014704117"
+        },
+        "abramitzky": {
+          "t": "Abramitzky, Boustan, Jácome, Pérez and Torres, Law-Abiding Immigrants: The Incarceration Gap Between Immigrants and the US-born, 1850–2020 (NBER, 2023)",
+          "url": "https://www.nber.org/papers/w31440"
+        },
+        "statcanvict": {
+          "t": "Statistics Canada, Violent victimization, discrimination and perceptions of safety: an immigrant perspective (2018)",
+          "url": "https://www150.statcan.gc.ca/n1/pub/85-002-x/2018001/article/54911-eng.htm"
+        },
+        "headtax": {
+          "t": "Chinese head tax in Canada",
+          "url": "https://en.wikipedia.org/wiki/Chinese_head_tax_in_Canada"
+        },
+        "repatriation": {
+          "t": "Mexican Repatriation (1929–1939)",
+          "url": "https://en.wikipedia.org/wiki/Mexican_Repatriation"
+        },
+        "kalla": {
+          "t": "Kalla and Broockman, “Reducing Exclusionary Attitudes through Interpersonal Conversation,” American Political Science Review (2020)",
+          "url": "https://doi.org/10.1017/S0003055419000923"
+        }
+      },
+      "num": 17,
+      "reviewed": null
+    },
+    {
       "id": "place",
       "title": "Place: who gets to live where",
       "short": "Racial zoning, covenants, redlining, sundown towns, blockbusting and the Fair Housing Act, and why neighborhoods are still divided.",
@@ -4466,7 +4702,7 @@
           "url": "https://en.wikipedia.org/wiki/Exclusionary_zoning"
         }
       },
-      "num": 17,
+      "num": 18,
       "reviewed": null
     },
     {
@@ -4646,7 +4882,7 @@
           "url": "https://en.wikipedia.org/wiki/Metropolitan_Council_(Minnesota)"
         }
       },
-      "num": 18,
+      "num": 19,
       "reviewed": null
     },
     {
@@ -4793,12 +5029,12 @@
           "t": "Interagency Task Force on Property Appraisal and Valuation Equity (PAVE), Action Plan (2022)"
         }
       },
-      "num": 19,
+      "num": 20,
       "reviewed": null
     },
     {
       "id": "destroyed",
-      "num": 20,
+      "num": 21,
       "title": "Burned, flooded and taken: the communities America destroyed",
       "short": "Black Wall Street in Tulsa and dozens of other Black, Brown and immigrant communities that were burned, driven out, flooded, seized or bulldozed, plus how gentrification continues the pattern.",
       "status": "draft",
@@ -5350,7 +5586,7 @@
           "t": "EdBuild, $23 Billion (2019)"
         }
       },
-      "num": 21,
+      "num": 22,
       "reviewed": null
     },
     {
@@ -5561,7 +5797,7 @@
           "t": "City of Evanston, Local Reparations program"
         }
       },
-      "num": 22,
+      "num": 23,
       "reviewed": null
     },
     {
@@ -5755,7 +5991,7 @@
           "url": "https://ciw-online.org/"
         }
       },
-      "num": 23,
+      "num": 24,
       "reviewed": null
     },
     {
@@ -5899,7 +6135,7 @@
           "t": "Avenancio-León & Howard, “The Assessment Gap: Racial Inequalities in Property Taxation,” Quarterly Journal of Economics (2022)"
         }
       },
-      "num": 24,
+      "num": 25,
       "reviewed": null
     },
     {
@@ -6109,7 +6345,7 @@
           "url": "https://www.gao.gov/products/gao-26-108132"
         }
       },
-      "num": 25,
+      "num": 26,
       "reviewed": null
     },
     {
@@ -6272,7 +6508,7 @@
           "t": "Vicki Been, “Locally Undesirable Land Uses in Minority Neighborhoods: Disproportionate Siting or Market Dynamics?” Yale Law Journal (1994)"
         }
       },
-      "num": 26,
+      "num": 27,
       "reviewed": null
     },
     {
@@ -6511,7 +6747,7 @@
           "url": "https://en.wikipedia.org/wiki/Rucho_v._Common_Cause"
         }
       },
-      "num": 27,
+      "num": 28,
       "reviewed": null
     },
     {
@@ -6755,7 +6991,7 @@
           "url": "https://en.wikipedia.org/wiki/State_Voting_Rights_Act"
         }
       },
-      "num": 28,
+      "num": 29,
       "reviewed": null
     },
     {
@@ -6948,7 +7184,7 @@
           "url": "https://www.cleanslateinitiative.org/"
         }
       },
-      "num": 29,
+      "num": 30,
       "reviewed": null
     },
     {
@@ -7233,11 +7469,11 @@
         }
       },
       "reviewed": null,
-      "num": 30
+      "num": 31
     },
     {
       "id": "policing",
-      "num": 31,
+      "num": 32,
       "title": "Policing and the 911 call",
       "short": "From slave patrols and vagrancy laws to the weaponized 911 call, and what the data shows about who gets stopped and hurt.",
       "status": "draft",
@@ -7589,7 +7825,7 @@
           "url": "history.html"
         }
       },
-      "num": 32,
+      "num": 33,
       "reviewed": null
     },
     {
@@ -7892,7 +8128,7 @@
           "url": "https://politifact.com/factchecks/2020/jun/17/facebook-posts/was-race-only-difference-sentencing-two-defendants/"
         }
       },
-      "num": 33,
+      "num": 34,
       "reviewed": null
     },
     {
@@ -8060,7 +8296,7 @@
           "t": "Nextdoor's 2016 changes to reduce racial profiling (news coverage, e.g. NPR)"
         }
       },
-      "num": 34,
+      "num": 35,
       "reviewed": null
     },
     {
@@ -8229,7 +8465,7 @@
           "t": "Bloomberg, “Humans Are Biased. Generative AI Is Even Worse” (2023)"
         }
       },
-      "num": 35,
+      "num": 36,
       "reviewed": null
     },
     {
@@ -8406,7 +8642,7 @@
           "url": "https://en.wikipedia.org/wiki/Darnella_Frazier"
         }
       },
-      "num": 36,
+      "num": 37,
       "reviewed": null
     },
     {
@@ -8667,7 +8903,7 @@
           "url": "https://en.wikipedia.org/wiki/Yuri_Kochiyama"
         }
       },
-      "num": 37,
+      "num": 38,
       "reviewed": null
     },
     {
@@ -8849,7 +9085,7 @@
           "url": "https://www.aapf.org/sayhername"
         }
       },
-      "num": 38,
+      "num": 39,
       "reviewed": null
     },
     {
@@ -9037,7 +9273,7 @@
           "url": "https://en.wikipedia.org/wiki/Hound_Dog_(song)"
         }
       },
-      "num": 39,
+      "num": 40,
       "reviewed": null
     },
     {
@@ -9396,7 +9632,7 @@
           "url": "https://www.uspto.gov/patents/basics/using-legal-services/pro-bono/patent-pro-bono-program"
         }
       },
-      "num": 40,
+      "num": 41,
       "reviewed": null
     },
     {
@@ -9549,7 +9785,7 @@
           "url": "https://www.hrc.org/"
         }
       },
-      "num": 41,
+      "num": 42,
       "reviewed": null
     },
     {
@@ -9726,7 +9962,7 @@
           "t": "Glenn C. Loury, The Anatomy of Racial Inequality (2002)"
         }
       },
-      "num": 42,
+      "num": 43,
       "reviewed": null
     },
     {
@@ -9923,7 +10159,7 @@
           "url": "data.html#calls"
         }
       },
-      "num": 43,
+      "num": 44,
       "reviewed": null
     },
     {
@@ -10128,7 +10364,7 @@
           "url": "https://en.wikipedia.org/wiki/CROWN_Act"
         }
       },
-      "num": 44,
+      "num": 45,
       "reviewed": null
     },
     {
@@ -10329,7 +10565,7 @@
           "t": "National Assessment of Educational Progress, Long-Term Trend results"
         }
       },
-      "num": 45,
+      "num": 46,
       "reviewed": null
     },
     {
@@ -10542,7 +10778,7 @@
           "t": "CARICOM Reparations Commission, Ten Point Plan (2013)"
         }
       },
-      "num": 46,
+      "num": 47,
       "reviewed": null
     },
     {
@@ -10729,7 +10965,340 @@
           "url": "https://www.un.org/en/observances/decade-people-african-descent"
         }
       },
-      "num": 47,
+      "num": 48,
+      "reviewed": null
+    },
+    {
+      "id": "canada",
+      "title": "Canada: the North Star and its own color line",
+      "short": "Slavery in New France and British North America, the Underground Railroad's last stop, Black Loyalists, Africville and Viola Desmond, the head tax and the Komagata Maru, residential schools, and race and policing in Canada today.",
+      "status": "draft",
+      "minutes": 12,
+      "intro": "For enslaved Americans, Canada was the North Star: freedom across the border. That part is true, and Canadians are right to be proud of it. But Canada had slavery for two centuries, segregated schools into the 1980s, laws written to keep out Black, Chinese and South Asian immigrants, and residential schools that took Indigenous children from their families. This lesson tells both stories, for families on both sides of the border.",
+      "sections": [
+        {
+          "h": "Slavery in Canada",
+          "label": "documented",
+          "body": "<p>Slavery was legal in New France and then in British North America for about two centuries. Historian Marcel Trudel identified about 4,200 enslaved people in New France alone, roughly two-thirds of them Indigenous people and the rest of African descent. In 1734 Marie-Joseph Angélique, an enslaved Black woman in Montreal, was tortured and hanged after being accused of setting a fire that burned part of the city. Upper Canada's 1793 Act Against Slavery banned bringing in new enslaved people but freed no one already enslaved. Slavery ended across the British Empire, including Canada, on August 1, 1834. Canada's Parliament recognized August 1 as Emancipation Day in 2021.</p>",
+          "sources": [
+            "slaverycanada",
+            "angelique",
+            "emancipationday"
+          ]
+        },
+        {
+          "h": "The North Star",
+          "label": "documented",
+          "body": "<p>After the American Revolution, about 3,000 Black Loyalists, who had been promised freedom for fighting for the British, were settled in Nova Scotia. Many got poor land, or none, and in 1792 about 1,200 of them left for Sierra Leone. In the 1800s, tens of thousands of people escaping American slavery reached Canada on the Underground Railroad, especially after the Fugitive Slave Act of 1850 made the northern U.S. unsafe; historians debate the exact number. Harriet Tubman lived in St. Catharines, Ontario, in the 1850s, and Black settlements grew at places like Buxton and Chatham. They found freedom, and also segregated schools and hostile neighbors.</p>",
+          "sources": [
+            "loyalists",
+            "ugrr",
+            "tubman"
+          ]
+        },
+        {
+          "h": "Canada's color line",
+          "label": "documented",
+          "body": "<ul><li><b>Schools:</b> Ontario and Nova Scotia allowed separate schools for Black children by law; Ontario's last one closed in 1965, and Nova Scotia's law wasn't repealed until 1954, with segregated schools lasting longer in practice.</li><li><b>Viola Desmond</b>, a Black businesswoman, refused to leave the whites-only section of a theatre in New Glasgow, Nova Scotia, in 1946 and was jailed and fined. Nova Scotia pardoned her in 2010, and she appeared on the $10 bill in 2018.</li><li><b>Keeping Black immigrants out:</b> in 1911, as Black families from Oklahoma sought land on the Prairies, the federal cabinet approved an order banning Black immigrants for a year as unsuited to Canada's climate. Cabinet repealed it that October before it took effect, but officials kept discouraging Black settlers in other ways; about 1,500 came anyway.</li><li><b>Black soldiers</b> were turned away from enlisting in the First World War, then placed in a segregated labour unit, the No. 2 Construction Battalion. Canada apologized in 2022.</li><li><b>Africville</b>, a Black community in Halifax founded in the 1840s, was denied water and sewers while the city put a dump and other unwanted facilities beside it, and then bulldozed it from 1964 to 1970. Halifax apologized in 2010. <b>Hogan's Alley</b>, the heart of Black Vancouver, was demolished for a highway viaduct around 1970.</li></ul>",
+          "sources": [
+            "viola",
+            "order1911",
+            "no2",
+            "africville",
+            "hogans"
+          ]
+        },
+        {
+          "h": "Keeping Asia out",
+          "label": "documented",
+          "body": "<p>Chinese workers helped build the Canadian Pacific Railway. When it was finished, Canada charged every Chinese immigrant a head tax: $50 in 1885, raised to $500 in 1903, about two years' wages. The Chinese Immigration Act of 1923 then banned almost all Chinese immigration until 1947. In 1914, the <em>Komagata Maru</em> arrived in Vancouver with 376 passengers from British India, most of them Sikh; all but about two dozen were refused entry and sent back, and on their return at least 19 were killed by British troops. In 1942, about 22,000 Japanese Canadians were removed from the B.C. coast, and their homes, farms and fishing boats were sold. Canada has apologized for all three: in 1988, 2006 and 2016.</p>",
+          "sources": [
+            "headtax",
+            "komagata",
+            "japcan"
+          ]
+        },
+        {
+          "h": "Residential schools and the Indian Act",
+          "label": "documented",
+          "body": "<p>From the 1880s to 1996, about 150,000 First Nations, Inuit and Métis children were taken to residential schools run by churches for the federal government, where many were abused and forbidden to speak their languages. More than 4,000 children are known to have died; the records are incomplete. In 2015 the Truth and Reconciliation Commission called the system “cultural genocide.” In the “Sixties Scoop,” about 20,000 Indigenous children were taken by child welfare agencies and adopted out, mostly to non-Indigenous families. The Indian Act of 1876, still in force in amended form, has governed much of First Nations life, from who has legal “status” to how reserves are run. Canada apologized for residential schools in 2008, and Pope Francis apologized in 2022.</p>",
+          "sources": [
+            "trc",
+            "sixties",
+            "indianact"
+          ]
+        },
+        {
+          "h": "What was found at Kamloops?",
+          "label": "debated",
+          "body": "<p>In May 2021 the Tk'emlúps te Secwépemc First Nation announced that ground-penetrating radar had detected about 200 possible burials near the former Kamloops Indian Residential School. Many news reports called it a “mass grave,” which the Nation itself never said. No excavation has taken place: radar finds disturbances in the soil, not remains, and the Nation has said there may never be agreement on whether to dig. Two mistakes are common: treating the radar results as confirmed graves, and treating the lack of excavation as proof nothing happened. The deaths of thousands of children at residential schools are documented in the government's own records; what lies at this site is not yet known.</p>",
+          "sources": [
+            "kamloops",
+            "trc"
+          ]
+        },
+        {
+          "h": "Race and policing in Canada today",
+          "label": "documented",
+          "body": "<p>Canada doesn't have America's gun violence, but the patterns are familiar. In 2022, Toronto police released race-based data under an Ontario law: Black people were about 10% of the city's population but were involved in about 39% of use-of-force incidents in 2020. The interim police chief apologized. Ontario restricted police “carding,” stopping people on the street to record their information, in 2017 after years of protest. In Saskatoon, an inquiry found police had taken 17-year-old Neil Stonechild into custody before he froze to death in 1990, part of a pattern of “starlight tours” in which Indigenous men were left outside the city in winter. Indigenous people are about 5% of Canada's population and more than 30% of people in federal prisons, according to the federal Correctional Investigator; about half of women in federal prisons are Indigenous. In 2019 the national inquiry into missing and murdered Indigenous women and girls called the violence against them a genocide.</p>",
+          "sources": [
+            "tps2022",
+            "carding",
+            "stonechild",
+            "ocioi",
+            "mmiwg"
+          ]
+        },
+        {
+          "h": "Hate, faith and the law",
+          "label": "documented",
+          "body": "<p>In 2017 a gunman killed six men at prayer in a Quebec City mosque. In 2021 a man drove his truck into a Muslim family out for a walk in London, Ontario, killing four; he was convicted of murder, and the judge ruled it terrorism. Quebec's 2019 law known as Bill 21 bars many public employees in positions of authority, including teachers, from wearing religious symbols such as hijabs, turbans and kippahs at work. Supporters say it protects the province's secular tradition; opponents say it mostly pushes Muslim women out of jobs. In November 2026 the Supreme Court of Canada upheld most of it, because Quebec used the Charter's “notwithstanding clause” to shield it.</p>",
+          "sources": [
+            "quebecmosque",
+            "london",
+            "bill21"
+          ]
+        },
+        {
+          "h": "What helps",
+          "label": "plan",
+          "body": "<p>Learn the history where you live: Black and Indigenous history in Canada is local, and many towns near the border were stops on the Underground Railroad. Visit or support places that keep it, like the Buxton National Historic Site, the Africville Museum and the Uncle Tom's Cabin Historic Site in Dresden, Ontario. Read the Truth and Reconciliation Commission's 94 Calls to Action and ask your school board and city which ones they have acted on. If police are called on you because of who you are, provincial human rights commissions take complaints, and in Canada making a false report to police can be the crime of public mischief.</p>",
+          "sources": [
+            "trccalls",
+            "publicmischief"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "y": 1734,
+          "t": "Marie-Joseph Angélique is executed in Montreal",
+          "label": "documented"
+        },
+        {
+          "y": 1783,
+          "t": "About 3,000 Black Loyalists settle in Nova Scotia",
+          "label": "documented"
+        },
+        {
+          "y": 1793,
+          "t": "Upper Canada's Act Against Slavery bans bringing in new enslaved people",
+          "label": "documented"
+        },
+        {
+          "y": 1834,
+          "t": "Slavery ends in British North America on August 1",
+          "label": "documented"
+        },
+        {
+          "y": 1885,
+          "t": "Canada imposes a head tax on Chinese immigrants",
+          "label": "documented"
+        },
+        {
+          "y": 1914,
+          "t": "The Komagata Maru is turned away at Vancouver",
+          "label": "documented"
+        },
+        {
+          "y": 1923,
+          "t": "Chinese Immigration Act bans almost all Chinese immigration",
+          "label": "documented"
+        },
+        {
+          "y": 1942,
+          "t": "About 22,000 Japanese Canadians are removed from the B.C. coast",
+          "label": "documented"
+        },
+        {
+          "y": 1946,
+          "t": "Viola Desmond is jailed for sitting in a theatre's whites-only section",
+          "label": "documented"
+        },
+        {
+          "y": 1964,
+          "t": "Halifax begins demolishing Africville",
+          "label": "documented"
+        },
+        {
+          "y": 1996,
+          "t": "The last federally run residential school closes",
+          "label": "documented"
+        },
+        {
+          "y": 2015,
+          "t": "Truth and Reconciliation Commission calls residential schools cultural genocide",
+          "label": "documented"
+        },
+        {
+          "y": 2026,
+          "t": "Supreme Court of Canada upholds most of Quebec's Bill 21",
+          "label": "documented"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "When did slavery end in Canada?",
+          "options": [
+            "It never existed",
+            "August 1, 1834, with the rest of the British Empire",
+            "1865",
+            "1960"
+          ],
+          "a": 1,
+          "why": "Parliament recognized August 1 as Emancipation Day in 2021."
+        },
+        {
+          "q": "What happened to Africville?",
+          "options": [
+            "It became a national park",
+            "Halifax denied it services, then bulldozed it from 1964 to 1970",
+            "It merged with Halifax and thrived",
+            "It was flooded by a dam"
+          ],
+          "a": 1,
+          "why": "Halifax apologized in 2010."
+        },
+        {
+          "q": "What was the Chinese head tax?",
+          "options": [
+            "A tax on all immigrants",
+            "A fee charged to each Chinese immigrant, rising to $500 in 1903",
+            "A tax on Chinese businesses",
+            "A tax paid by railways"
+          ],
+          "a": 1,
+          "why": "It was followed by a near-total ban on Chinese immigration from 1923 to 1947."
+        },
+        {
+          "q": "What has been confirmed at the Kamloops residential school site?",
+          "options": [
+            "A mass grave was excavated",
+            "Radar detected about 200 possible burials; no excavation has taken place",
+            "Nothing was detected",
+            "The site was paved over"
+          ],
+          "a": 1,
+          "why": "The deaths of thousands of children at residential schools are documented in records."
+        }
+      ],
+      "quest": "local-north-star",
+      "map": [],
+      "sourcesList": {
+        "slaverycanada": {
+          "t": "The Canadian Encyclopedia, Black Enslavement in Canada",
+          "url": "https://thecanadianencyclopedia.ca/en/article/black-enslavement"
+        },
+        "angelique": {
+          "t": "Marie-Joseph Angélique",
+          "url": "https://en.wikipedia.org/wiki/Marie-Joseph_Ang%C3%A9lique"
+        },
+        "emancipationday": {
+          "t": "Emancipation Day (Canada)",
+          "url": "https://en.wikipedia.org/wiki/Emancipation_Day"
+        },
+        "loyalists": {
+          "t": "Black Loyalists",
+          "url": "https://en.wikipedia.org/wiki/Black_Loyalist"
+        },
+        "ugrr": {
+          "t": "Underground Railroad (Canada)",
+          "url": "https://en.wikipedia.org/wiki/Underground_Railroad"
+        },
+        "tubman": {
+          "t": "Harriet Tubman (St. Catharines)",
+          "url": "https://en.wikipedia.org/wiki/Harriet_Tubman"
+        },
+        "viola": {
+          "t": "Viola Desmond",
+          "url": "https://en.wikipedia.org/wiki/Viola_Desmond"
+        },
+        "order1911": {
+          "t": "The Canadian Encyclopedia, Order-in-Council P.C. 1911-1324: the proposed ban on Black immigration to Canada",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/order-in-council-pc-1911-1324-the-proposed-ban-on-black-immigration-to-canada"
+        },
+        "no2": {
+          "t": "No. 2 Construction Battalion",
+          "url": "https://en.wikipedia.org/wiki/No._2_Construction_Battalion"
+        },
+        "africville": {
+          "t": "Africville",
+          "url": "https://en.wikipedia.org/wiki/Africville"
+        },
+        "hogans": {
+          "t": "Hogan's Alley, Vancouver",
+          "url": "https://en.wikipedia.org/wiki/Hogan%27s_Alley,_Vancouver"
+        },
+        "headtax": {
+          "t": "Chinese head tax in Canada",
+          "url": "https://en.wikipedia.org/wiki/Chinese_head_tax_in_Canada"
+        },
+        "komagata": {
+          "t": "Komagata Maru incident",
+          "url": "https://en.wikipedia.org/wiki/Komagata_Maru_incident"
+        },
+        "japcan": {
+          "t": "Internment of Japanese Canadians",
+          "url": "https://en.wikipedia.org/wiki/Internment_of_Japanese_Canadians"
+        },
+        "trc": {
+          "t": "Truth and Reconciliation Commission of Canada",
+          "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_of_Canada"
+        },
+        "sixties": {
+          "t": "Sixties Scoop",
+          "url": "https://en.wikipedia.org/wiki/Sixties_Scoop"
+        },
+        "indianact": {
+          "t": "Indian Act",
+          "url": "https://en.wikipedia.org/wiki/Indian_Act"
+        },
+        "kamloops": {
+          "t": "Kamloops Indian Residential School (2021 announcement and later statements)",
+          "url": "https://en.wikipedia.org/wiki/Kamloops_Indian_Residential_School"
+        },
+        "tps2022": {
+          "t": "Global News, Toronto police chief apologizes as race-based data released (June 15, 2022)",
+          "url": "https://globalnews.ca/news/8922183/toronto-police-chief-apologizes-black-community-race-based-data/"
+        },
+        "carding": {
+          "t": "Carding (police policy)",
+          "url": "https://en.wikipedia.org/wiki/Carding_(police_policy)"
+        },
+        "stonechild": {
+          "t": "Starlight tours (Saskatoon) and the Stonechild inquiry",
+          "url": "https://en.wikipedia.org/wiki/Starlight_tours"
+        },
+        "ocioi": {
+          "t": "Office of the Correctional Investigator, Indigenous people in federal custody",
+          "url": "https://www.canada.ca/en/public-safety-canada/news/2020/01/indigenous-people-in-federal-custody-surpasses-30-correctional-investigator-issues-statement-and-challenge.html"
+        },
+        "mmiwg": {
+          "t": "National Inquiry into Missing and Murdered Indigenous Women and Girls",
+          "url": "https://en.wikipedia.org/wiki/National_Inquiry_into_Missing_and_Murdered_Indigenous_Women_and_Girls"
+        },
+        "quebecmosque": {
+          "t": "Quebec City mosque shooting (2017)",
+          "url": "https://en.wikipedia.org/wiki/Quebec_City_mosque_shooting"
+        },
+        "london": {
+          "t": "2021 London, Ontario, truck attack",
+          "url": "https://en.wikipedia.org/wiki/2021_London,_Ontario,_truck_attack"
+        },
+        "bill21": {
+          "t": "The Hub, Supreme Court upholds most of Quebec's Bill 21 (November 30, 2026)",
+          "url": "https://thehub.ca/2026/11/30/supreme-court-upholds-most-of-quebecs-bill-21-opens-door-to-charter-declarations/"
+        },
+        "trccalls": {
+          "t": "Truth and Reconciliation Commission, Calls to Action",
+          "url": "https://nctr.ca/records/reports/"
+        },
+        "publicmischief": {
+          "t": "Criminal Code of Canada, section 140 (public mischief)",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-140.html"
+        }
+      },
+      "num": 49,
       "reviewed": null
     },
     {
@@ -10984,7 +11553,7 @@
           "url": "https://en.wikipedia.org/wiki/2018_Florida_Amendment_4"
         }
       },
-      "num": 48,
+      "num": 50,
       "reviewed": null
     },
     {
@@ -11262,7 +11831,7 @@
           "url": "https://en.wikipedia.org/wiki/Jesse_Owens"
         }
       },
-      "num": 49,
+      "num": 51,
       "reviewed": null
     },
     {
@@ -11686,7 +12255,7 @@
           "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln_and_slavery"
         }
       },
-      "num": 50,
+      "num": 52,
       "reviewed": null
     },
     {
@@ -11811,7 +12380,7 @@
           "url": "history.html"
         }
       },
-      "num": 51,
+      "num": 53,
       "reviewed": null
     },
     {
@@ -11995,12 +12564,12 @@
           "t": "Ta-Nehisi Coates, “The Case for Reparations,” The Atlantic (2014)"
         }
       },
-      "num": 52,
+      "num": 54,
       "reviewed": null
     },
     {
       "id": "path-forward",
-      "num": 53,
+      "num": 55,
       "title": "The path forward",
       "short": "What has actually worked, and where you fit in.",
       "status": "draft",
@@ -12374,6 +12943,20 @@
         "lawmaking"
       ],
       "icon": "🏛️"
+    },
+    {
+      "id": "canada",
+      "title": "Canada and the border",
+      "desc": "For families on both sides of the border: Canada's own history of race, what the evidence says about immigration, and the history the two countries share.",
+      "modules": [
+        "canada",
+        "immigration-economy",
+        "borders",
+        "slavery-law",
+        "many-targets",
+        "world"
+      ],
+      "icon": "🍁"
     }
   ],
   "factChecks": [
@@ -12987,6 +13570,115 @@
         {
           "t": "Racial views of Donald Trump",
           "url": "https://en.wikipedia.org/wiki/Racial_views_of_Donald_Trump"
+        }
+      ]
+    },
+    {
+      "id": "kamloops-status",
+      "module": "canada",
+      "claim": "About 200 possible burials were detected by radar at the former Kamloops residential school in 2021; no excavation has taken place.",
+      "status": "verified",
+      "checked": "2026-12-28",
+      "recheck": "2027-06-01",
+      "note": "Status as of February 2026 reporting; recheck for any excavation decision.",
+      "sources": [
+        {
+          "t": "Energeticcity / Canadian Press (Feb 2026)",
+          "url": "https://energeticcity.ca/2026/02/18/b-c-first-nation-says-there-may-never-be-full-consensus-on-potential-burial-site"
+        }
+      ]
+    },
+    {
+      "id": "bill21-scc",
+      "module": "canada",
+      "claim": "The Supreme Court of Canada upheld most of Quebec's Bill 21 in November 2026 because of the notwithstanding clause.",
+      "status": "verified",
+      "checked": "2026-12-28",
+      "recheck": null,
+      "note": "English Montreal School Board v. Quebec (AG), 2026 SCC 41.",
+      "sources": [
+        {
+          "t": "The Hub",
+          "url": "https://thehub.ca/2026/11/30/supreme-court-upholds-most-of-quebecs-bill-21-opens-door-to-charter-declarations/"
+        }
+      ]
+    },
+    {
+      "id": "rs-deaths",
+      "module": "canada",
+      "claim": "More than 4,000 children are known to have died at residential schools.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Confirm the current count on the National Centre for Truth and Reconciliation memorial register (TRC volume 4 documented 3,200+).",
+      "sources": [
+        {
+          "t": "NCTR",
+          "url": "https://nctr.ca/records/reports/"
+        }
+      ]
+    },
+    {
+      "id": "ugrr-number",
+      "module": "canada",
+      "claim": "Tens of thousands of people reached Canada on the Underground Railroad.",
+      "status": "open",
+      "checked": null,
+      "recheck": null,
+      "note": "Estimates range widely (often 30,000–40,000; some historians lower). Wording already hedged.",
+      "sources": [
+        {
+          "t": "Underground Railroad",
+          "url": "https://en.wikipedia.org/wiki/Underground_Railroad"
+        }
+      ]
+    },
+    {
+      "id": "carbon-tax-drop",
+      "module": "immigration-economy",
+      "claim": "Canadian pump prices fell about 17 cents a litre when the consumer carbon tax ended on April 1, 2025; the federal excise tax was suspended April 20 to September 7, 2026.",
+      "status": "verified",
+      "checked": "2026-12-28",
+      "recheck": null,
+      "note": "Government of Canada releases; CBC reporting.",
+      "sources": [
+        {
+          "t": "Finance Canada",
+          "url": "https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html"
+        },
+        {
+          "t": "Prime Minister",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/04/14/prime-minister-carney-suspends-federal-fuel-excise-tax-gasoline-and"
+        }
+      ]
+    },
+    {
+      "id": "imm-housing",
+      "module": "immigration-economy",
+      "claim": "Recent immigrants accounted for about 11% of the rise in Canadian home values and rents across municipalities, 2006–2021 (21% / 13% in large municipalities).",
+      "status": "verified",
+      "checked": "2026-12-28",
+      "recheck": null,
+      "note": "IRCC and Statistics Canada study.",
+      "sources": [
+        {
+          "t": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/research/immigration-housing-prices-municipalities-canada.html"
+        }
+      ]
+    },
+    {
+      "id": "levels-2026",
+      "module": "immigration-economy",
+      "claim": "Canada's 2026–2028 plan sets permanent resident admissions at 380,000 a year (record 484,000 in 2024) and cuts new temporary residents.",
+      "status": "verified",
+      "checked": "2026-12-28",
+      "recheck": "2027-11-01",
+      "note": "Levels plan tabled with Budget 2025; PBO analysis.",
+      "sources": [
+        {
+          "t": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/transparency/committees/cimm-dec-04-2025/2026-2028-immigration-levels-plan.html"
         }
       ]
     }

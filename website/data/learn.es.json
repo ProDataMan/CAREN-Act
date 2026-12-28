@@ -252,6 +252,14 @@
   "presidents-record": {
    "title": "Léelo en sus propias palabras",
    "desc": "Lee o mira completo un discurso de un presidente sobre la raza y compáralo con lo que hizo en el cargo."
+  },
+  "local-north-star": {
+   "title": "Encuentra la historia cerca de ti",
+   "desc": "Busca un sitio del Ferrocarril Subterráneo, un asentamiento negro, un internado indígena o un sitio de historia japonesa-canadiense a un par de horas de donde vives, a cualquier lado de la frontera. Visítalo o lee su historia y compártela con tu familia."
+  },
+  "check-a-claim": {
+   "title": "Verifica una afirmación sobre los inmigrantes",
+   "desc": "Elige una afirmación sobre los inmigrantes que hayas oído hace poco y busca lo que dice la evidencia con las fuentes de esta lección. Luego conversa, con amabilidad, con la persona que la dijo."
   }
  },
  "badges": {
@@ -1388,6 +1396,14 @@
   "presidents-modern": {
    "title": "Los presidentes y la raza, parte 2: de Truman a Trump",
    "short": "Cada presidente desde 1945: las leyes de derechos civiles y la reacción, la guerra contra las drogas, el primer presidente negro y el historial de Donald Trump en sus dos mandatos, separando lo documentado, lo reportado y negado, y lo debatido."
+  },
+  "canada": {
+   "title": "Canadá: la Estrella del Norte y su propia línea de color",
+   "short": "La esclavitud en Nueva Francia y la Norteamérica británica, la última parada del Ferrocarril Subterráneo, los Leales negros, Africville y Viola Desmond, el impuesto por cabeza y el Komagata Maru, los internados indígenas, y la raza y la policía en Canadá hoy."
+  },
+  "immigration-economy": {
+   "title": "La inmigración y la economía: gasolina, empleos, vivienda y delincuencia",
+   "short": "¿Los inmigrantes suben el precio de la gasolina, quitan empleos, encarecen el alquiler o traen delincuencia? Lo que dice la evidencia en EE. UU. y Canadá, qué afirmaciones son mitos, cuáles se debaten de verdad, y cómo hablarlo con las personas que quieres."
   }
  },
  "paths": {
@@ -1426,6 +1442,10 @@
   "government": {
    "title": "Gobierno: poder, dinero y representación",
    "desc": "El voto, los límites de los distritos, el historial de cada presidente sobre la raza, la huida blanca y el regreso a la ciudad, los impuestos y cómo se aprueba una ley."
+  },
+  "canada": {
+   "title": "Canadá y la frontera",
+   "desc": "Para familias a ambos lados de la frontera: la historia racial de Canadá, lo que dice la evidencia sobre la inmigración y la historia que comparten los dos países."
   }
  }
 }
