@@ -49,6 +49,7 @@ The site runs at **https://prodataman.github.io/CAREN-Act/website/** (GitHub Pag
   - **Lessons:** each has a `reviewed` field (`{"date", "by"}`, null until a historian reviews it). Lesson pages show the review status and a "Fact-checked <date>" link.
   - **`factChecks` in `learn.json`:** time-sensitive claims with a status (open, verified or corrected), date checked, note, sources and recheck date.
   - **CI** requires checked items to have a date and a source.
+  - **2026-12-28:** a **Canada and the border** learning path with two new lessons: [Canada: the North Star and its own color line](https://prodataman.github.io/CAREN-Act/website/module.html?m=canada) (slavery in Canada, the Underground Railroad, Africville, Viola Desmond, the head tax, residential schools and the Kamloops findings, policing, Bill 21) and [Immigration and the economy](https://prodataman.github.io/CAREN-Act/website/module.html?m=immigration-economy) (gas prices, jobs, housing, taxes and crime in the U.S. and Canada, and how to talk about it in a family). 9 featured flash cards, 7 fact checks (2 open).
   - **2026-12-06 (later):** a **Government** learning path with five new lessons: [Redistricting](https://prodataman.github.io/CAREN-Act/website/module.html?m=redistricting) (through Louisiana v. Callais and the 2025–2026 map war), [Taxes and race](https://prodataman.github.io/CAREN-Act/website/module.html?m=taxes), [White flight and the return to the city](https://prodataman.github.io/CAREN-Act/website/module.html?m=white-flight), and [Presidents and race, part 1](https://prodataman.github.io/CAREN-Act/website/module.html?m=presidents-early) and [part 2](https://prodataman.github.io/CAREN-Act/website/module.html?m=presidents-modern), every president's record, with Donald Trump's sorted into documented, reported-and-denied, and debated. 7 new fact checks; 2 earlier ones verified.
   - **2026-12-06:** a new lesson, [Black inventors and scientists](https://prodataman.github.io/CAREN-Act/website/module.html?m=inventors): what they made (from Thomas Jennings and Norbert Rillieux to Katherine Johnson, Mark Dean and Kizzmekia Corbett), the patent law and violence that held them back, and popular claims that go too far (Morgan and the traffic light, Carver and peanut butter, Drew's death). 6 new fact checks.
   - **2026-11-29 (later):** a new lesson on prison labor and private prisons, the Lloyd/Legleitner case (26 years versus about 2) in the Courts lesson, and a correction of the claim that Georgia made homelessness a felony. 7 new fact checks.
@@ -137,7 +138,7 @@ The site uses a **hub and spoke** model: English is the hub, and each other lang
 | Google sign-in | ✅ Switched on (Nov 9). Test it on the admin page and the Learn page |
 | Facebook sign-in | ⬜ Not started (see [Step C](#c-facebook-sign-in-optional)) |
 | Weekly data refresh | ✅ Runs Mondays 09:17 UTC. Tested by hand on Nov 9. It now also redeploys the Azure copy |
-| Learn section | ✅ Live: 53 modules, all written and narrated (English, two voices), each with a teach-in kit. 9 learning paths. 48 quests in 6 categories, plus a reading list of 18 books. ⚠️ Not yet reviewed by a historian | Progress saves by device ID; sign-in adds a profile and badge card. ⚠️ No historian has reviewed the modules yet |
+| Learn section | ✅ Live: 55 modules, all written and narrated (English, two voices), each with a teach-in kit. 10 learning paths. 50 quests in 6 categories, plus a reading list of 18 books. ⚠️ Not yet reviewed by a historian | Progress saves by device ID; sign-in adds a profile and badge card. ⚠️ No historian has reviewed the modules yet |
 | GitHub issues | None yet: no comments, old-law reports, volunteers or cases filed |
 | Outreach to JULIAN and LDF | ⬜ Letters drafted, not yet sent |
 
@@ -348,7 +349,7 @@ The [volunteer page](https://prodataman.github.io/CAREN-Act/website/volunteer.ht
 - **Quests:** 42, in six categories: Learn and share, Advocate, Research and verify, Show up for your community, Give your professional skills (pro bono), and Build wealth back home (banking, mentoring, hiring, investing and board seats, beyond donating).
 - **Teach-in kits:** `teach.html` lists them, and `teach.html?m=<id>&view=guide|slides|handout` builds each one from `learn.json`. Slides use the arrow keys, F for full screen and A to reveal quiz answers. Discussion questions come from the module's optional `discuss` list plus generic prompts.
 - **Fourth label:** `plan` ("Our recommendation") marks campaign advice, as opposed to historical claims.
-- **Narration (all 53 English lessons; Spanish for the 10 fully translated lessons):** a **Listen** bar on every lesson page.
+- **Narration (all 55 English lessons; Spanish for the 10 fully translated lessons):** a **Listen** bar on every lesson page.
   - **Highlighting:** each word is highlighted as it is read, with its sentence shaded.
   - **Controls:** play, seek, speed, and a choice of a **female or male voice**, which is remembered.
   - **Clicking a sentence** during playback jumps there. Hearing a lesson to the end counts as reading it.

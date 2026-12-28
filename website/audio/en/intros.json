@@ -571,634 +571,668 @@
    "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-enforcement.female.454f625f64.mp3",
    "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-enforcement.male.7eaeb639e8.mp3"
   },
-  "lesson:place": {
+  "lesson:immigration-economy": {
    "kind": "lesson",
-   "title": "17. Place: who gets to live where",
-   "href": "module.html?m=place",
-   "text": "Lesson 17. Place: who gets to live where. Most American neighborhoods didn't become segregated by accident or by choice alone. Governments drew the lines, and many of those lines are still visible on the map. In this lesson: Racial zoning, then covenants; Redlining; Sundown towns and white flight; Does zoning still keep neighborhoods apart?; and What to do. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Check your deed. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "77246d7fa720",
+   "title": "17. Immigration and the economy: gas, jobs, housing and crime",
+   "href": "module.html?m=immigration-economy",
+   "text": "Lesson 17. Immigration and the economy: gas, jobs, housing and crime. When prices rise or jobs get scarce, newcomers get blamed. Sometimes there's a grain of truth in the claim, and sometimes there's none. This lesson takes the most common claims one at a time, with the evidence from both the U.S. and Canada, and ends with how to talk about them at the dinner table without anyone storming off. In this lesson: Do immigrants make gas prices go up?; Do immigrants take jobs and lower wages?; Do immigrants drive up rent and house prices?; Do immigrants pay their way?; Do immigrants bring crime?; An old story; and Talking about it with people you love. It takes about 11 minutes to read, and it ends with a short quiz and something you can do: Check a claim about immigrants. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "e361e05e9eca",
    "duration": {
-    "female": 39.3,
-    "male": 41.9
+    "female": 59.3,
+    "male": 64.7
    },
    "bytes": {
-    "female": 236199,
-    "male": 251872
+    "female": 356101,
+    "male": 388388
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-place.female.92badbb70a.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-place.male.cc11ee5f02.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-immigration-economy.female.64bd405a00.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-immigration-economy.male.f619e011ac.mp3"
+  },
+  "lesson:place": {
+   "kind": "lesson",
+   "title": "18. Place: who gets to live where",
+   "href": "module.html?m=place",
+   "text": "Lesson 18. Place: who gets to live where. Most American neighborhoods didn't become segregated by accident or by choice alone. Governments drew the lines, and many of those lines are still visible on the map. In this lesson: Racial zoning, then covenants; Redlining; Sundown towns and white flight; Does zoning still keep neighborhoods apart?; and What to do. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Check your deed. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "683e5b76ea14",
+   "duration": {
+    "female": 38.9,
+    "male": 41.0
+   },
+   "bytes": {
+    "female": 233534,
+    "male": 246543
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-place.female.be8b777e2d.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-place.male.ef4d568b44.mp3"
   },
   "lesson:white-flight": {
    "kind": "lesson",
-   "title": "18. White flight and the return to the city",
+   "title": "19. White flight and the return to the city",
    "href": "module.html?m=white-flight",
-   "text": "Lesson 18. White flight and the return to the city. In the 20th century millions of Black Southerners moved to Northern and Western cities, and millions of white residents moved out to the suburbs, taking money, jobs and political power with them. In the 21st century the direction began to reverse. This lesson follows both moves and the government decisions that shaped them. In this lesson: The Great Migration; White flight; Lines that held; The return; Who benefits from the return?; and What helps. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: How has your city changed. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "ad44722ace26",
+   "text": "Lesson 19. White flight and the return to the city. In the 20th century millions of Black Southerners moved to Northern and Western cities, and millions of white residents moved out to the suburbs, taking money, jobs and political power with them. In the 21st century the direction began to reverse. This lesson follows both moves and the government decisions that shaped them. In this lesson: The Great Migration; White flight; Lines that held; The return; Who benefits from the return?; and What helps. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: How has your city changed. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "4667b8f0a567",
    "duration": {
-    "female": 51.5,
-    "male": 52.7
+    "female": 51.9,
+    "male": 53.5
    },
    "bytes": {
-    "female": 309551,
-    "male": 316604
+    "female": 312059,
+    "male": 321149
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-white-flight.female.34bf42d01b.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-white-flight.male.de19f877c9.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-white-flight.female.a7a464416b.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-white-flight.male.20339c23c6.mp3"
   },
   "lesson:housing-today": {
    "kind": "lesson",
-   "title": "19. Housing today: evictions, screening and keeping homes",
+   "title": "20. Housing today: evictions, screening and keeping homes",
    "href": "module.html?m=housing-today",
-   "text": "Lesson 19. Housing today: evictions, screening and keeping homes. Redlining and urban renewal are history (see “Place” and “Burned, flooded and taken”). This lesson is about what keeps families from stable homes now. In this lesson: Evictions; Laws that punish calling 911; Screening by algorithm; The ownership gap; and Keeping families housed. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Protect family land. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "d3f71f7914a5",
+   "text": "Lesson 20. Housing today: evictions, screening and keeping homes. Redlining and urban renewal are history (see “Place” and “Burned, flooded and taken”). This lesson is about what keeps families from stable homes now. In this lesson: Evictions; Laws that punish calling 911; Screening by algorithm; The ownership gap; and Keeping families housed. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Protect family land. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "5982353b710c",
    "duration": {
-    "female": 39.5,
-    "male": 44.7
+    "female": 39.6,
+    "male": 44.0
    },
    "bytes": {
-    "female": 237453,
-    "male": 268800
+    "female": 238080,
+    "male": 264568
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-housing-today.female.51fb99461e.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-housing-today.male.37806c72f4.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-housing-today.female.effe3c3b44.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-housing-today.male.1e8074464b.mp3"
   },
   "lesson:destroyed": {
    "kind": "lesson",
-   "title": "20. Burned, flooded and taken: the communities America destroyed",
+   "title": "21. Burned, flooded and taken: the communities America destroyed",
    "href": "module.html?m=destroyed",
-   "text": "Lesson 20. Burned, flooded and taken: the communities America destroyed. Again and again, when Black communities built wealth, voted or simply grew, they were attacked: burned by mobs, driven off their land, flooded for dams, seized for parks and beaches, or bulldozed for highways. Each loss wiped out homes and businesses that would have passed wealth down to the next generation. This module tells those stories, and they are all on the map. In this lesson: Greenwood, Tulsa: “Black Wall Street”; Burned: a pattern, not an accident; Driven out and taken; Flooded; Bulldozed: urban renewal and highways; and Gentrification: displacement by the market. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Uncover local history. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "2e818e4542ca",
+   "text": "Lesson 21. Burned, flooded and taken: the communities America destroyed. Again and again, when Black communities built wealth, voted or simply grew, they were attacked: burned by mobs, driven off their land, flooded for dams, seized for parks and beaches, or bulldozed for highways. Each loss wiped out homes and businesses that would have passed wealth down to the next generation. This module tells those stories, and they are all on the map. In this lesson: Greenwood, Tulsa: “Black Wall Street”; Burned: a pattern, not an accident; Driven out and taken; Flooded; Bulldozed: urban renewal and highways; and Gentrification: displacement by the market. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Uncover local history. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "90618c6f844f",
    "duration": {
-    "female": 60.9,
-    "male": 64.2
+    "female": 60.0,
+    "male": 62.9
    },
    "bytes": {
-    "female": 365975,
-    "male": 385410
+    "female": 360490,
+    "male": 377574
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-destroyed.female.a901b3f008.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-destroyed.male.40e2e10462.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-destroyed.female.3bca567f14.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-destroyed.male.630abcd187.mp3"
   },
   "lesson:schools": {
    "kind": "lesson",
-   "title": "21. Schools: separate, unequal and still divided",
+   "title": "22. Schools: separate, unequal and still divided",
    "href": "module.html?m=schools",
-   "text": "Lesson 21. Schools: separate, unequal and still divided. Education has always been both a target and a path to freedom. Enslaved people were forbidden to read; their children built thousands of schools. In this lesson: Forbidden to read, determined to learn; Brown, and massive resistance; The educators who were pushed out; Busing, and the line at the city limits; and Resegregation and funding today. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Tutor or read with kids. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "0b2eb54a96cb",
+   "text": "Lesson 22. Schools: separate, unequal and still divided. Education has always been both a target and a path to freedom. Enslaved people were forbidden to read; their children built thousands of schools. In this lesson: Forbidden to read, determined to learn; Brown, and massive resistance; The educators who were pushed out; Busing, and the line at the city limits; and Resegregation and funding today. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Tutor or read with kids. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "d7f2d543c6a0",
    "duration": {
-    "female": 43.3,
-    "male": 45.3
+    "female": 44.4,
+    "male": 46.4
    },
    "bytes": {
-    "female": 260179,
-    "male": 272561
+    "female": 266449,
+    "male": 278988
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-schools.female.dc463f036c.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-schools.male.b5d96b1c5e.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-schools.female.01a08c191b.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-schools.male.99f611f594.mp3"
   },
   "lesson:wealth": {
    "kind": "lesson",
-   "title": "22. Wealth: built, blocked and taken",
+   "title": "23. Wealth: built, blocked and taken",
    "href": "module.html?m=wealth",
-   "text": "Lesson 22. Wealth: built, blocked and taken. Income is what you earn; wealth is what you own and pass down. Wealth pays for college, starts businesses, survives emergencies and posts bail. The racial wealth gap isn't mainly about what people earn today. It's the inheritance of policy. In this lesson: The gap; Forty acres, promised and taken back; The New Deal left most Black workers out; The GI Bill and the suburbs; From redlining to subprime; and Rebuilding. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Bank with the community. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "c504ed162601",
+   "text": "Lesson 23. Wealth: built, blocked and taken. Income is what you earn; wealth is what you own and pass down. Wealth pays for college, starts businesses, survives emergencies and posts bail. The racial wealth gap isn't mainly about what people earn today. It's the inheritance of policy. In this lesson: The gap; Forty acres, promised and taken back; The New Deal left most Black workers out; The GI Bill and the suburbs; From redlining to subprime; and Rebuilding. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Bank with the community. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "2bda033a332d",
    "duration": {
-    "female": 51.3,
-    "male": 55.0
+    "female": 50.4,
+    "male": 55.2
    },
    "bytes": {
-    "female": 308140,
-    "male": 330083
+    "female": 302654,
+    "male": 331494
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-wealth.female.8a1aeeca7d.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-wealth.male.9cf1fad369.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-wealth.female.7f2d8f9020.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-wealth.male.01adb875e7.mp3"
   },
   "lesson:labor": {
    "kind": "lesson",
-   "title": "23. Labor: work, unions and the fight for fair pay",
+   "title": "24. Labor: work, unions and the fight for fair pay",
    "href": "module.html?m=labor",
-   "text": "Lesson 23. Labor: work, unions and the fight for fair pay. Slavery was a labor system, and much of what followed was about controlling Black labor. The fight for fair work has also been one of the movement's strongest engines. In this lesson: Sharecropping and debt peonage; Unions: shut out, then organized; The Pullman porters; “I AM A MAN”: Memphis, 1968; Left out of the law; and Work today. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Hire from home. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "f8db34edf0e7",
+   "text": "Lesson 24. Labor: work, unions and the fight for fair pay. Slavery was a labor system, and much of what followed was about controlling Black labor. The fight for fair work has also been one of the movement's strongest engines. In this lesson: Sharecropping and debt peonage; Unions: shut out, then organized; The Pullman porters; “I AM A MAN”: Memphis, 1968; Left out of the law; and Work today. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Hire from home. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "59c2429aac42",
    "duration": {
-    "female": 44.8,
-    "male": 45.8
+    "female": 43.8,
+    "male": 44.8
    },
    "bytes": {
-    "female": 269270,
-    "male": 275226
+    "female": 263157,
+    "male": 268956
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-labor.female.e31196a42e.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-labor.male.9a49cb4b2b.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-labor.female.6d54d46157.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-labor.male.1cc710bfd2.mp3"
   },
   "lesson:banking": {
    "kind": "lesson",
-   "title": "24. Banking, insurance and taxes",
+   "title": "25. Banking, insurance and taxes",
    "href": "module.html?m=banking",
-   "text": "Lesson 24. Banking, insurance and taxes. The history of wealth is covered in its own module. This one is about today: the ordinary financial systems where race still changes the price. In this lesson: Who gets a bank; Mortgages; Are approval algorithms biased?; Appraisals, insurance and property taxes; and What helps. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Bank with the community. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "53d72fd9a99b",
+   "text": "Lesson 25. Banking, insurance and taxes. The history of wealth is covered in its own module. This one is about today: the ordinary financial systems where race still changes the price. In this lesson: Who gets a bank; Mortgages; Are approval algorithms biased?; Appraisals, insurance and property taxes; and What helps. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Bank with the community. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "5b309d53ef32",
    "duration": {
-    "female": 40.5,
-    "male": 44.5
+    "female": 39.9,
+    "male": 43.9
    },
    "bytes": {
-    "female": 243095,
-    "male": 267546
+    "female": 239647,
+    "male": 263941
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-banking.female.51cfd232ba.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-banking.male.d87b7b9d83.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-banking.female.0761ce2a18.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-banking.male.ce497186ab.mp3"
   },
   "lesson:taxes": {
    "kind": "lesson",
-   "title": "25. Taxes and race: who pays, and who gets the breaks",
+   "title": "26. Taxes and race: who pays, and who gets the breaks",
    "href": "module.html?m=taxes",
-   "text": "Lesson 25. Taxes and race: who pays, and who gets the breaks. Tax laws rarely mention race, and most of them haven't needed to since the 1960s. But who pays, who gets audited and who gets the breaks still falls along racial lines, often because of how property is valued and how wealth is held. This lesson follows the money. In this lesson: Paying twice under Jim Crow; The assessment gap; Tax sales and heirs' property; Who gets the deductions?; Who gets audited; Opportunity Zones; and What helps. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Check a property assessment. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "3a0f279418e7",
+   "text": "Lesson 26. Taxes and race: who pays, and who gets the breaks. Tax laws rarely mention race, and most of them haven't needed to since the 1960s. But who pays, who gets audited and who gets the breaks still falls along racial lines, often because of how property is valued and how wealth is held. This lesson follows the money. In this lesson: Paying twice under Jim Crow; The assessment gap; Tax sales and heirs' property; Who gets the deductions?; Who gets audited; Opportunity Zones; and What helps. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Check a property assessment. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "7c332e53cb44",
    "duration": {
-    "female": 52.2,
-    "male": 52.9
+    "female": 53.1,
+    "male": 54.2
    },
    "bytes": {
-    "female": 313469,
-    "male": 317544
+    "female": 318798,
+    "male": 325851
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-taxes.female.9949125218.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-taxes.male.88e9ae4e3e.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-taxes.female.61021a3a71.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-taxes.male.7cdfeda979.mp3"
   },
   "lesson:environment": {
    "kind": "lesson",
-   "title": "26. Environmental racism: who breathes the dirty air",
+   "title": "27. Environmental racism: who breathes the dirty air",
    "href": "module.html?m=environment",
-   "text": "Lesson 26. Environmental racism: who breathes the dirty air. The same maps that show redlining and urban renewal often show where the landfills, refineries and highways went. Pollution is another way place decides health and wealth. In this lesson: Where the movement started; Cancer Alley; Flint; Air and heat; Intent or economics?; and What helps. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Speak at a public meeting. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "78dc62a5465d",
+   "text": "Lesson 27. Environmental racism: who breathes the dirty air. The same maps that show redlining and urban renewal often show where the landfills, refineries and highways went. Pollution is another way place decides health and wealth. In this lesson: Where the movement started; Cancer Alley; Flint; Air and heat; Intent or economics?; and What helps. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Speak at a public meeting. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "8eadc3f4e196",
    "duration": {
-    "female": 41.7,
-    "male": 45.0
+    "female": 40.9,
+    "male": 42.8
    },
    "bytes": {
-    "female": 250932,
-    "male": 270367
+    "female": 246073,
+    "male": 257201
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-environment.female.253237672b.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-environment.male.64cc76d330.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-environment.female.0da5fd78d4.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-environment.male.d7159af56d.mp3"
   },
   "lesson:voting": {
    "kind": "lesson",
-   "title": "27. The fight for the vote",
+   "title": "28. The fight for the vote",
    "href": "module.html?m=voting",
-   "text": "Lesson 27. The fight for the vote. The people who decide whether discriminatory 911 calls stay legal are elected. That is why the vote has been fought over so fiercely for 150 years, and why it is the most powerful tool for passing the CAREN Act. In this lesson: Won: Reconstruction; Taken: poll taxes, tests and terror; Won again: Selma and the Voting Rights Act; Weakened: Shelby County v. Holder (2013); Locked out: felony disenfranchisement; and Drawn out: redistricting. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Register voters. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "677ae70a2c2a",
+   "text": "Lesson 28. The fight for the vote. The people who decide whether discriminatory 911 calls stay legal are elected. That is why the vote has been fought over so fiercely for 150 years, and why it is the most powerful tool for passing the CAREN Act. In this lesson: Won: Reconstruction; Taken: poll taxes, tests and terror; Won again: Selma and the Voting Rights Act; Weakened: Shelby County v. Holder (2013); Locked out: felony disenfranchisement; and Drawn out: redistricting. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Register voters. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "c8375976849c",
    "duration": {
     "female": 49.2,
-    "male": 54.0
+    "male": 54.3
    },
    "bytes": {
-    "female": 295288,
-    "male": 324127
+    "female": 295601,
+    "male": 326008
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-voting.female.455cf11eef.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-voting.male.bf50157a2f.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-voting.female.df2b1f2d50.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-voting.male.5bff3f6233.mp3"
   },
   "lesson:redistricting": {
    "kind": "lesson",
-   "title": "28. Redistricting: who draws the lines, and who gets represented",
+   "title": "29. Redistricting: who draws the lines, and who gets represented",
    "href": "module.html?m=redistricting",
-   "text": "Lesson 28. Redistricting: who draws the lines, and who gets represented. Winning the right to vote was only half the fight. Where the lines are drawn decides whose votes add up to a seat. This lesson follows the long fight over district maps, through the Supreme Court's 2026 decision that narrowed the Voting Rights Act and the race between states to redraw their maps before the 2026 election. In this lesson: One person, one vote; Packing and cracking; Race or party?; From Allen v. Milligan to Louisiana v. Callais; The 2025–2026 map war; Prison gerrymandering; and What helps. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Find out who draws your maps. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "e134d21fa40e",
+   "text": "Lesson 29. Redistricting: who draws the lines, and who gets represented. Winning the right to vote was only half the fight. Where the lines are drawn decides whose votes add up to a seat. This lesson follows the long fight over district maps, through the Supreme Court's 2026 decision that narrowed the Voting Rights Act and the race between states to redraw their maps before the 2026 election. In this lesson: One person, one vote; Packing and cracking; Race or party?; From Allen v. Milligan to Louisiana v. Callais; The 2025–2026 map war; Prison gerrymandering; and What helps. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Find out who draws your maps. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "25ee24b8e2f5",
    "duration": {
-    "female": 58.7,
-    "male": 60.3
+    "female": 58.2,
+    "male": 59.4
    },
    "bytes": {
-    "female": 352810,
-    "male": 362057
+    "female": 349832,
+    "male": 356571
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-redistricting.female.8f9d967f96.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-redistricting.male.4c8737b713.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-redistricting.female.a7017a3534.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-redistricting.male.03d3063e3e.mp3"
   },
   "lesson:incarceration": {
    "kind": "lesson",
-   "title": "29. Mass incarceration and the war on drugs",
+   "title": "30. Mass incarceration and the war on drugs",
    "href": "module.html?m=incarceration",
-   "text": "Lesson 29. Mass incarceration and the war on drugs. A 911 call can be the first step into the criminal legal system. This module shows how big that system became, who it falls on, and the laws behind it. In this lesson: The numbers; “Except as a punishment for crime”; The war on drugs; Did the war on drugs aim at Black communities?; Punishment after the sentence; and What helps. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Help someone clear a record. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "db84686dc830",
+   "text": "Lesson 30. Mass incarceration and the war on drugs. A 911 call can be the first step into the criminal legal system. This module shows how big that system became, who it falls on, and the laws behind it. In this lesson: The numbers; “Except as a punishment for crime”; The war on drugs; Did the war on drugs aim at Black communities?; Punishment after the sentence; and What helps. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Help someone clear a record. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "0d641409e322",
    "duration": {
-    "female": 43.6,
-    "male": 46.6
+    "female": 42.9,
+    "male": 46.4
    },
    "bytes": {
-    "female": 262060,
-    "male": 280085
+    "female": 257672,
+    "male": 278517
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-incarceration.female.e7b097f7f2.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-incarceration.male.feef647832.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-incarceration.female.b31b891aee.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-incarceration.male.1188f34adb.mp3"
   },
   "lesson:prison-labor": {
    "kind": "lesson",
-   "title": "30. Prison labor and private prisons: who profits from a sentence",
+   "title": "31. Prison labor and private prisons: who profits from a sentence",
    "href": "module.html?m=prison-labor",
-   "text": "Lesson 30. Prison labor and private prisons: who profits from a sentence. The 13th Amendment ended slavery “except as a punishment for crime.” This module follows that exception from the convict lease camps of the 1880s to the prison farms and work programs of today, and asks a hard question: when someone profits from a prison bed, does that change who goes to prison and for how long? In this lesson: From convict leasing to the prison farm; Work for little or no pay; Angola's farm line; Alabama: work release and parole; Do private prisons lead to longer sentences?; Did Georgia make homelessness a felony?; and What helps. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: What does your state pay. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "68af2c85a85c",
+   "text": "Lesson 31. Prison labor and private prisons: who profits from a sentence. The 13th Amendment ended slavery “except as a punishment for crime.” This module follows that exception from the convict lease camps of the 1880s to the prison farms and work programs of today, and asks a hard question: when someone profits from a prison bed, does that change who goes to prison and for how long? In this lesson: From convict leasing to the prison farm; Work for little or no pay; Angola's farm line; Alabama: work release and parole; Do private prisons lead to longer sentences?; Did Georgia make homelessness a felony?; and What helps. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: What does your state pay. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "0c31ea0da084",
    "duration": {
-    "female": 60.6,
-    "male": 61.2
+    "female": 60.5,
+    "male": 61.5
    },
    "bytes": {
-    "female": 363781,
-    "male": 367229
+    "female": 363624,
+    "male": 369423
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-prison-labor.female.6a456652d7.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-prison-labor.male.1334ab464e.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-prison-labor.female.111a752979.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-prison-labor.male.e6720301ca.mp3"
   },
   "lesson:policing": {
    "kind": "lesson",
-   "title": "31. Policing and the 911 call",
+   "title": "32. Policing and the 911 call",
    "href": "module.html?m=policing",
-   "text": "Lesson 31. Policing and the 911 call. The CAREN Act is about one specific harm: calling the police on someone because of their race. This module shows where that harm comes from and why a phone call can be dangerous. In this lesson: Slave patrols; From patrols to police; Black Codes, vagrancy laws and convict leasing; An accusation could be a death sentence; The weaponized 911 call today; and What works. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Call your lawmakers. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "b138d2539939",
+   "text": "Lesson 32. Policing and the 911 call. The CAREN Act is about one specific harm: calling the police on someone because of their race. This module shows where that harm comes from and why a phone call can be dangerous. In this lesson: Slave patrols; From patrols to police; Black Codes, vagrancy laws and convict leasing; An accusation could be a death sentence; The weaponized 911 call today; and What works. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Call your lawmakers. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "e9b5cf8e8d50",
    "duration": {
-    "female": 47.5,
-    "male": 49.6
+    "female": 47.2,
+    "male": 48.1
    },
    "bytes": {
-    "female": 285414,
-    "male": 297796
+    "female": 283533,
+    "male": 288862
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-policing.female.91f67343f1.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-policing.male.822adf3eed.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-policing.female.7a5abc5334.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-policing.male.76d09538e1.mp3"
   },
   "lesson:rights": {
    "kind": "lesson",
-   "title": "32. Your rights with police, and after a weaponized call",
+   "title": "33. Your rights with police, and after a weaponized call",
    "href": "module.html?m=rights",
-   "text": "Lesson 32. Your rights with police, and after a weaponized call. This is general information about U.S. law, not legal advice, and laws differ by state. The goal of every encounter is to get home safely; you can challenge what happened later. Free, detailed guides from the ACLU and others are linked on the Take action page. In this lesson: If police stop you on the street; Searches, cars and your home; Recording the police; Staying as safe as possible; and If someone called the police on you because of who you are. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Host a know-your-rights session. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "3e3697a44283",
+   "text": "Lesson 33. Your rights with police, and after a weaponized call. This is general information about U.S. law, not legal advice, and laws differ by state. The goal of every encounter is to get home safely; you can challenge what happened later. Free, detailed guides from the ACLU and others are linked on the Take action page. In this lesson: If police stop you on the street; Searches, cars and your home; Recording the police; Staying as safe as possible; and If someone called the police on you because of who you are. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Host a know-your-rights session. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "38493602a829",
    "duration": {
-    "female": 49.4,
-    "male": 53.9
+    "female": 49.6,
+    "male": 54.5
    },
    "bytes": {
-    "female": 296542,
-    "male": 323970
+    "female": 298266,
+    "male": 327105
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-rights.female.d606145bc5.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-rights.male.36c9758231.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-rights.female.5a9665b20f.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-rights.male.e900519b90.mp3"
   },
   "lesson:courts": {
    "kind": "lesson",
-   "title": "33. Courts: juries, sentences and the death penalty",
+   "title": "34. Courts: juries, sentences and the death penalty",
    "href": "module.html?m=courts",
-   "text": "Lesson 33. Courts: juries, sentences and the death penalty. After a 911 call and an arrest comes the courtroom. Each step, from the charge to the jury to the sentence, is a place where discretion can carry bias. In this lesson: Who sits on the jury; Charges and sentences; Same case, different judge; Same points, different sentence: Florida's “Bias on the Bench”; The death penalty; Bail and lawyers; and What helps. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Watch a courtroom. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "4bfde259e0c5",
+   "text": "Lesson 34. Courts: juries, sentences and the death penalty. After a 911 call and an arrest comes the courtroom. Each step, from the charge to the jury to the sentence, is a place where discretion can carry bias. In this lesson: Who sits on the jury; Charges and sentences; Same case, different judge; Same points, different sentence: Florida's “Bias on the Bench”; The death penalty; Bail and lawyers; and What helps. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Watch a courtroom. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "8523fdae44fb",
    "duration": {
-    "female": 45.8,
-    "male": 45.5
+    "female": 46.7,
+    "male": 47.7
    },
    "bytes": {
-    "female": 275069,
-    "male": 273345
+    "female": 280868,
+    "male": 286354
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-courts.female.499d897a5a.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-courts.male.e0e8076219.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-courts.female.8834c28834.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-courts.male.b17c3a985e.mp3"
   },
   "lesson:surveillance": {
    "kind": "lesson",
-   "title": "34. Watched: surveillance of Black and Brown communities",
+   "title": "35. Watched: surveillance of Black and Brown communities",
    "href": "module.html?m=surveillance",
-   "text": "Lesson 34. Watched: surveillance of Black and Brown communities. A weaponized 911 call is one person watching another and calling the police. Governments have done the same thing on a much larger scale. In this lesson: COINTELPRO; Fred Hampton; After 9/11 and today; Does predictive policing work?; and The neighborhood app. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Host a know-your-rights session. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "d8db2b63689c",
+   "text": "Lesson 35. Watched: surveillance of Black and Brown communities. A weaponized 911 call is one person watching another and calling the police. Governments have done the same thing on a much larger scale. In this lesson: COINTELPRO; Fred Hampton; After 9/11 and today; Does predictive policing work?; and The neighborhood app. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Host a know-your-rights session. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "8f894bcfb1da",
    "duration": {
-    "female": 39.9,
-    "male": 42.6
+    "female": 39.4,
+    "male": 42.0
    },
    "bytes": {
-    "female": 239490,
-    "male": 255948
+    "female": 236826,
+    "male": 252499
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-surveillance.female.0d1015f394.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-surveillance.male.44e05270a8.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-surveillance.female.58a39bdc12.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-surveillance.male.25148d60f0.mp3"
   },
   "lesson:technology": {
    "kind": "lesson",
-   "title": "35. Technology and AI: old bias in new code",
+   "title": "36. Technology and AI: old bias in new code",
    "href": "module.html?m=technology",
-   "text": "Lesson 35. Technology and AI: old bias in new code. Algorithms learn from data, and the data carry history. A system trained on past arrests learns where police patrolled; one trained on past spending learns who got care. Technology can also expose bias, if people insist on testing it. In this lesson: Risk scores in the courtroom; Ads and search; Hiring and health; Sensors and predictions; AI image generators; and Making technology accountable. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Speak at a public meeting. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "753db6edb337",
+   "text": "Lesson 36. Technology and AI: old bias in new code. Algorithms learn from data, and the data carry history. A system trained on past arrests learns where police patrolled; one trained on past spending learns who got care. Technology can also expose bias, if people insist on testing it. In this lesson: Risk scores in the courtroom; Ads and search; Hiring and health; Sensors and predictions; AI image generators; and Making technology accountable. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Speak at a public meeting. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "a027cb18b863",
    "duration": {
-    "female": 50.0,
-    "male": 52.2
-   },
-   "bytes": {
-    "female": 300147,
-    "male": 313469
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-technology.female.2e543779b2.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-technology.male.1495daf66b.mp3"
-  },
-  "lesson:media": {
-   "kind": "lesson",
-   "title": "36. Media and image-making",
-   "href": "module.html?m=media",
-   "text": "Lesson 36. Media and image-making. How people are shown shapes how they're treated, including who a caller sees as “suspicious.” In this lesson: Minstrelsy and “Jim Crow”; The Birth of a Nation; Crime news; How much does coverage change minds?; and Cameras that turned the story. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Get published. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "f1bb28ed5a65",
-   "duration": {
-    "female": 33.4,
-    "male": 36.8
-   },
-   "bytes": {
-    "female": 200463,
-    "male": 220996
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-media.female.6ea6229eea.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-media.male.d7937d01ec.mp3"
-  },
-  "lesson:many-targets": {
-   "kind": "lesson",
-   "title": "37. Many targets: Latino, Asian, Native and immigrant communities",
-   "href": "module.html?m=many-targets",
-   "text": "Lesson 37. Many targets: Latino, Asian, Native and immigrant communities. The same machinery of law, mobs and false accusations has been turned on many communities. Seeing the whole picture builds coalitions, and coalitions pass laws. In this lesson: Mexican Americans; Asian Americans; Native Americans; Police violence across groups; and Standing together. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Build a coalition. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "34a9a1ded00d",
-   "duration": {
-    "female": 41.8,
-    "male": 45.6
-   },
-   "bytes": {
-    "female": 251402,
-    "male": 274129
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-many-targets.female.c45cbcf5cd.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-many-targets.male.9b7971c8c7.mp3"
-  },
-  "lesson:women": {
-   "kind": "lesson",
-   "title": "38. The women who organized the movement",
-   "href": "module.html?m=women",
-   "text": "Lesson 38. The women who organized the movement. Black women did much of the organizing behind the movement's best-known moments, often without the microphone. In this lesson: Founders; Montgomery's women; Respectability: a strategy debated; Organizers and strategists; and Today. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Mentor a young person. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "69fbf3279a22",
-   "duration": {
-    "female": 35.3,
-    "male": 37.5
-   },
-   "bytes": {
-    "female": 212219,
-    "male": 225228
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-women.female.90ba07057a.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-women.male.afa3a01586.mp3"
-  },
-  "lesson:culture": {
-   "kind": "lesson",
-   "title": "39. Sports, music and culture",
-   "href": "module.html?m=culture",
-   "text": "Lesson 39. Sports, music and culture. Sports and music are where many Americans first meet Black excellence, and where the color line was most visible, challenged and crossed. In this lesson: Jack Johnson; Breaking the color line; Athletes who protested; The Black roots of American music; and Appreciation or appropriation?. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Record an elder's story. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "e44453d27de8",
-   "duration": {
-    "female": 39.8,
-    "male": 41.7
-   },
-   "bytes": {
-    "female": 239020,
-    "male": 250462
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-culture.female.adf4a4a6a2.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-culture.male.c1c827be2f.mp3"
-  },
-  "lesson:inventors": {
-   "kind": "lesson",
-   "title": "40. Black inventors and scientists: what they made, and what stood in their way",
-   "href": "module.html?m=inventors",
-   "text": "Lesson 40. Black inventors and scientists: what they made, and what stood in their way. Black Americans invented, discovered and engineered things the whole country still uses, often while the law refused to recognize them as inventors or citizens. This lesson tells what they did, accurately, and why there should have been many more of them. It also checks some popular claims that overstate the record, because the true version is strong enough. In this lesson: When the law said an enslaved person could not invent; Machines, chemistry and the factory age; Safety, cold and the road; Scientists and doctors; Space, computers and medicine today; Why there were not more of them; Popular claims that go too far; and What helps. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Fix a Black History Month list. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "811b473bc358",
-   "duration": {
-    "female": 64.0,
-    "male": 69.3
-   },
-   "bytes": {
-    "female": 384627,
-    "male": 416130
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-inventors.female.a9e68b078f.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-inventors.male.6bea45e62a.mp3"
-  },
-  "lesson:lgbtq": {
-   "kind": "lesson",
-   "title": "41. Black LGBTQ history",
-   "href": "module.html?m=lgbtq",
-   "text": "Lesson 41. Black LGBTQ history. Some of the movement's most important strategists were gay, lesbian or gender-nonconforming, and many were pushed to the side because of it. San Francisco's CAREN Act protects sexual orientation and gender identity too. In this lesson: Bayard Rustin; Harlem and literature; Pauli Murray; Stonewall; and Today. It takes about 6 minutes to read, and it ends with a short quiz and something you can do: Build a coalition. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "70ca8e50e5c9",
-   "duration": {
-    "female": 39.5,
-    "male": 42.2
-   },
-   "bytes": {
-    "female": 237453,
-    "male": 253910
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lgbtq.female.edb1ca01c9.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lgbtq.male.0c09fb11bd.mp3"
-  },
-  "lesson:systemic": {
-   "kind": "lesson",
-   "title": "42. Systemic racism: how institutions carry it",
-   "href": "module.html?m=systemic",
-   "text": "Lesson 42. Systemic racism: how institutions carry it. Many people believe racism ended when the laws that named race were repealed, and that what's left is a few bad individuals. Systemic racism means something different: rules and institutions that keep producing unequal results even when no one in them intends to discriminate. In this lesson: Individual and institutional; How neutral rules carry history forward; Intent versus impact in the law; Do disparities prove discrimination?; and Where to look. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Source detective. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "5ea940194de1",
-   "duration": {
-    "female": 51.6,
-    "male": 54.1
-   },
-   "bytes": {
-    "female": 309864,
-    "male": 325068
-   },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-systemic.female.4f6d1d170c.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-systemic.male.a6aefc49eb.mp3"
-  },
-  "lesson:evidence": {
-   "kind": "lesson",
-   "title": "43. Is racism over? What the evidence shows today",
-   "href": "module.html?m=evidence",
-   "text": "Lesson 43. Is racism over? What the evidence shows today. Real progress has been made: the laws that named race are gone, and attitudes have changed. But when researchers test whether people are still treated differently because of race, holding everything else equal, the answer keeps coming back yes. In this lesson: Housing; Lending and appraisals; Policing and courts; Medicine and algorithms; Children and families; Everyday life; and Talking with someone who thinks racism is over. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Host a teach-in. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "eebf923a10a4",
-   "duration": {
-    "female": 51.3,
+    "female": 50.1,
     "male": 51.6
    },
    "bytes": {
-    "female": 308454,
-    "male": 310021
+    "female": 300774,
+    "male": 310178
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-evidence.female.460db8b65d.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-evidence.male.630e66f0e7.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-technology.female.eca2b004eb.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-technology.male.69bc5a9f5d.mp3"
+  },
+  "lesson:media": {
+   "kind": "lesson",
+   "title": "37. Media and image-making",
+   "href": "module.html?m=media",
+   "text": "Lesson 37. Media and image-making. How people are shown shapes how they're treated, including who a caller sees as “suspicious.” In this lesson: Minstrelsy and “Jim Crow”; The Birth of a Nation; Crime news; How much does coverage change minds?; and Cameras that turned the story. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Get published. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "78868ad1f1b0",
+   "duration": {
+    "female": 34.9,
+    "male": 36.7
+   },
+   "bytes": {
+    "female": 209711,
+    "male": 220839
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-media.female.c28ebedc6d.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-media.male.564e054878.mp3"
+  },
+  "lesson:many-targets": {
+   "kind": "lesson",
+   "title": "38. Many targets: Latino, Asian, Native and immigrant communities",
+   "href": "module.html?m=many-targets",
+   "text": "Lesson 38. Many targets: Latino, Asian, Native and immigrant communities. The same machinery of law, mobs and false accusations has been turned on many communities. Seeing the whole picture builds coalitions, and coalitions pass laws. In this lesson: Mexican Americans; Asian Americans; Native Americans; Police violence across groups; and Standing together. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Build a coalition. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "b290c8a1a6a6",
+   "duration": {
+    "female": 41.6,
+    "male": 47.8
+   },
+   "bytes": {
+    "female": 249678,
+    "male": 286981
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-many-targets.female.9e78a14a0a.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-many-targets.male.c45f058e48.mp3"
+  },
+  "lesson:women": {
+   "kind": "lesson",
+   "title": "39. The women who organized the movement",
+   "href": "module.html?m=women",
+   "text": "Lesson 39. The women who organized the movement. Black women did much of the organizing behind the movement's best-known moments, often without the microphone. In this lesson: Founders; Montgomery's women; Respectability: a strategy debated; Organizers and strategists; and Today. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Mentor a young person. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "b3f13c1df268",
+   "duration": {
+    "female": 35.7,
+    "male": 37.2
+   },
+   "bytes": {
+    "female": 214570,
+    "male": 223503
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-women.female.fe1ef57f07.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-women.male.c950cf31d8.mp3"
+  },
+  "lesson:culture": {
+   "kind": "lesson",
+   "title": "40. Sports, music and culture",
+   "href": "module.html?m=culture",
+   "text": "Lesson 40. Sports, music and culture. Sports and music are where many Americans first meet Black excellence, and where the color line was most visible, challenged and crossed. In this lesson: Jack Johnson; Breaking the color line; Athletes who protested; The Black roots of American music; and Appreciation or appropriation?. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Record an elder's story. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "746065215233",
+   "duration": {
+    "female": 38.7,
+    "male": 41.5
+   },
+   "bytes": {
+    "female": 232437,
+    "male": 249521
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-culture.female.69f6f9edf3.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-culture.male.40e497f8a7.mp3"
+  },
+  "lesson:inventors": {
+   "kind": "lesson",
+   "title": "41. Black inventors and scientists: what they made, and what stood in their way",
+   "href": "module.html?m=inventors",
+   "text": "Lesson 41. Black inventors and scientists: what they made, and what stood in their way. Black Americans invented, discovered and engineered things the whole country still uses, often while the law refused to recognize them as inventors or citizens. This lesson tells what they did, accurately, and why there should have been many more of them. It also checks some popular claims that overstate the record, because the true version is strong enough. In this lesson: When the law said an enslaved person could not invent; Machines, chemistry and the factory age; Safety, cold and the road; Scientists and doctors; Space, computers and medicine today; Why there were not more of them; Popular claims that go too far; and What helps. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Fix a Black History Month list. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "eb9a69877953",
+   "duration": {
+    "female": 65.5,
+    "male": 71.0
+   },
+   "bytes": {
+    "female": 393561,
+    "male": 426632
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-inventors.female.2e3156157b.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-inventors.male.a9ef6848e6.mp3"
+  },
+  "lesson:lgbtq": {
+   "kind": "lesson",
+   "title": "42. Black LGBTQ history",
+   "href": "module.html?m=lgbtq",
+   "text": "Lesson 42. Black LGBTQ history. Some of the movement's most important strategists were gay, lesbian or gender-nonconforming, and many were pushed to the side because of it. San Francisco's CAREN Act protects sexual orientation and gender identity too. In this lesson: Bayard Rustin; Harlem and literature; Pauli Murray; Stonewall; and Today. It takes about 6 minutes to read, and it ends with a short quiz and something you can do: Build a coalition. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "d5d8a3c6e6f5",
+   "duration": {
+    "female": 40.4,
+    "male": 43.6
+   },
+   "bytes": {
+    "female": 243095,
+    "male": 261747
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lgbtq.female.82ec5a1a92.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lgbtq.male.86602fa0a8.mp3"
+  },
+  "lesson:systemic": {
+   "kind": "lesson",
+   "title": "43. Systemic racism: how institutions carry it",
+   "href": "module.html?m=systemic",
+   "text": "Lesson 43. Systemic racism: how institutions carry it. Many people believe racism ended when the laws that named race were repealed, and that what's left is a few bad individuals. Systemic racism means something different: rules and institutions that keep producing unequal results even when no one in them intends to discriminate. In this lesson: Individual and institutional; How neutral rules carry history forward; Intent versus impact in the law; Do disparities prove discrimination?; and Where to look. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Source detective. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "6acd030fc36b",
+   "duration": {
+    "female": 50.3,
+    "male": 52.5
+   },
+   "bytes": {
+    "female": 302028,
+    "male": 315193
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-systemic.female.6d206e43b0.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-systemic.male.9c3fdae336.mp3"
+  },
+  "lesson:evidence": {
+   "kind": "lesson",
+   "title": "44. Is racism over? What the evidence shows today",
+   "href": "module.html?m=evidence",
+   "text": "Lesson 44. Is racism over? What the evidence shows today. Real progress has been made: the laws that named race are gone, and attitudes have changed. But when researchers test whether people are still treated differently because of race, holding everything else equal, the answer keeps coming back yes. In this lesson: Housing; Lending and appraisals; Policing and courts; Medicine and algorithms; Children and families; Everyday life; and Talking with someone who thinks racism is over. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Host a teach-in. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "c8732f1ca72c",
+   "duration": {
+    "female": 50.5,
+    "male": 49.7
+   },
+   "bytes": {
+    "female": 303281,
+    "male": 298579
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-evidence.female.893809cfbe.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-evidence.male.4fed68cdc8.mp3"
   },
   "lesson:twenty-twenties": {
    "kind": "lesson",
-   "title": "44. The 2020s: reckoning and backlash",
+   "title": "45. The 2020s: reckoning and backlash",
    "href": "module.html?m=twenty-twenties",
-   "text": "Lesson 44. The 2020s: reckoning and backlash. Many people believe the racial history in these modules is over. The 2020s show both how much it still shapes daily life and how quickly public attention can turn. Several of these cases began with a call to police or a neighbor's suspicion. In this lesson: 2020; The largest protests in U.S. history; Did the changes work?; Calls and suspicion that still turn deadly; The backlash; and What's moving now. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Call your lawmakers. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "e26eb3f52df7",
+   "text": "Lesson 45. The 2020s: reckoning and backlash. Many people believe the racial history in these modules is over. The 2020s show both how much it still shapes daily life and how quickly public attention can turn. Several of these cases began with a call to police or a neighbor's suspicion. In this lesson: 2020; The largest protests in U.S. history; Did the changes work?; Calls and suspicion that still turn deadly; The backlash; and What's moving now. It takes about 9 minutes to read, and it ends with a short quiz and something you can do: Call your lawmakers. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "7b70b7efb870",
    "duration": {
-    "female": 47.1,
-    "male": 49.2
+    "female": 48.3,
+    "male": 49.9
    },
    "bytes": {
-    "female": 282749,
-    "male": 295601
+    "female": 289959,
+    "male": 299520
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-twenty-twenties.female.eaf7c2d534.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-twenty-twenties.male.0a6589e80c.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-twenty-twenties.female.e59affbb81.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-twenty-twenties.male.bc9853942a.mp3"
   },
   "lesson:performance": {
    "kind": "lesson",
-   "title": "45. Equal or better: what the evidence shows",
+   "title": "46. Equal or better: what the evidence shows",
    "href": "module.html?m=performance",
-   "text": "Lesson 45. Equal or better: what the evidence shows. A common defense of today's gaps is that they reflect differences in effort or ability. Researchers have tested that directly, by sending out identical applications and changing only the name or race. This module shows what they found, and what Black Americans achieved while those barriers were in place. In this lesson: Same résumé, different callbacks; Twice as good, still behind; Education: the record and a popular claim; Achievement against every barrier; The myth of innate inferiority; and What allies can do with this. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Make hiring fairer at work. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "924627f79b7d",
+   "text": "Lesson 46. Equal or better: what the evidence shows. A common defense of today's gaps is that they reflect differences in effort or ability. Researchers have tested that directly, by sending out identical applications and changing only the name or race. This module shows what they found, and what Black Americans achieved while those barriers were in place. In this lesson: Same résumé, different callbacks; Twice as good, still behind; Education: the record and a popular claim; Achievement against every barrier; The myth of innate inferiority; and What allies can do with this. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Make hiring fairer at work. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "28a035095243",
    "duration": {
     "female": 55.3,
     "male": 57.9
    },
    "bytes": {
-    "female": 332434,
-    "male": 347794
+    "female": 331964,
+    "male": 347481
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-performance.female.f50c8b8267.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-performance.male.afc9aef4f4.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-performance.female.4abd2239d7.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-performance.male.cd46558aac.mp3"
   },
   "lesson:world": {
    "kind": "lesson",
-   "title": "46. A world system",
+   "title": "47. A world system",
    "href": "module.html?m=world",
-   "text": "Lesson 46. A world system. American racism was part of a global system of empire. Seeing that system helps explain why the same patterns appear on every continent, and what other countries have tried in order to repair them. In this lesson: Abolition paid the enslavers; The scramble for Africa; Hitler's American model; Apartheid, and the world's response; Other settler nations; and Can repair work?. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Read and discuss a book. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "230f034421f6",
+   "text": "Lesson 47. A world system. American racism was part of a global system of empire. Seeing that system helps explain why the same patterns appear on every continent, and what other countries have tried in order to repair them. In this lesson: Abolition paid the enslavers; The scramble for Africa; Hitler's American model; Apartheid, and the world's response; Other settler nations; and Can repair work?. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Read and discuss a book. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "54333be5f1b2",
    "duration": {
-    "female": 41.7,
-    "male": 45.7
+    "female": 41.6,
+    "male": 46.4
    },
    "bytes": {
-    "female": 250775,
-    "male": 274599
+    "female": 249678,
+    "male": 278517
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-world.female.bcad7e6f2e.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-world.male.d92e5f333a.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-world.female.296e56dcd7.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-world.male.a0df30b5cd.mp3"
   },
   "lesson:global-freedom": {
    "kind": "lesson",
-   "title": "47. The global Black freedom struggle",
+   "title": "48. The global Black freedom struggle",
    "href": "module.html?m=global-freedom",
-   "text": "Lesson 47. The global Black freedom struggle. Black Americans' fight for freedom has always been part of a worldwide movement. Ideas, people and solidarity crossed the Atlantic in both directions. In this lesson: Pan-Africanism; Independence; Taking America's racism to the world; Against apartheid; and 2020 and after. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Read and discuss a book. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "8ebb2f6b3a41",
+   "text": "Lesson 48. The global Black freedom struggle. Black Americans' fight for freedom has always been part of a worldwide movement. Ideas, people and solidarity crossed the Atlantic in both directions. In this lesson: Pan-Africanism; Independence; Taking America's racism to the world; Against apartheid; and 2020 and after. It takes about 7 minutes to read, and it ends with a short quiz and something you can do: Read and discuss a book. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "642284e40f1e",
    "duration": {
-    "female": 38.8,
-    "male": 41.8
+    "female": 39.3,
+    "male": 43.8
    },
    "bytes": {
-    "female": 233378,
-    "male": 251402
+    "female": 236199,
+    "male": 263314
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-global-freedom.female.2088da52f5.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-global-freedom.male.da7100aa5d.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-global-freedom.female.3e6ed8c198.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-global-freedom.male.52a18faa47.mp3"
+  },
+  "lesson:canada": {
+   "kind": "lesson",
+   "title": "49. Canada: the North Star and its own color line",
+   "href": "module.html?m=canada",
+   "text": "Lesson 49. Canada: the North Star and its own color line. For enslaved Americans, Canada was the North Star: freedom across the border. That part is true, and Canadians are right to be proud of it. But Canada had slavery for two centuries, segregated schools into the 1980s, laws written to keep out Black, Chinese and South Asian immigrants, and residential schools that took Indigenous children from their families. This lesson tells both stories, for families on both sides of the border. In this lesson: Slavery in Canada; The North Star; Canada's color line; Keeping Asia out; Residential schools and the Indian Act; What was found at Kamloops?; Race and policing in Canada today; Hate, faith and the law; and What helps. It takes about 12 minutes to read, and it ends with a short quiz and something you can do: Find the history near you. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "255f7caec18d",
+   "duration": {
+    "female": 67.5,
+    "male": 68.1
+   },
+   "bytes": {
+    "female": 405472,
+    "male": 409077
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-canada.female.649cdab882.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-canada.male.bdfc67a827.mp3"
   },
   "lesson:movements": {
    "kind": "lesson",
-   "title": "48. How movements won, and the playbook for this one",
+   "title": "50. How movements won, and the playbook for this one",
    "href": "module.html?m=movements",
-   "text": "Lesson 48. How movements won, and the playbook for this one. The civil rights movement is often remembered as a few great speeches. The record shows something more useful: years of preparation, training, local organizing, lawsuits, lobbying and economic pressure, carried out by thousands of ordinary people. Every one of those methods can be used to pass a federal CAREN Act. In this lesson: Montgomery: preparation, then pressure; Brown v. Board: a 20-year legal strategy; The sit-ins: training and discipline; Birmingham to the Civil Rights Act: crisis, coalition, lobbying; Selma: years of local organizing first; Does disruption help or hurt?; Recent wins this campaign can copy; and The playbook for a federal CAREN Act. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Map who decides. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "eb09aaf9d12a",
+   "text": "Lesson 50. How movements won, and the playbook for this one. The civil rights movement is often remembered as a few great speeches. The record shows something more useful: years of preparation, training, local organizing, lawsuits, lobbying and economic pressure, carried out by thousands of ordinary people. Every one of those methods can be used to pass a federal CAREN Act. In this lesson: Montgomery: preparation, then pressure; Brown v. Board: a 20-year legal strategy; The sit-ins: training and discipline; Birmingham to the Civil Rights Act: crisis, coalition, lobbying; Selma: years of local organizing first; Does disruption help or hurt?; Recent wins this campaign can copy; and The playbook for a federal CAREN Act. It takes about 10 minutes to read, and it ends with a short quiz and something you can do: Map who decides. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "7d754d5c44fd",
    "duration": {
-    "female": 65.9,
-    "male": 69.6
+    "female": 65.8,
+    "male": 67.9
    },
    "bytes": {
-    "female": 395598,
-    "male": 418011
+    "female": 394971,
+    "male": 407980
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-movements.female.4601444a57.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-movements.male.561bcf6673.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-movements.female.953af957a3.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-movements.male.7281616aa6.mp3"
   },
   "lesson:presidents-early": {
    "kind": "lesson",
-   "title": "49. Presidents and race, part 1: Washington to Franklin Roosevelt",
+   "title": "51. Presidents and race, part 1: Washington to Franklin Roosevelt",
    "href": "module.html?m=presidents-early",
-   "text": "Lesson 49. Presidents and race, part 1: Washington to Franklin Roosevelt. Presidents sign or veto the laws, enforce them or don't, appoint the judges and set the tone. This lesson and the next go through every president's record on race: what they did in office, the laws they signed or vetoed, and their words on the record. Where a famous quote or claim isn't supported, we say so. Judge them by the record, not by party: both parties appear on both sides of this history. In this lesson: Enslavers in the White House; Before the war: compromise after compromise; Lincoln: the record and what it means; Reconstruction's presidents; The long retreat, 1877–1933; A famous quote that probably wasn't said; and Franklin Roosevelt. It takes about 12 minutes to read, and it ends with a short quiz and something you can do: Read it in their words. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "610c8974184c",
+   "text": "Lesson 51. Presidents and race, part 1: Washington to Franklin Roosevelt. Presidents sign or veto the laws, enforce them or don't, appoint the judges and set the tone. This lesson and the next go through every president's record on race: what they did in office, the laws they signed or vetoed, and their words on the record. Where a famous quote or claim isn't supported, we say so. Judge them by the record, not by party: both parties appear on both sides of this history. In this lesson: Enslavers in the White House; Before the war: compromise after compromise; Lincoln: the record and what it means; Reconstruction's presidents; The long retreat, 1877–1933; A famous quote that probably wasn't said; and Franklin Roosevelt. It takes about 12 minutes to read, and it ends with a short quiz and something you can do: Read it in their words. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "e93642746bf8",
    "duration": {
-    "female": 66.7,
-    "male": 69.4
+    "female": 68.2,
+    "male": 71.0
    },
    "bytes": {
-    "female": 400457,
-    "male": 416444
+    "female": 409391,
+    "male": 426632
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-early.female.46b52ec149.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-early.male.2f05ff4cd2.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-early.female.31b0542b52.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-early.male.65ff6201e2.mp3"
   },
   "lesson:presidents-modern": {
    "kind": "lesson",
-   "title": "50. Presidents and race, part 2: Truman to Trump",
+   "title": "52. Presidents and race, part 2: Truman to Trump",
    "href": "module.html?m=presidents-modern",
-   "text": "Lesson 50. Presidents and race, part 2: Truman to Trump. Since World War II, presidents have signed the civil rights laws and the crime laws, sent troops to integrate schools and to cities, and spoken words that are now part of the record. This lesson covers each of them, and gives the most space to Donald Trump, the subject of the most allegations of racism. For him, as for every president here, we separate what is documented from what was reported and denied, and from what is a matter of interpretation. In this lesson: Truman and Eisenhower; Kennedy and Johnson; Nixon, Ford and Carter; Reagan and the first Bush; Clinton and the second Bush; Barack Obama; Donald Trump before and during his first term: what is documented; Reported, and denied; Joe Biden; Donald Trump's second term; and Claims about presidents that go too far. It takes about 16 minutes to read, and it ends with a short quiz and something you can do: Read it in their words. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "6468cf904b91",
+   "text": "Lesson 52. Presidents and race, part 2: Truman to Trump. Since World War II, presidents have signed the civil rights laws and the crime laws, sent troops to integrate schools and to cities, and spoken words that are now part of the record. This lesson covers each of them, and gives the most space to Donald Trump, the subject of the most allegations of racism. For him, as for every president here, we separate what is documented from what was reported and denied, and from what is a matter of interpretation. In this lesson: Truman and Eisenhower; Kennedy and Johnson; Nixon, Ford and Carter; Reagan and the first Bush; Clinton and the second Bush; Barack Obama; Donald Trump before and during his first term: what is documented; Reported, and denied; Joe Biden; Donald Trump's second term; and Claims about presidents that go too far. It takes about 16 minutes to read, and it ends with a short quiz and something you can do: Read it in their words. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "9d0a6ae342a6",
    "duration": {
-    "female": 74.3,
-    "male": 76.4
+    "female": 74.4,
+    "male": 76.3
    },
    "bytes": {
-    "female": 446223,
-    "male": 459076
+    "female": 447007,
+    "male": 458449
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-modern.female.19a5e1ca8b.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-modern.male.9654f9416c.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-modern.female.1b1ba805b8.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-presidents-modern.male.dbda19c7bd.mp3"
   },
   "lesson:lawmaking": {
    "kind": "lesson",
-   "title": "51. How a bill becomes law, and how this one could",
+   "title": "53. How a bill becomes law, and how this one could",
    "href": "module.html?m=lawmaking",
-   "text": "Lesson 51. How a bill becomes law, and how this one could. Most people have never watched a bill move. Knowing the steps tells you exactly where your call, letter or visit can make a difference. In this lesson: The steps; Why most bills die; Other ways a bill moves; States move first; and A path for a federal CAREN Act. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Map who decides. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "dcb86eb14460",
+   "text": "Lesson 53. How a bill becomes law, and how this one could. Most people have never watched a bill move. Knowing the steps tells you exactly where your call, letter or visit can make a difference. In this lesson: The steps; Why most bills die; Other ways a bill moves; States move first; and A path for a federal CAREN Act. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Map who decides. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "007802a85a25",
    "duration": {
-    "female": 38.5,
-    "male": 41.1
+    "female": 39.7,
+    "male": 42.7
    },
    "bytes": {
-    "female": 231497,
-    "male": 246700
+    "female": 238550,
+    "male": 256888
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lawmaking.female.adbde3a086.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lawmaking.male.8f2f7c57b1.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lawmaking.female.ff28522a04.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-lawmaking.male.f742cad0ee.mp3"
   },
   "lesson:reparations": {
    "kind": "lesson",
-   "title": "52. Repair and reparations",
+   "title": "54. Repair and reparations",
    "href": "module.html?m=reparations",
-   "text": "Lesson 52. Repair and reparations. Reparations is one of the most debated ideas in American politics. This lesson lays out what the term means, what has actually been done, and the main arguments on each side, so you can decide for yourself. In this lesson: What “repair” can mean; Precedents; Recent efforts; The arguments; and What anyone can support. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Host a teach-in. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "84d639d62885",
+   "text": "Lesson 54. Repair and reparations. Reparations is one of the most debated ideas in American politics. This lesson lays out what the term means, what has actually been done, and the main arguments on each side, so you can decide for yourself. In this lesson: What “repair” can mean; Precedents; Recent efforts; The arguments; and What anyone can support. It takes about 8 minutes to read, and it ends with a short quiz and something you can do: Host a teach-in. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "e852a7e48de4",
    "duration": {
-    "female": 40.9,
-    "male": 44.3
+    "female": 40.8,
+    "male": 43.9
    },
    "bytes": {
-    "female": 245916,
-    "male": 266292
+    "female": 245446,
+    "male": 264098
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-reparations.female.14e5195af2.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-reparations.male.505ca6ff8b.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-reparations.female.7b2570a4a1.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-reparations.male.5ee5c8ea74.mp3"
   },
   "lesson:path-forward": {
    "kind": "lesson",
-   "title": "53. The path forward",
+   "title": "55. The path forward",
    "href": "module.html?m=path-forward",
-   "text": "Lesson 53. The path forward. None of this history was inevitable, and none of it is permanent. Each of these remedies has a track record, and each has a role for you. In this lesson: Laws that make harassment costly; Different responders; Telling the truth in public; Repair; Clearing the books; and Showing up locally. It takes about 5 minutes to read, and it ends with a short quiz and something you can do: Host a teach-in. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
-   "sha": "b57c430da52a",
+   "text": "Lesson 55. The path forward. None of this history was inevitable, and none of it is permanent. Each of these remedies has a track record, and each has a role for you. In this lesson: Laws that make harassment costly; Different responders; Telling the truth in public; Repair; Clearing the books; and Showing up locally. It takes about 5 minutes to read, and it ends with a short quiz and something you can do: Host a teach-in. You can read it or hear the whole lesson on its page, and every claim is labeled documented, debated, or belief or myth.",
+   "sha": "391860186516",
    "duration": {
-    "female": 37.7,
-    "male": 40.2
+    "female": 38.2,
+    "male": 40.3
    },
    "bytes": {
-    "female": 226795,
-    "male": 241528
+    "female": 229616,
+    "male": 241998
    },
-   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-path-forward.female.090935f319.mp3",
-   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-path-forward.male.4c5c298caf.mp3"
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-path-forward.female.c4f9ccbe5e.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/lesson-path-forward.male.6d0c7e8a81.mp3"
   },
   "path:start": {
    "kind": "path",
@@ -1352,6 +1386,23 @@
    },
    "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/path-government.female.8d69b7a100.mp3",
    "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/path-government.male.d24186f042.mp3"
+  },
+  "path:canada": {
+   "kind": "path",
+   "title": "Path: Canada and the border",
+   "href": "learn.html#path-canada",
+   "text": "Learning path: Canada and the border. For families on both sides of the border: Canada's own history of race, what the evidence says about immigration, and the history the two countries share. It has 6 lessons: Canada; Immigration and the economy; Borders; Slavery makes race law; Many targets; and A world system. Start with the first one; the site keeps track of the lessons you finish.",
+   "sha": "99da96cffe75",
+   "duration": {
+    "female": 27.1,
+    "male": 25.8
+   },
+   "bytes": {
+    "female": 162847,
+    "male": 155324
+   },
+   "female": "https://carenactmedia.blob.core.windows.net/audio/en/intro/path-canada.female.763daf83f3.mp3",
+   "male": "https://carenactmedia.blob.core.windows.net/audio/en/intro/path-canada.male.c7f7bd765d.mp3"
   }
  },
  "note": "Generated by scripts/intros.py (Piper TTS, offline). Audio in Azure Blob Storage; text is the transcript."

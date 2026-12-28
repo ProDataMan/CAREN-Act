@@ -2,9 +2,9 @@
  "storage": "https://carenactmedia.blob.core.windows.net/audio/",
  "account": "carenactmedia",
  "container": "audio",
- "updated": "2026-12-06T19:17:10Z",
- "count": 126,
- "total_bytes": 166300627,
+ "updated": "2026-12-28T19:32:01Z",
+ "count": 130,
+ "total_bytes": 179044880,
  "narrations": [
   {
    "lang": "en",
@@ -135,6 +135,32 @@
    "bytes": 879700,
    "duration": 219.9,
    "sha256": "487d601693be0902f016e36fa64c3e8f3c018b582ee31bee77cadd41aeffd4fb"
+  },
+  {
+   "lang": "en",
+   "module": "canada",
+   "title": "Canada: the North Star and its own color line",
+   "voice": "female",
+   "label": "Female voice",
+   "kind": "tts",
+   "source": "en_US-kristin-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/canada.female.c2596d45a9.mp3",
+   "bytes": 3490795,
+   "duration": 581.7,
+   "sha256": "c2596d45a937b05291465458a6ab0e1a7e96544b4947c5efd4dcf3a9cab20b6f"
+  },
+  {
+   "lang": "en",
+   "module": "canada",
+   "title": "Canada: the North Star and its own color line",
+   "voice": "male",
+   "label": "Male voice",
+   "kind": "tts",
+   "source": "en_US-john-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/canada.male.cf30fc44ed.mp3",
+   "bytes": 3601606,
+   "duration": 600.2,
+   "sha256": "cf30fc44ed37fc4157bf3d935ad243e7fa0fe58c3649b5ed1424cdf77d73746d"
   },
   {
    "lang": "en",
@@ -499,6 +525,32 @@
    "bytes": 696424,
    "duration": 174.0,
    "sha256": "9dfb2ef9bafc53062f003b444608f2a2ee30a327169c70aeeae374de372693fc"
+  },
+  {
+   "lang": "en",
+   "module": "immigration-economy",
+   "title": "Immigration and the economy: gas, jobs, housing and crime",
+   "voice": "female",
+   "label": "Female voice",
+   "kind": "tts",
+   "source": "en_US-kristin-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/immigration-economy.female.a8aeaf7794.mp3",
+   "bytes": 2793482,
+   "duration": 465.5,
+   "sha256": "a8aeaf7794305b7515d404e85f291ae9bb45ba84637d8694d0829aa493fc3e5e"
+  },
+  {
+   "lang": "en",
+   "module": "immigration-economy",
+   "title": "Immigration and the economy: gas, jobs, housing and crime",
+   "voice": "male",
+   "label": "Male voice",
+   "kind": "tts",
+   "source": "en_US-john-medium",
+   "url": "https://carenactmedia.blob.core.windows.net/audio/en/immigration-economy.male.a97dbe3151.mp3",
+   "bytes": 2858370,
+   "duration": 476.3,
+   "sha256": "a97dbe3151f3979a99a8c3ed82748e1b957b581921240a9255bbbddc4558ee31"
   },
   {
    "lang": "en",
