@@ -2,13 +2,13 @@
 
 Replaced at every checkpoint, on main only. History is in [devlog/](devlog/). Workflow and claims rules: [AGENTS.md](AGENTS.md).
 
-**Updated:** 2026-12-20 by Claude (Opus 5.5, phone/cloud session). The status below was last recorded on 2026-11-09, with Learn updates through 2026-12-06. Re-check `/api/health` and the live site before relying on it.
+**Updated:** 2026-12-28 by Claude (Opus 5.5, VS Code). The status below was last recorded on 2026-11-09, with Learn updates through 2026-12-28 (PR #2, Canada path). Re-check `/api/health` and the live site before relying on it.
 
 ## Where things stand
 
-- **Branches:** main only; no open PRs. main is live on GitHub Pages and Azure.
+- **Branches:** main only; no open PRs (PR #2, Canada and the border, merged 2026-12-28). main is live on GitHub Pages and Azure.
 - **Site and API:** GitHub Pages and the Azure copy are live. Bill comments and feedback are stored in SQL with admin review (since 2026-11-29). Google sign-in is connected but not tested end to end; Facebook sign-in not started.
-- **Learn:** live, 53 modules written, all `draft` until a historian reviews them. Full module list and additions are in `website/data/learn.json` and the [history snapshot](devlog/2026-11-09-project-history.md).
+- **Learn:** live, 55 modules written (10 paths, incl. Government and Canada and the border), all `draft` until a historian reviews them. Full module list and additions are in `website/data/learn.json` and the [history snapshot](devlog/2026-11-09-project-history.md).
 - **Content:** no GitHub issues, comments, old-law reports, volunteers or cases yet (as of 2026-11-09).
 - **Outreach:** letters to JULIAN and LDF drafted outside the repo, not sent.
 
@@ -29,8 +29,9 @@ Replaced at every checkpoint, on main only. History is in [devlog/](devlog/). Wo
    - AI letter helper (Anthropic key, Claude Haiku 5.5, about $0.001 per letter, Console spend cap);
    - Open States key for legislator names and a weekly state bill watcher with hearing alerts;
    - Congress.gov key.
-9. Optional: Spanish translations of `act.html` and the letters, reviewed by a volunteer.
-10. **Learn, next steps** (plan in `docs/education-plan.md`). As of 2026-11-10, all 27 modules are written, and the teach-in kits, the year slider and the camp/school layer are built. Remaining:
+9. Open fact checks on `review.html`: rs-deaths, ugrr-number, map-war, rosenwald-share, obama-deportations, trump-o-donnell and earlier ones. The historical-census map layer needs a free Census API key and an NHGIS key stored as repo secrets (`CENSUS_API_KEY`, `NHGIS_API_KEY`).
+10. Optional: Spanish translations of `act.html` and the letters, reviewed by a volunteer.
+11. **Learn, next steps** (plan in `docs/education-plan.md`). As of 2026-11-10, all 27 modules are written, and the teach-in kits, the year slider and the camp/school layer are built. Remaining:
     - **Most important:** recruit a history reviewer, have them review each module, and change its `status` to `reviewed`.
     - Replace Wikipedia links with primary sources, and add URLs to sources cited only by title.
     - Add the full list of 408 boarding schools (from the Interior report's appendix) and a sterilizations-by-state layer (needs a reliable per-state source, such as Kaelber's site, with permission).
