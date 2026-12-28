@@ -182,15 +182,22 @@
             : '<a class="btn secondary" href="' + q.href + '">Go</a> <button class="btn secondary" type="button" data-q="' + q.id + '">I did this</button>';
           return '<div class="quest' + (done ? ' done' : '') + '"><div class="xp">' + q.xp + ' XP</div><div><h3>' + ui.esc(q.title) + '</h3><p>' + ui.esc(q.desc) + '</p></div><div class="act">' + act + '</div></div>';
         };
-        $('pathList').innerHTML = (cat.paths || []).map(p => {
+        const R = window.CarenRegion, paths = (cat.paths || []).slice();
+        if (R && R.canada) paths.sort((a, b) => (b.id === 'canada') - (a.id === 'canada'));  // visitors in Canada see their path first
+        $('pathList').innerHTML = paths.map(p => {
           const mods = p.modules.map(id => cat.modules.find(m => m.id === id)).filter(Boolean);
           const done = mods.filter(m => s.events['read:' + m.id]).length, next = mods.find(m => !s.events['read:' + m.id]);
-          return '<div class="path" id="path-' + p.id + '"><h3>' + p.icon + ' ' + ui.esc(p.title) + '</h3><p>' + ui.esc(p.desc) + '</p>' +
+          const mine = R && R.canada && p.id === 'canada';
+          return '<div class="path' + (mine ? ' for-you' : '') + '" id="path-' + p.id + '">' + (mine ? '<span class="for-you-tag">🍁 Suggested for visitors in Canada</span>' : '') + '<h3>' + p.icon + ' ' + ui.esc(p.title) + '</h3><p>' + ui.esc(p.desc) + '</p>' +
             '<div class="xpbar" aria-hidden="true"><i style="width:' + Math.round(100 * done / mods.length) + '%"></i></div><span class="note">' + done + ' / ' + mods.length + '</span>' +
             '<ol>' + mods.map(m => '<li' + (s.events['read:' + m.id] ? ' class="done"' : '') + '><a href="module.html?m=' + m.id + '&path=' + p.id + '">' + ui.esc(m.title.split(':')[0]) + '</a></li>').join('') + '</ol>' +
             (next ? '<p class="go"><a class="btn secondary" href="module.html?m=' + next.id + '&path=' + p.id + '">' + (done ? 'Continue' : 'Start') + ' →</a> <button class="btn secondary" type="button" data-intro="path:' + p.id + '">▶ Path intro</button></p>' : '<p class="go note">✓ Path complete</p>') +
             (L.offline && L.offline.supported ? '<p class="go"><button class="btn secondary" type="button" data-savepath="' + p.id + '">' + (mods.every(m => L.offline.isSaved(m.id)) ? '✓ Saved for offline' : '⬇ Save this path for offline') + '</button></p>' : '') + '</div>';
         }).join('');
+        if (/^#path-/.test(location.hash) && !window.__pathScrolled) {  // paths are drawn after load, so jump to a linked one now
+          const el = document.getElementById(location.hash.slice(1));
+          if (el) { window.__pathScrolled = true; el.scrollIntoView({ block: 'start' }); }
+        }
         $('questList').innerHTML = (cat.questCategories || [{ id: null, name: '' }]).map(c => {
           const qs = cat.quests.filter(q => !c.id || q.cat === c.id).sort((a, b) => a.xp - b.xp);
           if (!qs.length) return '';

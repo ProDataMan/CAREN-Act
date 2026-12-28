@@ -216,3 +216,13 @@ main:focus { outline: none; }
 .intro-tr summary { cursor: pointer; min-height: 24px; display: inline-flex; align-items: center; text-decoration: underline; }
 .intro-tr[open] { flex-basis: 100%; }
 .intro-tr p { margin: 6px 0 0; color: inherit; max-width: 70ch; }
+
+/* Visitors in Canada: banner under the header (site.js, CarenRegion) */
+.region-bar { background: #fff3f3; color: var(--ink); border-bottom: 3px solid #c8102e; }
+.region-bar .in { max-width: 1200px; margin: 0 auto; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.region-bar .leaf { font-size: 1.6rem; line-height: 1; }
+.region-bar p { margin: 0; flex: 1 1 320px; }
+.region-bar .region-not { background: none; border: 0; padding: 4px; color: #4a2328; text-decoration: underline; cursor: pointer; font: inherit; }
+.region-bar .region-x { background: none; border: 0; font-size: 1.5rem; line-height: 1; padding: 2px 8px; color: var(--ink); cursor: pointer; }
+.path.for-you { border: 2px solid #c8102e; }
+.path .for-you-tag { display: inline-block; font-size: .8rem; font-weight: 700; color: #a50d26; margin-bottom: 4px; }
