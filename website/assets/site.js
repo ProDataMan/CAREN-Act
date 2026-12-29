@@ -341,6 +341,45 @@
   if (/[?&#]feedback\b/.test(location.search + location.hash)) open({ kind: (/[?&]kind=([a-z]+)/.exec(location.search) || [])[1] });
 })();
 
+// ---- Visitors in Canada: guessed from the device's time zone (or a -CA browser language), read in the browser and never
+// sent anywhere. They get a banner pointing to the "Canada and the border" path, Canada cards first in the welcome card,
+// and that path first on learn.html. ?region=ca or ?region=us overrides the guess and is remembered on this device.
+(function () {
+  var CA_ZONES = /^(America\/(St_Johns|Halifax|Glace_Bay|Moncton|Goose_Bay|Toronto|Montreal|Nipigon|Thunder_Bay|Iqaluit|Pangnirtung|Atikokan|Coral_Harbour|Winnipeg|Rainy_River|Resolute|Rankin_Inlet|Regina|Swift_Current|Edmonton|Cambridge_Bay|Yellowknife|Inuvik|Dawson_Creek|Creston|Fort_Nelson|Whitehorse|Dawson|Vancouver|Blanc-Sablon)|Canada\/.+)$/;
+  function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+  var m = /[?&]region=(ca|us)\b/.exec(location.search);
+  if (m) set('caren-region', m[1]);
+  var region = get('caren-region'), guessed = false;
+  if (region !== 'ca' && region !== 'us') {
+    var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { /* old browser */ }
+    var langs = navigator.languages || [navigator.language || ''];
+    region = CA_ZONES.test(tz) || langs.some(function (l) { return /-CA$/i.test(l); }) ? 'ca' : 'us';
+    guessed = true;
+  }
+  window.CarenRegion = { code: region, guessed: guessed, canada: region === 'ca', modules: ['canada', 'immigration-economy'] };
+  if (region !== 'ca') return;
+  var header = document.getElementById('siteHeader');
+  var page = location.pathname.split('/').pop() || 'index.html';
+  if (!header || /^(admin|embed|offline|brief|class)\.html$/.test(page) || get('caren-region-banner') === 'off') return;
+  if (page === 'module.html' && /[?&](m=(canada|immigration-economy)|path=canada)\b/.test(location.search)) return;
+  var fr = /^fr/i.test(navigator.language || '');
+  var t = fr ? { lead: 'Vous êtes au Canada?', text: 'Commencez par le parcours « Le Canada et la frontière » : l’histoire des Noirs au Canada, et ce que l’immigration change vraiment (prix de l’essence, emplois, logement, criminalité). Leçons en anglais.', go: 'Commencer le parcours', not: 'Pas au Canada?', close: 'Fermer' }
+    : { lead: 'Visiting from Canada?', text: 'Start with the Canada and the border path: Black history in Canada, and what immigration really does to gas prices, jobs, housing and crime.', go: 'Start the path', not: 'Not in Canada?', close: 'Close' };
+  var bar = document.createElement('div');
+  bar.className = 'region-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', fr ? 'Pour les visiteurs au Canada' : 'For visitors in Canada');
+  if (fr) bar.lang = 'fr';
+  bar.innerHTML = '<div class="in"><span class="leaf" aria-hidden="true">🍁</span><p><b>' + t.lead + '</b> ' + t.text + '</p>' +
+    '<a class="btn" href="learn.html#path-canada">' + t.go + '</a>' +
+    '<button type="button" class="region-not">' + t.not + '</button>' +
+    '<button type="button" class="region-x" aria-label="' + t.close + '">×</button></div>';
+  bar.addEventListener('click', function (e) {
+    if (e.target.closest('.region-not')) { set('caren-region', 'us'); bar.remove(); }
+    else if (e.target.closest('.region-x')) { set('caren-region-banner', 'off'); bar.remove(); }
+  });
+  header.parentNode.insertBefore(bar, header.nextSibling);
+})();
+
 // ---- Welcome flash card: on the first page of each visit, a "Did you know?" card from data/flashcards_featured.json,
 // with links to the lesson section, its intro podcast and the flash cards page. Off for this device with "Don't show these".
 (function () {
@@ -359,6 +398,9 @@
     var seen = []; try { seen = JSON.parse(get('caren-cards-seen') || '[]'); } catch (e) { seen = []; }
     var fresh = cards.filter(function (c) { return seen.indexOf(c.id) < 0; });
     if (!fresh.length) { seen = []; fresh = cards; }
+    var R = window.CarenRegion;  // in Canada, the Canada cards come first until each has been seen
+    var local = R && R.canada ? fresh.filter(function (c) { return R.modules.indexOf(c.m) >= 0; }) : [];
+    if (local.length) fresh = local;
     var c = fresh[Math.floor(Math.random() * fresh.length)];
     seen.push(c.id); set('caren-cards-seen', JSON.stringify(seen.slice(-40)));
     return c;
