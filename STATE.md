@@ -6,7 +6,7 @@ Replaced at every checkpoint, on main only. History is in [devlog/](devlog/). Wo
 
 ## Where things stand
 
-- **Branches:** main only; no open PRs (PR #2, Canada and the border, merged 2026-12-28). main is live on GitHub Pages and Azure.
+- **Branches:** main only; no open PRs (PR #2, Canada and the border, and PR #3, visitors in Canada see that path first, both merged 2026-12-28). main is live on GitHub Pages and Azure.
 - **Site and API:** GitHub Pages and the Azure copy are live. Bill comments and feedback are stored in SQL with admin review (since 2026-11-29). Google sign-in is connected but not tested end to end; Facebook sign-in not started.
 - **Learn:** live, 55 modules written (10 paths, incl. Government and Canada and the border), all `draft` until a historian reviews them. Full module list and additions are in `website/data/learn.json` and the [history snapshot](devlog/2026-11-09-project-history.md).
 - **Content:** no GitHub issues, comments, old-law reports, volunteers or cases yet (as of 2026-11-09).
@@ -43,4 +43,4 @@ Replaced at every checkpoint, on main only. History is in [devlog/](devlog/). Wo
 
 | Task | Branch | Who | Claimed (UTC) | Expires (UTC) |
 |---|---|---|---|---|
-| Canada visitors see the Canada path first | canada-default | Claude (Opus 5.5, VS Code) | 2026-12-28 23:45 | 2026-12-29 03:45 |
+| | | | | |
